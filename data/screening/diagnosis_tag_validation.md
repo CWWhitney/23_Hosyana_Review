@@ -21,7 +21,8 @@ Too low for screening, where a wrong exclude is permanent.
    ideas in health-care evaluation, crowd accuracy). Decision link ambiguous. -> v2 rule 3.
 4. **Surveys/SEM/behaviour in supply-chain and management (~10 read->exclude).** The manual coder
    kept them as background reading; by criteria they are correct excludes. This is a scope
-   question for the team, not an AI error (open question 1 in the report).
+   question for the team, not an AI error. User decision: case by case; a proposed rule is in
+   criteria_v2.md rule 5 and is flagged for team review.
 5. **AI includes of manual bin (14):** OR/engineering optimisation under uncertainty, an
    abstract-less decision-analysis title, a Bayesian tutoring system. -> v2 rules 2 and 6.
 

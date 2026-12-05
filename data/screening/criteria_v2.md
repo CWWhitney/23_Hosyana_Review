@@ -52,8 +52,26 @@ C4 A decision-support method is described, applied or evaluated (not just mentio
 4. **Reviews and frameworks** of quantitative decision-support methods: include if the review is
    about decision methods that treat uncertainty. Generic reviews (e.g. "AI in healthcare")
    or reviews of empirical findings: exclude.
-5. **Surveys, SEM, questionnaires, case descriptions, adoption/behaviour studies**: exclude,
-   even when "risk" or "decision" appears in the title.
+5. **Surveys, SEM, questionnaires, case descriptions, adoption/behaviour studies**
+   (**PROPOSED SCOPE RULE, needs review by the team**; decided case by case, not blanket):
+   - Default: **exclude**, even when "risk" or "decision" appears in the title.
+   - **Include/unsure only if** the empirical study is used to build, parameterise or test a
+     decision-support method that treats uncertainty. Test: would the paper's output change a
+     decision model's inputs or structure? If yes and stated: include; implied: unsure.
+   - A survey of how decision makers perceive or handle uncertainty, with no tool or method
+     being proposed or evaluated: exclude (descriptive, fails C4).
+   - Background-reading value is not a criterion. A paper the team found useful to read but that
+     fails C3/C4 is excluded from the review and may be cited in the introduction instead.
+   Borderline examples (from the tag-validation set, all kept by the manual coder, excluded by AI):
+   - "Who Is out There? Exploring the Effects of Trust and Perceived Risk..." (adoption survey,
+     perceived risk as a predictor): exclude.
+   - "Barriers to Third-Party Logistics Integration: Empirical Evidence..." (survey, SEM): exclude.
+   - "Direct and Indirect Effects of Eco-Innovation, Environmental Orientation..." (SEM): exclude.
+   - "Understanding the Decision Rules for 3D Printing Adoption": exclude (determinants, no method).
+   - "Use of Expert Knowledge to Elicit Population Trends for the Koala": unsure (elicitation
+     method; decision link not stated).
+   - Hypothetical: a stakeholder survey eliciting utilities/probabilities that feed a
+     multi-criteria or value-of-information model: include.
 6. **Conceptual or theoretical papers on decisions and information** (information value,
    decision theory, rational choice with imperfect information): include if a formal decision
    model with uncertainty is presented; philosophy/sociology of knowledge: exclude.
