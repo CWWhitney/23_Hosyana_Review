@@ -1,0 +1,1502 @@
+[
+ {
+  "sample_no": 1,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 2,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 3,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 4,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 5,
+  "label": "include",
+  "notes": "decision analysis under uncertainty practice"
+ },
+ {
+  "sample_no": 6,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 7,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 8,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 9,
+  "label": "include",
+  "notes": "uncertainty framework for cost-effectiveness decisions"
+ },
+ {
+  "sample_no": 10,
+  "label": "include",
+  "notes": "value of information computation method"
+ },
+ {
+  "sample_no": 11,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 12,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 13,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 14,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 15,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 16,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 17,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 18,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 19,
+  "label": "include",
+  "notes": "Monte Carlo decision support, VOI"
+ },
+ {
+  "sample_no": 20,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 21,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 22,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 23,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 24,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 25,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 26,
+  "label": "include",
+  "notes": "CEA informing research decisions"
+ },
+ {
+  "sample_no": 27,
+  "label": "include",
+  "notes": "probability bounds for CEA uncertainty"
+ },
+ {
+  "sample_no": 28,
+  "label": "include",
+  "notes": "conservation prioritisation incl. resolving uncertainty"
+ },
+ {
+  "sample_no": 29,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 30,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 31,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 32,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 33,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 34,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 35,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 36,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 37,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 38,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 39,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 40,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 41,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 42,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 43,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 44,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 45,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 46,
+  "label": "include",
+  "notes": "value of trial analysis, stroke"
+ },
+ {
+  "sample_no": 47,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 48,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 49,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 50,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 51,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 52,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 53,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 54,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 55,
+  "label": "include",
+  "notes": "expected value of research methods"
+ },
+ {
+  "sample_no": 56,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 57,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 58,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 59,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 60,
+  "label": "include",
+  "notes": "stochastic optimization adaptation decisions"
+ },
+ {
+  "sample_no": 61,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 62,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 63,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 64,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 65,
+  "label": "include",
+  "notes": "value of data collection reducing HTA uncertainty"
+ },
+ {
+  "sample_no": 66,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 67,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 68,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 69,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 70,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 71,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 72,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 73,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 74,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 75,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 76,
+  "label": "include",
+  "notes": "adversarial risk analysis decision method"
+ },
+ {
+  "sample_no": 77,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 78,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 79,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 80,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 81,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 82,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 83,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 84,
+  "label": "include",
+  "notes": "Markov CEA of chemotherapy options"
+ },
+ {
+  "sample_no": 85,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 86,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 87,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 88,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 89,
+  "label": "include",
+  "notes": "risk assessment comparing delivery options"
+ },
+ {
+  "sample_no": 90,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 91,
+  "label": "include",
+  "notes": "strategy forecasting under uncertainty, management"
+ },
+ {
+  "sample_no": 92,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 93,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 94,
+  "label": "include",
+  "notes": "risk assessment/allocation guide for construction"
+ },
+ {
+  "sample_no": 95,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 96,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 97,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 98,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 99,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 100,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 101,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 102,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 103,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 104,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 105,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 106,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 107,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 108,
+  "label": "include",
+  "notes": "VOI analysis groundwater decision"
+ },
+ {
+  "sample_no": 109,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 110,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 111,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 112,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 113,
+  "label": "include",
+  "notes": "decision analysis structuring"
+ },
+ {
+  "sample_no": 114,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 115,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 116,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 117,
+  "label": "include",
+  "notes": "research vs reimbursement decisions framework"
+ },
+ {
+  "sample_no": 118,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 119,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 120,
+  "label": "include",
+  "notes": "EVPPI research prioritisation"
+ },
+ {
+  "sample_no": 121,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 122,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 123,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 124,
+  "label": "include",
+  "notes": "expert elicitation for R&D investment"
+ },
+ {
+  "sample_no": 125,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 126,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 127,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 128,
+  "label": "include",
+  "notes": "investment appraisal under uncertainty decision aid"
+ },
+ {
+  "sample_no": 129,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 130,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 131,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 132,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 133,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 134,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 135,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 136,
+  "label": "include",
+  "notes": "VOI for surveillance decisions"
+ },
+ {
+  "sample_no": 137,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 138,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 139,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 140,
+  "label": "include",
+  "notes": "Bayesian policy support, expert/simulator"
+ },
+ {
+  "sample_no": 141,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 142,
+  "label": "include",
+  "notes": "portfolio value of information"
+ },
+ {
+  "sample_no": 143,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 144,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 145,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 146,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 147,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 148,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 149,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 150,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 151,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 152,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 153,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 154,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 155,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 156,
+  "label": "include",
+  "notes": "early CUA with uncertainty"
+ },
+ {
+  "sample_no": 157,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 158,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 159,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 160,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 161,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 162,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 163,
+  "label": "include",
+  "notes": "CUA comparing stroke prevention options"
+ },
+ {
+  "sample_no": 164,
+  "label": "include",
+  "notes": "ambiguity, VOI, forest rotation"
+ },
+ {
+  "sample_no": 165,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 166,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 167,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 168,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 169,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 170,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 171,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 172,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 173,
+  "label": "include",
+  "notes": "decision-analytic economic evaluation interpretation"
+ },
+ {
+  "sample_no": 174,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 175,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 176,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 177,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 178,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 179,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 180,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 181,
+  "label": "include",
+  "notes": "expected value of perfect implementation"
+ },
+ {
+  "sample_no": 182,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 183,
+  "label": "include",
+  "notes": "VOI implementation in HTA"
+ },
+ {
+  "sample_no": 184,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 185,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 186,
+  "label": "include",
+  "notes": "Bayesian networks oil spill risk management"
+ },
+ {
+  "sample_no": 187,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 188,
+  "label": "include",
+  "notes": "metamodels for policy simulation"
+ },
+ {
+  "sample_no": 189,
+  "label": "include",
+  "notes": "textbook: simulating uncertainty for decisions"
+ },
+ {
+  "sample_no": 190,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 191,
+  "label": "include",
+  "notes": "adaptive management under uncertainty"
+ },
+ {
+  "sample_no": 192,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 193,
+  "label": "include",
+  "notes": "Markov CEA pharmacogenetic dosing"
+ },
+ {
+  "sample_no": 194,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 195,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 196,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 197,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 198,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 199,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 200,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 201,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 202,
+  "label": "include",
+  "notes": "decision theory for catastrophic risk"
+ },
+ {
+  "sample_no": 203,
+  "label": "include",
+  "notes": "sampling programme cost vs information trade-off"
+ },
+ {
+  "sample_no": 204,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 205,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 206,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 207,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 208,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 209,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 210,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 211,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 212,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 213,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 214,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 215,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 216,
+  "label": "include",
+  "notes": "probabilistic MCDA with uncertain preferences"
+ },
+ {
+  "sample_no": 217,
+  "label": "include",
+  "notes": "simulation of screening incentives, economic efficiency"
+ },
+ {
+  "sample_no": 218,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 219,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 220,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 221,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 222,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 223,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 224,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 225,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 226,
+  "label": "include",
+  "notes": "stochastic programming under uncertainty method"
+ },
+ {
+  "sample_no": 227,
+  "label": "include",
+  "notes": "research/monitoring/action trade-off conservation"
+ },
+ {
+  "sample_no": 228,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 229,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 230,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 231,
+  "label": "include",
+  "notes": "expert elicitation methods for HTA"
+ },
+ {
+  "sample_no": 232,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 233,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 234,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 235,
+  "label": "include",
+  "notes": "Monte Carlo scenario discovery uncertainty"
+ },
+ {
+  "sample_no": 236,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 237,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 238,
+  "label": "include",
+  "notes": "CEA of screening strategy"
+ },
+ {
+  "sample_no": 239,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 240,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 241,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 242,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 243,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 244,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 245,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 246,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 247,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 248,
+  "label": "include",
+  "notes": "decision theory for security risk cost"
+ },
+ {
+  "sample_no": 249,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 250,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 251,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 252,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 253,
+  "label": "include",
+  "notes": "cost-effectiveness of implementation, uncertainty"
+ },
+ {
+  "sample_no": 254,
+  "label": "include",
+  "notes": "quantitative benefit-risk modelling"
+ },
+ {
+  "sample_no": 255,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 256,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 257,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 258,
+  "label": "include",
+  "notes": "expert elicitation for decision analysis"
+ },
+ {
+  "sample_no": 259,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 260,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 261,
+  "label": "include",
+  "notes": "probabilistic sea-level projections, ambiguity"
+ },
+ {
+  "sample_no": 262,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 263,
+  "label": "include",
+  "notes": "CEA of treatment options"
+ },
+ {
+  "sample_no": 264,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 265,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 266,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 267,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 268,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 269,
+  "label": "include",
+  "notes": "simulation policy model costs QALYs"
+ },
+ {
+  "sample_no": 270,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 271,
+  "label": "include",
+  "notes": "uncertainty analysis in microsimulation"
+ },
+ {
+  "sample_no": 272,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 273,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 274,
+  "label": "include",
+  "notes": "managing uncertainty for conservation decisions"
+ },
+ {
+  "sample_no": 275,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 276,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 277,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 278,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 279,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 280,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 281,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 282,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 283,
+  "label": "include",
+  "notes": "Bayesian multicriteria analysis, value of research"
+ },
+ {
+  "sample_no": 284,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 285,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 286,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 287,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 288,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 289,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 290,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 291,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 292,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 293,
+  "label": "include",
+  "notes": "structured expert elicitation protocol for HTA"
+ },
+ {
+  "sample_no": 294,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 295,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 296,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 297,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 298,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ },
+ {
+  "sample_no": 299,
+  "label": "unsure",
+  "notes": "no abstract/too vague to judge"
+ },
+ {
+  "sample_no": 300,
+  "label": "exclude",
+  "notes": "no decision-under-uncertainty method"
+ }
+]
