@@ -1,0 +1,20 @@
+Gold sample frame summary (seed 20261205)
+Retained records: 11151; in scope: 11151; without abstract (excluded from frame): 4112
+Frame (retained with abstract): 7039
+Sample size: 400 (target 400)
+Sum of weights: 7039
+
+Frame prevalence of keyword hits vs hits in sample (items available for precision):
+  M01_DA       frame   939  sample 111  half-width@p=.8 ~ 0.07
+  M02_PROBABILISTIC frame   375  sample  49  half-width@p=.8 ~ 0.11
+  M03_BAYESIAN frame   441  sample  55  half-width@p=.8 ~ 0.10
+  M04_MCDA     frame   201  sample  41  half-width@p=.8 ~ 0.12
+  M05_TREES    frame   121  sample  30  half-width@p=.8 ~ 0.14
+  M06_OPTIMIZATION frame   275  sample  47  half-width@p=.8 ~ 0.11
+  M07_GAME     frame    72  sample  29  half-width@p=.8 ~ 0.14
+  M08_FUZZY    frame    54  sample  26  half-width@p=.8 ~ 0.15
+  M09_RDM      frame   111  sample  27  half-width@p=.8 ~ 0.15
+  M10_AI       frame   271  sample  41  half-width@p=.8 ~ 0.12
+  M11_REAL_OPTIONS frame    46  sample  26  half-width@p=.8 ~ 0.15
+  M12_EXPERT   frame   194  sample  34  half-width@p=.8 ~ 0.13
+  M13_BEHAVIORAL frame    65  sample  27  half-width@p=.8 ~ 0.15

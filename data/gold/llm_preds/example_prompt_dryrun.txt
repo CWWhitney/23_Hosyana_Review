@@ -1,0 +1,80 @@
+# LLM labelling prompt (Keeney codebook v0.1)
+
+Used for (a) blind subagent pre-coding of the gold sample and (b) the hybrid classifier (see `R/llm_hybrid_dryrun.R`, which fills `S1_FRAMING | Problem structuring / decision framing | Paper helps define the decision problem: who decides, what is decided, context, constraints, time horizon, structure of the problem. | include: Explicit structuring step (e.g. problem definition workshop, influence diagram or decision-tree structure, scoping of the decision). | exclude: Generic background sentence that a decision exists; model structure with no link to a decision.
+S2_OBJ_ALT | Objectives and alternatives (value-focused thinking) | Paper identifies or structures fundamental/means objectives, attributes, or generates/refines decision alternatives. | include: Objectives hierarchy, value-focused thinking, attribute selection, or explicit generation or screening of alternatives. | exclude: Alternatives merely listed as given inputs; outcome indicators with no link to objectives.
+S3_UNCERTAINTY | Uncertainty and probability assessment (incl. expert elicitation) | Paper characterises uncertainty about outcomes or parameters with probabilities, distributions, intervals, or elicited judgements. | include: Probability distributions or intervals are built, estimated, updated or elicited (data-based or expert-based). | exclude: Uncertainty only named; deterministic scenarios with no probabilities or ranges (see S6).
+S4_PREFERENCES | Preferences, values and trade-offs | Paper elicits or models decision-maker or stakeholder preferences, utilities, weights, risk attitude or trade-offs among objectives. | include: Utility/value functions, weights, swing weighting, AHP pairwise judgements, WTP, risk-attitude assessment. | exclude: Objectives listed without any weighting or trade-off; costs summed without preference modelling.
+S5_EVALUATION | Evaluation and optimisation of alternatives | Paper computes and compares alternatives (expected value/utility, ranking, cost-effectiveness, optimal choice). | include: Alternatives are quantitatively scored, ranked or optimised against outcomes. | exclude: Descriptive forecasting or prediction with no comparison of options.
+S6_SENSITIVITY | Sensitivity and robustness analysis | Paper tests how the recommended choice changes with inputs, assumptions or scenarios. | include: One-way/probabilistic sensitivity analysis, tornado, scenario or robustness/regret analysis applied to the decision outcome. | exclude: Sensitivity as a statistical metric (diagnostic sensitivity/specificity); a single scenario with no comparison.
+S7_VOI | Value of information | Paper quantifies or reasons about the value of reducing uncertainty before deciding (EVPI, EVPPI, EVSI, information-gap value). | include: Explicit VOI calculation or formal analysis of whether/what information to collect. | exclude: 'Information quality/accuracy' or diagnostic accuracy with no decision link.
+S8_IMPLEMENTATION | Implementation and communication | Paper addresses putting the analysis into use: communicating results/uncertainty, decision-maker uptake, tools or monitoring after the decision. | include: Decision-support tool deployed, results communicated to decision-makers, implementation or follow-up (adaptive monitoring) described. | exclude: Recommendations stated in the abstract only; software described with no decision-maker use.
+M01_DA | Decision analysis | Formal decision analysis incl. expected value/utility, VOI framing, decision theory. | include: Decision-analytic framework is the core approach. | exclude: Used only as the generic phrase 'decision making'.
+M02_PROBABILISTIC | Probabilistic methods | Monte Carlo, uncertainty/stochastic analysis, sensitivity analysis methods. | include: Probabilistic simulation or uncertainty propagation is a main method. | exclude: Probabilistic wording without a probabilistic model.
+M03_BAYESIAN | Bayesian methods | Bayesian inference, updating, networks, MCMC. | include: Bayesian inference or network is used. | exclude: 'Bayes' used only as a name or a passing reference.
+M04_MCDA | Multi-criteria decision analysis | MCDA/MCDM, AHP, outranking, MAUT. | include: MCDA is a main method. | exclude: Single-criterion cost-effectiveness; multi-objective optimisation only (use M06).
+M05_TREES | Decision trees / influence diagrams | Decision trees, influence diagrams, event/fault trees as decision tools. | include: Used to represent or solve a decision. | exclude: Classification/regression trees in machine learning.
+M06_OPTIMIZATION | Optimisation | Mathematical programming, stochastic/robust optimisation, metaheuristics. | include: Optimisation selects options or allocations. | exclude: Parameter fitting or calibration only.
+M07_GAME | Game theory | Strategic interaction between decision-makers. | include: Game-theoretic model is a main method. | exclude: 'Strategy' used loosely.
+M08_FUZZY | Fuzzy methods | Fuzzy sets/logic, possibility theory. | include: Fuzzy approach is used for imprecision. | exclude: Word 'fuzzy' in non-method sense.
+M09_RDM | Robust decision making / deep uncertainty | RDM, info-gap, minimax regret, adaptive management. | include: Decision rule built to perform across many futures. | exclude: Sensitivity analysis alone (use S6).
+M10_AI | Expert systems / AI | Expert systems, machine learning used inside a decision-support tool. | include: ML/AI is part of the decision-support method. | exclude: ML used only for prediction with no decision context.
+M11_REAL_OPTIONS | Real options | Option valuation of flexibility under uncertainty. | include: Option-pricing or real-options analysis used. | exclude: 'Options' meaning alternatives.
+M12_EXPERT | Delphi / structured expert judgement | Delphi, expert elicitation protocols, consensus methods. | include: Structured elicitation or consensus procedure is used. | exclude: Single informal expert opinion.
+M13_BEHAVIORAL | Behavioral decision theory | Cognitive bias, prospect theory, bounded rationality in decisions. | include: Behavioural theory is part of the decision-support approach or its evaluation. | exclude: Descriptive-only behavioural study (excluded by screening criteria).
+M99_OTHER | Other method (specify) | Decision-support method not covered by M01-M13 (e.g. cost-effectiveness/economic evaluation, simulation models, scoring). | include: None of M01-M13 fits; write the method name in notes. | exclude: Any case where an M01-M13 code fits.
+D01_HEALTH | Health and medicine | Clinical, public health, health policy. | include: Decision concerns health care or public health. | exclude: Health only as an example of a generic method.
+D02_AGRI_FOOD | Agriculture / food / nutrition | Crops, livestock, nutrition, food systems. | include: Decision concerns farming or food. | exclude: Generic land-use papers with no farming decision.
+D03_ENV_WATER | Environment / water / natural resources | Conservation, water, forestry, fisheries, climate adaptation. | include: Decision concerns natural resource or environmental management. | exclude: Pollution regulation framed purely as law.
+D04_ENERGY_ENGINEERING | Energy / engineering / infrastructure / safety | Energy, infrastructure, engineering design, industrial risk. | include: Decision concerns technical systems. | exclude: Software-only decisions (use D07).
+D05_BUSINESS_FINANCE | Business / finance / supply chain | Investment, operations, marketing, supply chains. | include: Decision concerns firms or markets. | exclude: Public-policy cost-benefit (use D06).
+D06_POLICY_DEV | Public policy / governance / development | Government, development, regulation, social policy. | include: Decision made by public bodies or development agencies. | exclude: Policy mentioned only as motivation.
+D07_IT_SECURITY | IT / security / defence | Software, cybersecurity, military, emergency decisions. | include: Decision concerns IT, security or defence. | exclude: Computing used only as a tool.
+D08_GENERIC | Generic / methodological | No specific application domain. | include: Paper is domain-independent, or only a toy example. | exclude: A real case exists (code its domain).
+D99_OTHER | Other domain (specify) | Domain not covered above. | include: Write the domain in notes. | exclude: Any case where D01-D08 fits.
+L1_DECISION | Level 1: decision on action | Choice among interventions/options to influence an outcome using current information (01_Introduction.Rmd, level 1). | include: Options for acting on the system are compared. | exclude: Only information gathering is decided.
+L2_INFORMATION | Level 2: decision on information gathering | Decision on resources to reduce uncertainty in a Level 1 decision (01_Introduction.Rmd, level 2). | include: Research, data, monitoring or measurement is chosen or prioritised by its decision value. | exclude: Data collection described with no decision on whether/what to collect.
+P0_NONE | No stakeholder involvement | Analysts only; no decision-makers or stakeholders participate. | include: Study is desk-based. | exclude: Experts or decision-makers are consulted.
+P1_EXPERTS | Experts consulted | Subject-matter experts provide inputs. | include: Experts give estimates or judgements. | exclude: Experts are authors only.
+P2_DECISION_MAKERS | Decision-makers involved | Actual decision-makers take part in framing, preferences or results review. | include: Decision-makers are named participants. | exclude: Hypothetical decision-maker.
+P3_STAKEHOLDERS | Wider stakeholders / participatory | Affected parties or the public participate. | include: Participatory process with stakeholders. | exclude: Survey of the public used only as data with no role in decision.
+U1_CHARACTERISED | Uncertainty characterised | Uncertainty is quantified or described (distributions, ranges, scenarios). | include: Quantification step exists. | exclude: Only named.
+U2_PROPAGATED | Uncertainty propagated to outcomes | Input uncertainty is carried through a model to outcomes or decision metrics. | include: Propagation (e.g. Monte Carlo) is performed. | exclude: Single-point model.
+U3_DECISION_RULE | Uncertainty shapes the decision rule | Choice uses expected value, risk attitude, robustness, regret or VOI. | include: Decision criterion explicitly depends on uncertainty. | exclude: Uncertainty reported after the choice.
+U4_COMMUNICATED | Uncertainty communicated | Uncertainty is presented to decision-makers. | include: Communication or visualisation of uncertainty described. | exclude: Table of intervals without interpretation for users.
+U5_MENTIONED | Mentioned only | Uncertainty is named but not treated. | include: Passing mention; flag for screening review (criterion 3). | exclude: Any treatment present.
+T1_EMPIRICAL | Empirical application | Method applied to a real decision or dataset. | include: Real case or data. | exclude: Hypothetical numbers.
+T2_ILLUSTRATIVE | Illustrative example | Hypothetical or toy example to demonstrate a method. | include: Invented or generic data. | exclude: Real case.
+T3_THEORY | Theory / methods development | New method, proof, or algorithm. | include: Primary contribution is methodological. | exclude: Application with minor adaptation.
+T4_REVIEW | Review / synthesis | Review of methods or applications. | include: Systematic, narrative or meta-review. | exclude: Primary study with literature background.
+T5_CONCEPTUAL | Conceptual / guidance | Framework, guidance or position paper. | include: No data or model. | exclude: Framework tested on a case (use T1).
+E0_NONE | No usable text | Title only or no abstract. | include: Abstract missing ('[no abstract]'); code 'unclear' on all stage codes. | exclude: Any abstract present.
+E1_ABSTRACT | Abstract only | Coded from title and abstract. | include: Full text not read. | exclude: Full text read.
+E2_EXCERPT | Abstract plus extracted features | Abstract plus keyword features or excerpts from fulltext_features.csv. | include: Excerpts or features checked. | exclude: Full text read.
+E3_FULLTEXT | Full text | Coded from the full text. | include: Full text read. | exclude: Abstract only.` and `{{RECORDS}}`). Not run in bulk; no paid API calls are made by this repository.
+
+## System prompt
+
+You are a coder for a methods review of decision-support methods under uncertainty. Code each record with the Keeney-based codebook below, using ONLY the title and abstract supplied. Follow these rules:
+
+1. Code what the paper DOES (built, elicited, computed, tested), not what it mentions.
+2. Multi-label: list every METHOD, STAGE, DOMAIN, LEVEL, STAKEHOLDER and UNC_ROLE code that applies. No primary method.
+3. Return `unclear` instead of guessing when the text is too short or vague. With title+abstract only, prefer `unclear` for S1, S2, S4, S8 unless stated.
+4. STUDY: exactly one of T1-T5 (or put all five in `unclear`). EVIDENCE is fixed to E1_ABSTRACT; the abstract is always present in this task.
+5. P0_NONE excludes P1-P3; U5_MENTIONED excludes U1-U4. Any S-code present implies L1 or L2.
+6. Do not use keyword matches as evidence; a method word in the text is not enough. Never use outside knowledge of the paper.
+7. Codes not listed in `present` or `unclear` are treated as absent (0).
+
+{{CODEBOOK}}
+
+## Output (JSON array only, one object per record)
+
+```json
+[{"id": 123, "present": ["M03_BAYESIAN", "S3_UNCERTAINTY", "D01_HEALTH", "L1_DECISION", "P0_NONE", "U2_PROPAGATED", "T1_EMPIRICAL", "E1_ABSTRACT"],
+  "unclear": ["S1_FRAMING"], "confidence": 2, "quote": "<=30 words supporting the main stage code"}]
+```
+
+`confidence`: 1 low, 2 medium, 3 high (overall for the record).
+
+
+--- first batch of records ---
+{"id":29,"year":2002,"title":"End-to-End Security in Active Networks","abstract":"Active network solutions have been proposed to many of the problems caused by the increasing heterogeneity of the Internet. These ystems allow nodes within the network to process data passing through in several ways. Allowing code from various sources to run on routers introduces numerous security concerns that have been addressed by research into safe languages, restricted execution environments, and other related areas. But little attention has been paid to an even more critical question: the effect on end-to-end security of active flow manipulation. This thesis first examines the threat model implicit in active networks. It develops a framework of security protocols in use at various layers of the networking stack, and their utility to multimedia transport and flow processing, and asks if it is reasonable to give active routers access to the plaintext of these flows. After considering the various security problem introduced, such as vulnerability to attacks on intermediaries or coercion, it concludes not. We then ask if active network systems can be built that maintain end-to-end security without seriously degrading the functionality they provide. We describe the design and analysis of three such protocols: a distributed packet filtering system that can be used to adjust multimedia bandwidth requirements and defend against denial-of-service attacks; an efficient composition of link and transport-layer reliability mechanisms that increases the performance of TCP over lossy wireless links; and a distributed watermarking servicethat can efficiently deliver media flows marked with the identity of their recipients. In all three cases, similar functionality is provided to designs that do not maintain end-to-end security. Finally, we reconsider traditional end-to-end arguments in both networking and security, and show that they have continuing importance for Internet design. Our watermarking work adds the concept of splitting trust throughout a network to that model; we suggest further applications of this idea."}
