@@ -13,11 +13,15 @@
 #' The snapshot date is the date of the newest commit touching `bib/bib_raw`;
 #' override with env `ZOTERO_SNAPSHOT_DATE=YYYY-MM-DD`.
 #'
+#' @param version `"v2"` (default, env `PRISMA_VERSION`): counts re-run on the re-synced
+#'   Zotero data from `data/prisma/v2`, `data/analysis/v2` and `gold_sample_v2.csv`
+#'   (see [build_resync_v2()]); `"v1"`: the original snapshot files.
 #' @param prisma_dir Directory with `prisma_counts_full.csv`,
 #'   `abstract_recovery_report.md` and `zotero_resync_counts.csv`.
 #' @param analysis_dir Directory with `analysis_table.csv` and `matrix_gaps.csv`.
 #' @param gold_dir Directory with the gold sample, AI pre-codes, coder assignment and
 #'   gold labels.
+#' @param gold_file File name of the gold sample inside `gold_dir`.
 #' @param bib_dir Directory with the raw `.bib` exports; only used to look up the
 #'   snapshot date from the git history.
 #' @param out_dir Directory for `prisma_flow.png` and `prisma_flow.pdf`.
@@ -31,12 +35,14 @@
 #' @return Invisibly, the figure as a ggplot object.
 #' @family prisma
 #' @export
-make_prisma_flow <- function(prisma_dir = here::here("data", "prisma"),
-                             analysis_dir = here::here("data", "analysis"),
+make_prisma_flow <- function(version = Sys.getenv("PRISMA_VERSION", "v2"),
+                             prisma_dir = here::here("data", "prisma", if (version == "v2") "v2"),
+                             analysis_dir = here::here("data", "analysis", if (version == "v2") "v2"),
                              gold_dir = here::here("data", "gold"),
+                             gold_file = if (version == "v2") "gold_sample_v2.csv" else "gold_sample.csv",
                              bib_dir = here::here("bib", "bib_raw"),
                              out_dir = here::here("figures"),
-                             resync_pending = !identical(tolower(Sys.getenv("PRISMA_RESYNC_PENDING", "true")), "false"),
+                             resync_pending = if (version == "v2") FALSE else !identical(tolower(Sys.getenv("PRISMA_RESYNC_PENDING", "true")), "false"),
                              snapshot_date = Sys.getenv("ZOTERO_SNAPSHOT_DATE", "")) {
   # ---------------- data readers (NA when missing) ----------------
   rd <- function(path) if (file.exists(path)) utils::read.csv(path, stringsAsFactors = FALSE, check.names = FALSE) else NULL
@@ -57,6 +63,7 @@ make_prisma_flow <- function(prisma_dir = here::here("data", "prisma"),
   }
   minus <- function(a, b) if (is.na(a) || is.na(b)) NA_real_ else a - b
 
+  gold_ids <- rd(file.path(gold_dir, gold_file))$id
   pc <- rd(file.path(prisma_dir, "prisma_counts_full.csv"))
   at <- rd(file.path(analysis_dir, "analysis_table.csv"))
   gap <- rd(file.path(analysis_dir, "matrix_gaps.csv"))
@@ -90,6 +97,13 @@ make_prisma_flow <- function(prisma_dir = here::here("data", "prisma"),
     read = cnt(pc, "Included (manual"),
     unrev = cnt(pc, "Included (not manually"),
     inc = cnt(pc, "TOTAL included"),
+    snap_inc = cnt(pc, "Included, snapshot total"),
+    rs_removed = cnt(pc, "Zotero re-sync: removed"),
+    rs_retr = cnt(pc, "Zotero re-sync: retracted"),
+    rs_moved = cnt(pc, "Zotero re-sync: moved"),
+    rs_new = cnt(pc, "Zotero re-sync: new items, not"),
+    rs_new_abs = cnt(pc, "Zotero re-sync: new items with"),
+    rs_new_miss = cnt(pc, "Zotero re-sync: new items without"),
     doi = cnt(pc, "DOI: total"),
     ab_orig = cnt(pc, "Abstract: already"),
     ab_tot = cnt(pc, "Abstract: total"),
@@ -99,19 +113,19 @@ make_prisma_flow <- function(prisma_dir = here::here("data", "prisma"),
     rec_q = rep_n("^- In human review queue"),
     rec_miss = rep_n("^- Missing after"),
     with_text = rep_n("^- Records with any text"),
-    gold = nrow_or_na(file.path(gold_dir, "gold_sample.csv")),
+    gold = nrow_or_na(file.path(gold_dir, gold_file)),
     ai_gold = if (file.exists(file.path(gold_dir, "ai_precoded", "AI_PRECODED_long_NOT_HUMAN.csv"))) {
-      length(unique(rd(file.path(gold_dir, "ai_precoded", "AI_PRECODED_long_NOT_HUMAN.csv"))$id))
+      length(intersect(rd(file.path(gold_dir, "ai_precoded", "AI_PRECODED_long_NOT_HUMAN.csv"))$id, gold_ids))
     } else {
       NA_real_
     },
     coders = {
       a <- rd(file.path(gold_dir, "coder_assignment.csv"))
-      if (is.null(a)) NA_real_ else length(unique(a$coder))
+      if (is.null(a)) NA_real_ else length(unique(a$coder[a$id %in% gold_ids]))
     },
     dbl = {
       a <- rd(file.path(gold_dir, "coder_assignment.csv"))
-      if (is.null(a)) NA_real_ else sum(as.logical(a$double_coded))
+      if (is.null(a)) NA_real_ else sum(as.logical(a$double_coded[a$id %in% gold_ids]))
     },
     # human-returned gold labels only exist once gold_labels.csv (adjudicated) exists
     gold_h = {
@@ -241,7 +255,17 @@ make_prisma_flow <- function(prisma_dir = here::here("data", "prisma"),
 
   # --- connector row 1 -> row 2 ------------------------------------------
   A(206, R1 - 22, 42, 20, 10, 32, "down")
-  T(206, R1 - 36, paste0("Included\n", fm(D$inc)), 2.9, "bold")
+  resync_on <- !is.na(D$rs_removed)
+  T(206, R1 - 36, paste0("Included\n", fm(D$inc), if (resync_on) "\nafter re-sync" else ""), 2.9, "bold")
+  if (resync_on) {
+    # exclusions caused by the Zotero re-sync, and new items not yet screened
+    T(172, 100, "Excluded after Zotero re-sync", 2.7, "bold")
+    E(172, 93, 19, 4.4, "step", paste0("Removed from Zotero: ", fm(D$rs_removed), "\n(no longer in library)"), 2.2)
+    E(172, 84.5, 19, 4.4, "step", paste0("Retracted (Crossref/Zotero): ", fm(D$rs_retr), "\n(flagged for removal)"), 2.2)
+    E(172, 76, 19, 4.4, "cls", paste0("Moved to other collection: ", fm(D$rs_moved), "\n(kept in, flagged)"), 2.2)
+    T(136, 100, "New in Zotero since snapshot", 2.7, "bold")
+    E(136, 91.5, 17, 6, "pend", paste0("NOT yet screened: ", fm(D$rs_new), "\nabstract ", fm(D$rs_new_abs), ", missing ", fm(D$rs_new_miss)), 2.2)
+  }
 
   # --- Row 2 (flows left) ------------------------------------------------
   # 4 Data enrichment
@@ -299,15 +323,21 @@ make_prisma_flow <- function(prisma_dir = here::here("data", "prisma"),
   T(0, 206, "Following PRISMA: Preferred Reporting Items for Systematic Reviews and Meta-Analyses. All numbers are read from the repository data.", 3.8, hjust = 0)
   rs <- rd(file.path(prisma_dir, "zotero_resync_counts.csv"))
   rsn <- function(start) cnt(rs, start)
-  note <- paste0("Zotero snapshot of ", snapshot_date, if (resync_pending) "; flow counts above are the snapshot, not yet updated for the re-sync." else ".")
+  rs_md <- file.path(prisma_dir, "zotero_resync_report.md")
+  rs_date <- if (file.exists(rs_md)) sub(".*compared on ([0-9-]+).*", "\\1", grep("compared on", readLines(rs_md), value = TRUE)[1]) else NA
+  note <- if (!resync_pending && !is.na(rs_date) && nzchar(rs_date)) {
+    paste0("Zotero snapshot of ", snapshot_date, "; re-synced ", rs_date, " against the live Zotero library (read-only copy of zotero.sqlite).")
+  } else {
+    paste0("Zotero snapshot of ", snapshot_date, if (resync_pending) "; flow counts above are the snapshot, not yet updated for the re-sync." else ".")
+  }
   resync_note <- if (is.null(rs)) {
     "Zotero re-sync: not run yet."
   } else {
     paste0(
-      "Zotero re-sync (live library vs snapshot, not yet re-screened): ", fm(rsn("New in Zotero")), " new items (", fm(rsn("  of new")),
+      "Zotero re-sync (live library vs snapshot; new items not yet screened): ", fm(rsn("New in Zotero")), " new items (", fm(rsn("  of new")),
       " with abstract); of included records ", fm(rsn("Snapshot records removed")), " removed from Zotero, ", fm(rsn("Snapshot records moved")),
       " moved out of the export collections, ", fm(rsn("Snapshot records edited")), " edited; ", fm(rsn("Retracted (Zotero")),
-      " retracted (Crossref/Zotero). Gold sample records affected: ", fm(rsn("Gold sample")), "."
+      " retracted (Crossref/Zotero). Gold sample: ", fm(rsn("Gold sample")), " removed/retracted records dropped, ", fm(D$gold), " left (not redrawn)."
     )
   }
   T(0, -50.5, resync_note, 2.6, "italic", hjust = 0)

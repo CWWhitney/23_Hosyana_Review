@@ -4,9 +4,9 @@ A systematic review of decision-support methods, coded by method, decision-analy
 
 ## Current state (from `data/`)
 
-- 12,625 records in the Zotero exports (`bib/bib_raw/*.bib`); 11,151 included after de-duplication and screening (`data/prisma/prisma_counts_full.csv`).
-- 7,039 included records had an abstract after enrichment; abstract recovery (Zotero full text, Semantic Scholar, Europe PMC) raised this to 8,949 records with usable text (`data/prisma/abstract_recovery_report.md`). 2,140 have no text.
-- Gold sample: 400 records drawn from the abstract frame (`data/gold/frame_summary.txt`). Human coding sheets exist; classifier evaluation is run on them.
+- 12,625 records in the Zotero exports (`bib/bib_raw/*.bib`); 11,151 included after de-duplication and screening, 11,093 after the Zotero re-sync (50 removed from Zotero, 8 retracted; 73 new items not yet screened) (`data/prisma/v2/prisma_counts_full.csv`; the v1 files keep the pre-re-sync numbers).
+- 7,039 included records had an abstract after enrichment; abstract recovery (Zotero full text, Semantic Scholar, Europe PMC) raised this to 8,949 records with usable text (`data/prisma/abstract_recovery_report.md`). 2,140 have no text. After the re-sync (v2): 6,991 abstracts, 8,900 with usable text, 2,193 without (`data/prisma/v2/`).
+- Gold sample: 400 records drawn (394 in `data/gold/gold_sample_v2.csv` after dropping 3 records removed from Zotero and 3 retracted ones; not redrawn) from the abstract frame (`data/gold/frame_summary.txt`). Human coding sheets exist; classifier evaluation is run on them.
 - The method x stage x domain matrix is PROVISIONAL (keyword and AI labels) until gold labels cover it.
 
 ## Package and pipeline map
@@ -42,7 +42,7 @@ API steps (abstract recovery, LLM labelling) need network access and, for LLM la
 
 ## Regenerating the PRISMA flow figure
 
-`Rscript inst/scripts/make_prisma_flow.R` (project root) or `make_prisma_flow()` rebuilds `figures/prisma_flow.png` and `.pdf` from the data files; every number is read from `data/` and missing numbers show as "pending". After a Zotero re-sync, re-run the pipeline steps above, then run `PRISMA_RESYNC_PENDING=false Rscript inst/scripts/make_prisma_flow.R` to drop the "re-sync pending" footnote (set `ZOTERO_SNAPSHOT_DATE=YYYY-MM-DD` to override the snapshot date, otherwise taken from the last commit touching `bib/bib_raw`). `02_Review.Rmd` includes the PNG.
+`Rscript inst/scripts/make_prisma_flow.R` (project root) or `make_prisma_flow()` rebuilds `figures/prisma_flow.png` and `.pdf` from the v2 data files (`PRISMA_VERSION=v1` reproduces the pre-re-sync figure); every number is read from `data/` and missing numbers show as "pending". The Zotero re-sync is built with `Rscript inst/scripts/build_resync_v2.R` (no paid calls), which writes `data/prisma/v2/`, `data/analysis/v2/`, `figures/v2/`, `data/fulltext/v2/` and `data/gold/gold_sample_v2.csv`. Set `ZOTERO_SNAPSHOT_DATE=YYYY-MM-DD` to override the snapshot date. `02_Review.Rmd` includes the PNG.
 
 ## Legacy keyword workflow
 

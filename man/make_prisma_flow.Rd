@@ -5,17 +5,23 @@
 \title{PRISMA-style process flow for the whole review (chevron layout)}
 \usage{
 make_prisma_flow(
-  prisma_dir = here::here("data", "prisma"),
-  analysis_dir = here::here("data", "analysis"),
+  version = Sys.getenv("PRISMA_VERSION", "v2"),
+  prisma_dir = here::here("data", "prisma", if (version == "v2") "v2"),
+  analysis_dir = here::here("data", "analysis", if (version == "v2") "v2"),
   gold_dir = here::here("data", "gold"),
+  gold_file = if (version == "v2") "gold_sample_v2.csv" else "gold_sample.csv",
   bib_dir = here::here("bib", "bib_raw"),
   out_dir = here::here("figures"),
-  resync_pending = !identical(tolower(Sys.getenv("PRISMA_RESYNC_PENDING", "true")),
-    "false"),
+  resync_pending = if (version == "v2") FALSE else
+    !identical(tolower(Sys.getenv("PRISMA_RESYNC_PENDING", "true")), "false"),
   snapshot_date = Sys.getenv("ZOTERO_SNAPSHOT_DATE", "")
 )
 }
 \arguments{
+\item{version}{\code{"v2"} (default, env \code{PRISMA_VERSION}): counts re-run on the re-synced
+Zotero data from \code{data/prisma/v2}, \code{data/analysis/v2} and \code{gold_sample_v2.csv}
+(see \code{\link[=build_resync_v2]{build_resync_v2()}}); \code{"v1"}: the original snapshot files.}
+
 \item{prisma_dir}{Directory with \code{prisma_counts_full.csv},
 \code{abstract_recovery_report.md} and \code{zotero_resync_counts.csv}.}
 
@@ -23,6 +29,8 @@ make_prisma_flow(
 
 \item{gold_dir}{Directory with the gold sample, AI pre-codes, coder assignment and
 gold labels.}
+
+\item{gold_file}{File name of the gold sample inside \code{gold_dir}.}
 
 \item{bib_dir}{Directory with the raw \code{.bib} exports; only used to look up the
 snapshot date from the git history.}
@@ -55,9 +63,12 @@ override with env \code{ZOTERO_SNAPSHOT_DATE=YYYY-MM-DD}.
 }
 \seealso{
 Other prisma:
+\code{\link[=build_resync_v2]{build_resync_v2()}},
+\code{\link[=drop_gold_affected]{drop_gold_affected()}},
 \code{\link[=prisma_counts_final]{prisma_counts_final()}},
 \code{\link[=prisma_counts_full]{prisma_counts_full()}},
 \code{\link[=prisma_counts_screening]{prisma_counts_screening()}},
-\code{\link[=prisma_screening_counts]{prisma_screening_counts()}}
+\code{\link[=prisma_screening_counts]{prisma_screening_counts()}},
+\code{\link[=resync_class]{resync_class()}}
 }
 \concept{prisma}

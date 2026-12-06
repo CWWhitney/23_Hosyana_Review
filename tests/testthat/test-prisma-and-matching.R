@@ -33,3 +33,28 @@ test_that("prisma_screening_counts reports included as NA until screening is com
   res2 <- prisma_screening_counts(base, recs, llm)
   expect_equal(res2$counts$n[startsWith(res2$counts$item, "INCLUDED")], 2)
 })
+
+resync_master <- function() {
+  data.frame(
+    id = 1:7,
+    status = c("included", "included", "included", "included", "included", "removed", "new_unscreened"),
+    zotero_status = c("unchanged", "removed_from_zotero", "unchanged", "moved_out_of_export_collections", "removed_from_zotero", "removed_from_zotero", "new"),
+    retracted = c(FALSE, FALSE, TRUE, FALSE, TRUE, FALSE, FALSE),
+    retraction_source = c(NA, NA, "crossref:x", NA, "crossref:y", NA, NA)
+  )
+}
+
+test_that("resync_class excludes removed and retracted, keeps moved-out flagged", {
+  expect_equal(
+    resync_class(resync_master()),
+    c("retained", "removed_from_zotero", "retracted", "moved_out_flagged", "removed_from_zotero", "not_included", "new_unscreened")
+  )
+})
+
+test_that("drop_gold_affected drops removed/retracted records only and does not refill", {
+  g <- drop_gold_affected(data.frame(id = 1:4, key = letters[1:4]), resync_master())
+  expect_equal(g$kept$id, c(1, 4))
+  expect_equal(g$kept$zotero_flag, c("", "moved_out_of_export_collections_kept"))
+  expect_equal(g$dropped$id, c(2, 3))
+  expect_match(g$dropped$drop_reason[2], "retracted")
+})

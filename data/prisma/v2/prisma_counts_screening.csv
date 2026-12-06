@@ -1,0 +1,31 @@
+stage,item,n,source
+identification,"Google Scholar (reported, April-July 2023)",17600,search_results/Systematic_Review-Sankey.csv
+identification,Web of Science (reported),14,search_results/Systematic_Review-Sankey.csv
+identification,CABI (reported),13,02_Review.Rmd
+library,Records in Zotero exports (bib/bib_raw/*.bib),12625,this script
+dedup,Removed: same citekey (exported twice),1100,this script
+dedup,Removed: same DOI,7,this script
+dedup,Removed: same title + year,53,this script
+dedup,"Removed: same work, other year/version (checked by hand)",15,duplicates_reviewed.csv
+screening,Removed: manual 'bin' tag,257,this script
+screening,"Removed: auto rule, invalid document type",6,this script
+screening,"Removed: auto rule, non-scientific",36,this script
+screening,"Removed: auto rule, preprint with published version",0,this script
+screening,"Removed: auto rule, irrelevant content",0,this script
+resync,Zotero re-sync: removed from Zotero (were included),50,records_master_v2.csv
+resync,Zotero re-sync: retracted per Crossref/Zotero (were included),8,records_master_v2.csv
+resync,"Zotero re-sync: moved to other collection, kept and flagged (were included)",14,records_master_v2.csv
+resync,"Zotero re-sync: new items, not yet screened",73,records_master_v2.csv
+resync,Zotero re-sync: new items with abstract,13,records_master_v2.csv
+resync,Zotero re-sync: new items without abstract,60,records_master_v2.csv
+retained,Retained after dedup and automatic rules (NOT included; not yet screened),11093,records_for_screening.csv
+retained,  of which read by hand before protocol ('read' tag),88,records_for_screening.csv
+ta_screening,Screened on title/abstract (calibrated LLM v2),0,llm_screening_v2.csv
+ta_screening,Not yet screened,11093,llm_screening_v2.csv
+ta_screening,T/A: include,0,llm_screening_v2.csv
+ta_screening,T/A: exclude,0,llm_screening_v2.csv
+ta_screening,"T/A: unsure, sent to full-text check",0,llm_screening_v2.csv
+fulltext,Full-text decided: include,0,fulltext_decisions.csv
+fulltext,Full-text decided: exclude,0,fulltext_decisions.csv
+fulltext,Full-text pending (data/screening/fulltext_queue.csv),0,fulltext_queue.csv
+included,INCLUDED (reported only when T/A screening and full text are both complete; NA until then),NA,this script

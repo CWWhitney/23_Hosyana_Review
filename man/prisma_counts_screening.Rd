@@ -38,9 +38,12 @@ rows mean "retained".
 }
 \seealso{
 Other prisma:
+\code{\link[=build_resync_v2]{build_resync_v2()}},
+\code{\link[=drop_gold_affected]{drop_gold_affected()}},
 \code{\link[=make_prisma_flow]{make_prisma_flow()}},
 \code{\link[=prisma_counts_final]{prisma_counts_final()}},
 \code{\link[=prisma_counts_full]{prisma_counts_full()}},
-\code{\link[=prisma_screening_counts]{prisma_screening_counts()}}
+\code{\link[=prisma_screening_counts]{prisma_screening_counts()}},
+\code{\link[=resync_class]{resync_class()}}
 }
 \concept{prisma}
