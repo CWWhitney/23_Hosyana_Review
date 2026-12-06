@@ -1,0 +1,50 @@
+Package: hosyanaR
+Title: Pipeline for the Hosyana Review of Decision-Support Methods
+Version: 0.1.0
+Authors@R: 
+    person("Cory", "Whitney", email = "cory.whitney@uni-bonn.de", role = c("aut", "cre"),
+           comment = c(ORCID = "0000-0003-4988-4583"))
+Description: Functions behind the Hosyana systematic review of decision-support
+    methods: Zotero/bibliography import and de-duplication, DOI and abstract
+    enrichment, PRISMA counts and flow figure, relevance screening, gold-sample
+    construction, human and classifier agreement (Cohen and Fleiss kappa), and the
+    method x decision-stage x domain matrix outputs. The functions read and write
+    the project's data directory (data/, bib/, figures/) and are meant to be used
+    from a clone of the repository; the bookdown report (index.Rmd, 0x_*.Rmd)
+    lives next to the package and is excluded from the package build.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Depends: 
+    R (>= 4.1.0)
+Imports: 
+    DBI,
+    dplyr,
+    ggforce,
+    ggplot2,
+    htmlwidgets,
+    here,
+    httr2,
+    jsonlite,
+    patchwork,
+    plotly,
+    purrr,
+    ragg,
+    readr,
+    readxl,
+    RSQLite,
+    scales,
+    stringdist,
+    stringi,
+    stats,
+    stringr,
+    tibble,
+    tidyr,
+    utils
+Suggests: 
+    testthat (>= 3.0.0),
+    knitr,
+    rmarkdown,
+    withr
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.0.0

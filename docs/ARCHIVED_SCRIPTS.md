@@ -2,11 +2,11 @@
 
 These scripts were used at some point in the review but are no longer part of the active pipeline. They were removed from the working tree and are kept in git under local annotated tags (tags are not pushed unless you push them: `git push origin 'refs/tags/archive/*'`).
 
-Restore one file to inspect it: `git show <tag>:R/<file>` (or `git show <tag>:R/<file> > R/<file>` to put it back). Restore a directory: `git checkout <tag> -- <dir>`. Data files produced by these scripts were **not** deleted.
+Restore one file to inspect it: `git show <tag>:R/<file>` (or `git show <tag>:R/<file> > archive/<file>` to put it back; do not restore into `R/`, which is now the hosyanaR package source and is loaded as a whole). Restore a directory: `git checkout <tag> -- <dir>`. Data files produced by these scripts were **not** deleted.
 
 > **Never rerun `make_coder_sheets.R` or `make_gold_sheets.R`.** They write blank coder sheets and would overwrite the human-coded sheets in `data/screening/coder_sheets/` and `data/gold/human_sheets/`.
 
-Still active, to archive after the final gold draw (after the Zotero re-sync): `R/make_gold_sample.R`.
+Still active, to archive after the final gold draw (after the Zotero re-sync): `R/make_gold_sample.R` (function `make_gold_sample()`, wrapper `inst/scripts/make_gold_sample.R`).
 
 ## `archive/coder-sheets-v1`
 
@@ -42,10 +42,10 @@ Retired: a process test only, replaced by the real human coders.
 
 | Script | What it did | Replaced by |
 |---|---|---|
-| `R/plot_sankey.R` | `plot_sankey()` used for the decade Sankeys | matrices from `R/make_matrix_outputs.R` |
-| `R/plot_prisma.R` | `plot_prisma()` ggplot PRISMA figure (`figures/02_PRISMA_Flow.png`) | `R/make_prisma_flow.R` (`figures/prisma_flow.png`) |
+| `R/plot_sankey.R` | `plot_sankey()` used for the decade Sankeys | matrices from `inst/scripts/make_matrix_outputs.R` |
+| `R/plot_prisma.R` | `plot_prisma()` ggplot PRISMA figure (`figures/02_PRISMA_Flow.png`) | `inst/scripts/make_prisma_flow.R` (`figures/prisma_flow.png`) |
 
-`03_Data_Import_Pre_Processing.Rmd` now includes `figures/prisma_flow.png`. The legacy Sankey appendix in `index.Rmd` is off by default (`run_legacy_sankey <- FALSE`); to run it, restore `R/plot_sankey.R` first.
+`03_Data_Import_Pre_Processing.Rmd` now includes `figures/prisma_flow.png`. The legacy Sankey appendix in `index.Rmd` is off by default (`run_legacy_sankey <- FALSE`); to run it, restore `plot_sankey.R` into `archive/` first (see above; not into `R/`).
 
 ## `archive/legacy-pipeline`
 
@@ -59,4 +59,4 @@ First-generation keyword classifier, reading `bib/bib_raw/*.bib` directly (preda
 | Script | What it did | Why retired |
 |---|---|---|
 | `R/diagnose_missing_abstracts.R` | One-off diagnosis of records without abstracts (`data/prisma/missing_abstracts_diagnosis*.csv`) | Superseded by the `recover_*` scripts and their report; nothing read its outputs |
-| `R/fulltext_abstract.R` | Helpers reading Zotero full-text cache (`ft_abstract_for_record()` etc.) | Functions moved unchanged into `R/recover_common.R`; `recover_abstracts_local.R` and `fulltext_features.R` now source that |
+| `R/fulltext_abstract.R` | Helpers reading Zotero full-text cache (`ft_abstract_for_record()` etc.) | Functions moved unchanged into one file per function in `R/` (`ft_abstract_for_record.R`, `read_ft_text.R`, `title_in_text.R`, `abstract_from_text.R`, ...); `recover_abstracts_local()` and `fulltext_features()` now call them |

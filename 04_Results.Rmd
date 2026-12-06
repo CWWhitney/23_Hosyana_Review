@@ -1,7 +1,10 @@
 # Results
 
 ```{r results_setup, include=FALSE}
-source("R/labels.R"); source("R/plot_matrix.R")
+if (!"hosyanaR" %in% loadedNamespaces()) {
+  if (requireNamespace("pkgload", quietly = TRUE) && file.exists("DESCRIPTION")) pkgload::load_all(".", quiet = TRUE) else library(hosyanaR)
+}
+MIN_CELL <- min_cell()
 fm <- function(x) format(x, big.mark = ",")
 pc <- function(x) paste0(round(100 * x, 1), "%")
 if (!exists("pn")) {

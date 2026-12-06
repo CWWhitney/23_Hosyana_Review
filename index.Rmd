@@ -58,6 +58,14 @@ suppressPackageStartupMessages({
   library(bibtex)
 })
 
+# hosyanaR: the project's package (functions in R/). Loaded from the working tree when
+# pkgload is available, otherwise from the installed package.
+if (requireNamespace("pkgload", quietly = TRUE) && file.exists("DESCRIPTION")) {
+  pkgload::load_all(".", quiet = TRUE)
+} else {
+  library(hosyanaR)
+}
+
 # Generate bibliography for packages
 packages_to_cite <- c("knitr", "dplyr", "ggplot2", "bib2df", "bibtex", "DT", "purrr", "stringr")
 knitr::write_bib(packages_to_cite, "bib/packages.bib")
@@ -407,11 +415,12 @@ cat("3. **index.html** - This comprehensive analysis report\n")
 
 # Appendix: Legacy decade Sankeys (superseded)
 
-The decade Sankeys are kept for reference. They do not run by default (set `run_legacy_sankey <- TRUE` in the setup chunk and first restore `R/plot_sankey.R` from tag `archive/sankey-prisma-legacy`, see `docs/ARCHIVED_SCRIPTS.md`); the headline outputs are the matrices in the Results section.
+The decade Sankeys are kept for reference. They do not run by default (set `run_legacy_sankey <- TRUE` in the setup chunk and first restore `plot_sankey.R` into `archive/` from tag `archive/sankey-prisma-legacy`, see `docs/ARCHIVED_SCRIPTS.md`); the headline outputs are the matrices in the Results section.
 
 ```{r sankey_plots, eval=run_legacy_sankey}
-# plot_sankey() lives in the archive: git show archive/sankey-prisma-legacy:R/plot_sankey.R > R/plot_sankey.R
-source("R/plot_sankey.R")
+# plot_sankey() lives in the archive: git show archive/sankey-prisma-legacy:R/plot_sankey.R > archive/plot_sankey.R
+# (R/ is now the package source; keep the restored file out of the package, e.g. in archive/, and source() it from there)
+source("archive/plot_sankey.R")
 
 # Create decade-specific Sankey plots with consistent formatting
 create_decade_sankey_consistent <- function(data, target_decade, top_n = 8) {

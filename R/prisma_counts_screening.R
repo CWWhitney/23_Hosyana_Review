@@ -1,48 +1,37 @@
-# ============================================================
-# PRISMA counts with honest "included" logic + full-text queue.
-# Run: Rscript R/prisma_counts_screening.R
-# Reads:  data/prisma/prisma_counts.csv (identification -> dedup -> removal),
-#         data/screening/records_for_screening.csv,
-#         data/screening/llm_screening_v2.csv (optional; absent = T/A screening not done)
-# Writes: data/prisma/prisma_counts_screening.csv, data/screening/fulltext_queue.csv
-# prisma_counts_full.csv is NOT changed. Its "included" rows mean "retained".
-# ============================================================
-suppressMessages({library(dplyr); library(readr); library(tibble)})
-base <- read_csv("data/prisma/prisma_counts.csv", show_col_types = FALSE)
-recs <- read_csv("data/screening/records_for_screening.csv", show_col_types = FALSE)
-stopifnot(nrow(recs) == base$n[base$item == "TOTAL included"])
+#' PRISMA counts with honest "included" logic and the full-text queue (runner)
+#'
+#' @description
+#' Reads the counts up to removal, the records retained for screening, the optional
+#' T/A screening results (absent = T/A screening not done) and optional full-text
+#' decisions; computes the counts with [prisma_screening_counts()] and writes them
+#' with the full-text queue. `prisma_counts_full.csv` is NOT changed. Its "included"
+#' rows mean "retained".
+#'
+#' @param counts_file Counts up to removal (`prisma_counts.csv`).
+#' @param records_file Records retained for screening (`records_for_screening.csv`).
+#' @param llm_file Optional T/A screening results (`llm_screening_v2.csv`).
+#' @param fulltext_file Optional full-text decisions (columns `id`, `decision`).
+#' @param out_file Output path for the screening counts.
+#' @param queue_file Output path for the full-text queue.
+#'
+#' @return Invisibly, the screening counts tibble (also written to `out_file`).
+#' @family prisma
+#' @export
+prisma_counts_screening <- function(counts_file = here::here("data", "prisma", "prisma_counts.csv"),
+                                    records_file = here::here("data", "screening", "records_for_screening.csv"),
+                                    llm_file = here::here("data", "screening", "llm_screening_v2.csv"),
+                                    fulltext_file = here::here("data", "screening", "fulltext_decisions.csv"),
+                                    out_file = here::here("data", "prisma", "prisma_counts_screening.csv"),
+                                    queue_file = here::here("data", "screening", "fulltext_queue.csv")) {
+  base <- read_csv(counts_file, show_col_types = FALSE)
+  recs <- read_csv(records_file, show_col_types = FALSE)
+  llm <- if (file.exists(llm_file)) read_csv(llm_file, show_col_types = FALSE) else NULL
+  ft <- if (file.exists(fulltext_file)) read_csv(fulltext_file, show_col_types = FALSE) else NULL
 
-llm_f <- "data/screening/llm_screening_v2.csv"
-fulltext_f <- "data/screening/fulltext_decisions.csv"     # optional: id, decision (include/exclude)
-llm <- if (file.exists(llm_f)) read_csv(llm_f, show_col_types = FALSE) else tibble(id = integer(), decision = character(), reason = character())
-ft  <- if (file.exists(fulltext_f)) read_csv(fulltext_f, show_col_types = FALSE) else tibble(id = integer(), decision = character())
-
-d <- recs |> select(id, key, year, title, abstract, tag_read) |>
-  left_join(select(llm, id, ta = decision, ta_reason = reason), by = "id") |>
-  left_join(select(ft, id, ft = decision), by = "id")
-n_ta_done <- sum(!is.na(d$ta))
-screening_complete <- n_ta_done == nrow(d)
-
-queue <- filter(d, ta == "unsure", is.na(ft)) |>
-  transmute(id, key, year, title, abstract, ta_reason, fulltext_decision = "", fulltext_notes = "")
-write_csv(queue, "data/screening/fulltext_queue.csv")
-
-n_ft_pending <- nrow(queue)
-n_incl <- if (screening_complete && n_ft_pending == 0) sum(d$ta == "include" | d$ft == "include", na.rm = TRUE) else NA
-
-out <- bind_rows(
-  base |> filter(stage != "included") |> select(stage, item, n, source),
-  tribble(~stage, ~item, ~n, ~source,
-    "retained", "Retained after dedup and automatic rules (NOT included; not yet screened)", nrow(d), "records_for_screening.csv",
-    "retained", "  of which read by hand before protocol ('read' tag)", sum(d$tag_read), "records_for_screening.csv",
-    "ta_screening", "Screened on title/abstract (calibrated LLM v2)", n_ta_done, "llm_screening_v2.csv",
-    "ta_screening", "Not yet screened", nrow(d) - n_ta_done, "llm_screening_v2.csv",
-    "ta_screening", "T/A: include", sum(d$ta == "include", na.rm = TRUE), "llm_screening_v2.csv",
-    "ta_screening", "T/A: exclude", sum(d$ta == "exclude", na.rm = TRUE), "llm_screening_v2.csv",
-    "ta_screening", "T/A: unsure, sent to full-text check", sum(d$ta == "unsure", na.rm = TRUE), "llm_screening_v2.csv",
-    "fulltext", "Full-text decided: include", sum(d$ft == "include", na.rm = TRUE), "fulltext_decisions.csv",
-    "fulltext", "Full-text decided: exclude", sum(d$ft == "exclude", na.rm = TRUE), "fulltext_decisions.csv",
-    "fulltext", "Full-text pending (data/screening/fulltext_queue.csv)", n_ft_pending, "fulltext_queue.csv",
-    "included", "INCLUDED (reported only when T/A screening and full text are both complete; NA until then)", n_incl, "this script"))
-write_csv(out, "data/prisma/prisma_counts_screening.csv")
-print(as.data.frame(select(out, stage, item, n)[out$stage %in% c("retained", "ta_screening", "fulltext", "included"), ]))
+  res <- prisma_screening_counts(base, recs, llm, ft)
+  write_csv(res$queue, queue_file)
+  out <- res$counts
+  write_csv(out, out_file)
+  print(as.data.frame(select(out, stage, item, n)[out$stage %in% c("retained", "ta_screening", "fulltext", "included"), ]))
+  invisible(out)
+}

@@ -1,85 +1,104 @@
-# ============================================================
-# HUMAN agreement analysis for the three returned coder sheets
-# (Cory, Dorcas, Prajna; 300 records each; data/screening/coder_sheets/human_filled/).
-# Run: Rscript R/human_agreement.R
-# Output: data/screening/human_agreement/ (all files are HUMAN labels unless the
-#   file name says AI or triage). No API calls.
-# Comparison columns: AI-filled sheets (blind subagents, NOT human) and the earlier
-# triage in validation_sample_key.csv. The paid LLM v2 screen has not been run.
-# ============================================================
-suppressMessages({library(dplyr); library(tidyr); library(readr); library(readxl); library(purrr); library(stringr)})
-lv <- c("include", "exclude", "unsure")
-out <- "data/screening/human_agreement"; dir.create(out, showWarnings = FALSE)
+#' Human agreement analysis for the returned coder sheets
+#'
+#' @description
+#' HUMAN agreement analysis for the three returned coder sheets (Cory, Dorcas,
+#' Prajna; 300 records each; `coder_sheets/human_filled/`). Writes pairwise and
+#' Fleiss kappa, consensus, label distributions and a markdown report to
+#' `out`. All files are HUMAN labels unless the file name says AI or triage.
+#' Comparison columns: AI-filled sheets (blind subagents, NOT human) and the
+#' earlier triage in `validation_sample_key.csv`. No API calls; the paid LLM v2
+#' screen has not been run.
+#'
+#' @param human_dir Directory with `coder_<name>.xlsx` human sheets.
+#' @param ai_dir Directory with `coder_<name>_AI.xlsx` AI-filled sheets.
+#' @param key_file Sample key CSV (`sample_no`, `id`, `stratum`, `triage`).
+#' @param out Output directory (created if missing).
+#' @param coders Coder names.
+#'
+#' @return Invisibly, the report lines written to `human_agreement_report.md`.
+#' @family agreement
+#' @export
+human_agreement <- function(human_dir = here::here("data", "screening", "coder_sheets", "human_filled"),
+                            ai_dir = here::here("data", "screening", "ai_filled", "coder_sheets"),
+                            key_file = here::here("data", "screening", "validation_sample_key.csv"),
+                            out = here::here("data", "screening", "human_agreement"),
+                            coders = c("Cory", "Dorcas", "Prajna")) {
+  lv <- c("include", "exclude", "unsure")
+  dir.create(out, showWarnings = FALSE)
 
-read_sheet <- function(f, who) read_excel(f, sheet = "coding") |>
-  transmute(sample_no, coder = who, label = str_to_lower(str_squish(label)))
+  read_sheet <- function(f, who) {
+    readxl::read_excel(f, sheet = "coding") |>
+      transmute(sample_no, coder = who, label = str_to_lower(str_squish(label)))
+  }
 
-humans <- map_dfr(c("Cory", "Dorcas", "Prajna"),
-  ~ read_sheet(sprintf("data/screening/coder_sheets/human_filled/coder_%s.xlsx", .x), .x))
-stopifnot(all(humans$label %in% lv))
-wide <- pivot_wider(humans, names_from = coder, values_from = label)
-coders <- c("Cory", "Dorcas", "Prajna")
+  humans <- map_dfr(
+    coders,
+    ~ read_sheet(file.path(human_dir, sprintf("coder_%s.xlsx", .x)), .x)
+  )
+  stopifnot(all(humans$label %in% lv))
+  wide <- pivot_wider(humans, names_from = coder, values_from = label)
 
-cohen <- function(a, b) {
-  tab <- table(factor(a, lv), factor(b, lv)); po <- sum(diag(tab)) / sum(tab)
-  pe <- sum(rowSums(tab) * colSums(tab)) / sum(tab)^2
-  c(n = sum(tab), agree = round(po, 3), kappa = round((po - pe) / (1 - pe), 3))
+  pairs <- combn(coders, 2, simplify = FALSE)
+  pw <- map_dfr(pairs, ~ tibble::as_tibble_row(c(pair = paste(.x, collapse = " vs "), cohen_kappa(wide[[.x[1]]], wide[[.x[2]]], lv))))
+  fleiss <- unname(fleiss_kappa(as.matrix(wide[, coders]), lv)["kappa"])
+  pw <- bind_rows(pw, tibble(pair = "Fleiss kappa, 3 humans", n = "300", agree = NA, kappa = as.character(fleiss)))
+  write_csv(pw, file.path(out, "human_pairwise_kappa.csv"))
+
+  # consensus: majority of three; 3-way split = "discuss"
+  cons <- apply(wide[, coders], 1, function(x) {
+    tb <- sort(table(x), decreasing = TRUE)
+    if (length(tb) == 1 || tb[1] > tb[2]) names(tb)[1] else "discuss"
+  })
+  wide$human_consensus <- cons
+  write_csv(wide, file.path(out, "human_labels_consensus.csv"))
+
+  # per-coder label distribution
+  dist <- humans |>
+    count(coder, label) |>
+    pivot_wider(names_from = label, values_from = n, values_fill = 0)
+  write_csv(dist, file.path(out, "human_label_distribution.csv"))
+
+  # comparison with AI-filled sheets (NOT human) and with the key triage
+  ai <- map_dfr(coders, ~ read_sheet(file.path(ai_dir, sprintf("coder_%s_AI.xlsx", .x)), paste0(.x, "_AI"))) |>
+    pivot_wider(names_from = coder, values_from = label)
+  ai$ai_consensus <- apply(ai[, -1], 1, function(x) {
+    tb <- sort(table(x[!is.na(x)]), decreasing = TRUE)
+    if (length(tb) == 1 || tb[1] > tb[2]) names(tb)[1] else "discuss"
+  })
+  key <- read_csv(key_file, show_col_types = FALSE)
+  cmp <- wide |>
+    left_join(select(ai, sample_no, ai_consensus), by = "sample_no") |>
+    left_join(select(key, sample_no, id, stratum, triage), by = "sample_no")
+  write_csv(cmp, file.path(out, "human_vs_ai_vs_triage.csv"))
+  h <- filter(cmp, human_consensus %in% lv)
+  a <- filter(h, ai_consensus %in% lv)
+  conf <- as.data.frame.matrix(table(human = a$human_consensus, ai = a$ai_consensus))
+  write_csv(tibble::rownames_to_column(conf, "human_consensus_by_ai_consensus"), file.path(out, "human_vs_ai_confusion.csv"))
+  tri <- as.data.frame.matrix(table(human = h$human_consensus, triage = h$triage))
+  write_csv(tibble::rownames_to_column(tri, "human_consensus_by_triage"), file.path(out, "human_vs_triage_table.csv"))
+
+  k_ai <- cohen_kappa(a$human_consensus, a$ai_consensus, lv)
+  inc <- filter(a, human_consensus == "include")
+  rep <- c(
+    "# Human screening agreement (HUMAN labels: Cory, Dorcas, Prajna)", "",
+    "Source: `data/screening/coder_sheets/human_filled/` (unmodified returned sheets, 300 records each).",
+    "Generated by `R/human_agreement.R`. The AI comparison uses blind-subagent sheets that are NOT human.", "",
+    "## Label distribution", "", "```", capture.output(print(as.data.frame(dist))), "```", "",
+    "## Agreement", "", "```", capture.output(print(as.data.frame(pw))), "```", "",
+    sprintf(
+      "Consensus (majority of 3): %s; unresolved 3-way splits (discuss): %d.",
+      paste(names(table(cons)), table(cons), collapse = ", "), sum(cons == "discuss")
+    ),
+    "Calibration target in `docs/screening/protocol.md`: Fleiss kappa >= 0.70.", "",
+    "## Human consensus vs AI-filled consensus (not human)", "", "```", capture.output(print(conf)), "```", "",
+    sprintf(
+      "Cohen kappa (n=%s): %s; agreement %s. Recall of human include when AI include only: %.3f; include+unsure: %.3f.",
+      k_ai["n"], k_ai["kappa"], k_ai["agree"], mean(inc$ai_consensus == "include"), mean(inc$ai_consensus != "exclude")
+    ), "",
+    "## Human consensus vs earlier triage (keyword/rule triage in the sample key)", "", "```", capture.output(print(tri)), "```", "",
+    "No paid LLM v2 screen exists yet (`R/screen_llm_v2.R` was only dry-run), so there is no LLM-vs-human kappa; the AI-filled comparison is a stand-in."
+  )
+  writeLines(rep, file.path(out, "human_agreement_report.md"))
+  cat(rep, sep = "\n")
+  invisible(rep)
 }
-fleiss <- function(m) {
-  n <- ncol(m); cnt <- t(apply(m, 1, \(r) table(factor(r, lv))))
-  Pi <- (rowSums(cnt^2) - n) / (n * (n - 1)); pj <- colSums(cnt) / (nrow(m) * n)
-  round((mean(Pi) - sum(pj^2)) / (1 - sum(pj^2)), 3)
-}
-
-pairs <- combn(coders, 2, simplify = FALSE)
-pw <- map_dfr(pairs, ~ tibble::as_tibble_row(c(pair = paste(.x, collapse = " vs "), cohen(wide[[.x[1]]], wide[[.x[2]]]))))
-pw <- bind_rows(pw, tibble(pair = "Fleiss kappa, 3 humans", n = "300", agree = NA, kappa = as.character(fleiss(as.matrix(wide[, coders])))))
-write_csv(pw, file.path(out, "human_pairwise_kappa.csv"))
-
-# consensus: majority of three; 3-way split = "discuss"
-cons <- apply(wide[, coders], 1, function(x) {
-  tb <- sort(table(x), decreasing = TRUE)
-  if (length(tb) == 1 || tb[1] > tb[2]) names(tb)[1] else "discuss"
-})
-wide$human_consensus <- cons
-write_csv(wide, file.path(out, "human_labels_consensus.csv"))
-
-# per-coder label distribution
-dist <- humans |> count(coder, label) |> pivot_wider(names_from = label, values_from = n, values_fill = 0)
-write_csv(dist, file.path(out, "human_label_distribution.csv"))
-
-# comparison with AI-filled sheets (NOT human) and with the key triage
-ai <- map_dfr(c("Cory", "Dorcas", "Prajna"), ~ read_sheet(sprintf("data/screening/ai_filled/coder_sheets/coder_%s_AI.xlsx", .x), paste0(.x, "_AI"))) |>
-  pivot_wider(names_from = coder, values_from = label)
-ai$ai_consensus <- apply(ai[, -1], 1, function(x) {
-  tb <- sort(table(x[!is.na(x)]), decreasing = TRUE)
-  if (length(tb) == 1 || tb[1] > tb[2]) names(tb)[1] else "discuss"
-})
-key <- read_csv("data/screening/validation_sample_key.csv", show_col_types = FALSE)
-cmp <- wide |> left_join(select(ai, sample_no, ai_consensus), by = "sample_no") |> left_join(select(key, sample_no, id, stratum, triage), by = "sample_no")
-write_csv(cmp, file.path(out, "human_vs_ai_vs_triage.csv"))
-h <- filter(cmp, human_consensus %in% lv)
-a <- filter(h, ai_consensus %in% lv)
-conf <- as.data.frame.matrix(table(human = a$human_consensus, ai = a$ai_consensus))
-write_csv(tibble::rownames_to_column(conf, "human_consensus_by_ai_consensus"), file.path(out, "human_vs_ai_confusion.csv"))
-tri <- as.data.frame.matrix(table(human = h$human_consensus, triage = h$triage))
-write_csv(tibble::rownames_to_column(tri, "human_consensus_by_triage"), file.path(out, "human_vs_triage_table.csv"))
-
-k_ai <- cohen(a$human_consensus, a$ai_consensus)
-inc <- filter(a, human_consensus == "include")
-rep <- c(
-  "# Human screening agreement (HUMAN labels: Cory, Dorcas, Prajna)", "",
-  "Source: `data/screening/coder_sheets/human_filled/` (unmodified returned sheets, 300 records each).",
-  "Generated by `R/human_agreement.R`. The AI comparison uses blind-subagent sheets that are NOT human.", "",
-  "## Label distribution", "", "```", capture.output(print(as.data.frame(dist))), "```", "",
-  "## Agreement", "", "```", capture.output(print(as.data.frame(pw))), "```", "",
-  sprintf("Consensus (majority of 3): %s; unresolved 3-way splits (discuss): %d.",
-          paste(names(table(cons)), table(cons), collapse = ", "), sum(cons == "discuss")),
-  "Calibration target in `docs/screening/protocol.md`: Fleiss kappa >= 0.70.", "",
-  "## Human consensus vs AI-filled consensus (not human)", "", "```", capture.output(print(conf)), "```", "",
-  sprintf("Cohen kappa (n=%s): %s; agreement %s. Recall of human include when AI include only: %.3f; include+unsure: %.3f.",
-          k_ai["n"], k_ai["kappa"], k_ai["agree"], mean(inc$ai_consensus == "include"), mean(inc$ai_consensus != "exclude")), "",
-  "## Human consensus vs earlier triage (keyword/rule triage in the sample key)", "", "```", capture.output(print(tri)), "```", "",
-  "No paid LLM v2 screen exists yet (`R/screen_llm_v2.R` was only dry-run), so there is no LLM-vs-human kappa; the AI-filled comparison is a stand-in.")
-writeLines(rep, file.path(out, "human_agreement_report.md"))
-cat(rep, sep = "\n")
