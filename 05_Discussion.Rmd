@@ -1,0 +1,34 @@
+# Discussion
+
+::: {.provisional}
+**PROVISIONAL.** This discussion interprets keyword-based, unvalidated labels. Statements about what is "well covered" or "missing" describe what the keyword rules detect in the `r fm(n_txt)` records with text and must be re-read once the gold sample has validated the labels.
+:::
+
+## Reading the matrix against the decision analysis cycle
+
+The matrices ask what has been done for what: which decision-support methods are used at which stage of the decision analysis cycle [@keeneyFeatureArticleDecision1982b; @howardFoundationsDecisionAnalysis2015a; @keeneyMakingBetterDecision2004b], and in which domains. The stage axis follows the Keeney codebook (`docs/codebook_keeney.md`): framing, objectives and alternatives, uncertainty assessment, preferences, evaluation, sensitivity analysis, value of information and implementation. The expectation from decision analysis is that a mature body of support methods spans the whole cycle. The detected pattern is uneven: the methods with most papers are `r top("METHOD")`, and the stages with most papers are `r top("STAGE")`, while `r sparse_ms` of `r nrow(ms)` method x stage cells and `r sparse_md` of `r nrow(md)` method x domain cells have fewer than `r MIN_CELL` papers. Part of this unevenness is produced by the labelling rules, which match some stages through very common words and others only through specific phrases. The unclassified margin (`r pc(1 - lab_ids("STAGE")/n_txt)` of records with text have no stage code) shows how much of the corpus the rules do not place on the cycle at all.
+
+## Decision-level versus information-gathering support
+
+The introduction separates a decision on action from a decision on how to gather information to improve that action. In the matrix this distinction is visible mainly through the value-of-information stage (S7) and the methods that feed it (probabilistic, Bayesian and expert-elicitation methods). The number of method-stage assignments at S7 is `r fm(sum(ms$n[ms$stage == "S7_VOI"]))`, compared with `r fm(sum(ms$n[ms$stage == "S5_EVALUATION"]))` at the evaluation stage (S5). If the gold labels confirm a large difference, this would indicate that support for deciding on action is more developed than support for deciding on information gathering, the pairing on which our own applied work relies [@luedelingDecisionSupportQuantitativeSupport2022]. Health economics, where value-of-information analysis is established [@claxtonMethodsEstimationNational2015a], should appear as a concentration in the health domain; whether it does is a direct validity check for the domain and stage rules.
+
+## Elicitation, participation and framing
+
+Expert elicitation methods (Delphi and structured expert judgement) are expected at the uncertainty stage, where they supply probabilities in the absence of data. Participatory approaches enter the Keeney cycle earlier, at framing and in the objectives and alternatives stages. They are not a method code in the matrix but belong to the stakeholder dimension of the codebook, which the keyword rules do not yet produce, so this part of the introduction's aims cannot be assessed provisionally. The framing stage (S1) accounts for `r pc(sum(ms$n[ms$stage == "S1_FRAMING"])/sum(ms$n))` of all method-stage assignments. If this survives validation, it would show that the literature describes methods for evaluating options much more often than methods for structuring the decision problem.
+
+## Gaps
+
+The flagged gaps are listed in the Results (method x stage: `r nm(gaps_ms)`; method x domain: `r nm(gaps_md)`). A flagged cell has two possible readings. Either the literature contains few applications of that method for that stage or domain, which is what the introduction invites us to interpret as room for expansion, or the keyword rules fail to detect existing applications. Only the gold sample can separate the two: the per-code recall of the rules on the gold sample indicates how many papers each cell is missing. Until then these are candidate gaps.
+
+## Limitations
+
+- **Unscreened corpus.** Screening is unfinished; the corpus is the set of retained records (`r fm(pn("TOTAL included"))`), not a confirmed set of included studies. Off-topic records inflate the "(unclassified)" margins and can create false method matches.
+- **Missing text.** `r fm(N - n_txt)` records (`r pc((N - n_txt)/N)`) have neither abstract nor usable full text and are not labelled. Their share differs by decade, so coverage is uneven over time.
+- **Keyword-based labels.** Method, stage and domain are assigned by regular-expression rules. They cannot distinguish a paper that applies a method from one that only mentions it, and several stage rules are broad. Codes without a rule (`r paste(no_rule, collapse = ", ")`) are absent from the figures.
+- **Multi-label counting.** One paper contributes to several cells, so cell counts are not additive and a cell count is not the number of studies that combine the three elements.
+- **Validation pending.** No accuracy is known for any label. The overlap between the keyword labels and the AI pre-codes is agreement between unvalidated sources only.
+- **Records, not studies.** The unit is a bibliographic record; duplicate reporting of one study is not removed beyond the pipeline's de-duplication.
+
+## What will change when gold labels exist
+
+The hand-coded gold sample (`docs/gold_sample_plan.md`) will give per-code precision and recall for the keyword rules with confidence intervals. Validated labels placed in `data/gold/gold_labels.csv`, or a validated classifier swapped in for `label_keyword()`, change only the labels table; the figures, tables and this text are regenerated from it, and the PROVISIONAL notices disappear once every label is a gold label. We expect three changes: codes with weak precision will be dropped or redefined; recall estimates will show which flagged gaps are rule blind spots; and once screening is complete the corpus will shrink to confirmed inclusions and all counts will be recomputed. Only then should the matrix be read as a finding on where decision-support methods have been applied under uncertainty.

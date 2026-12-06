@@ -1,0 +1,97 @@
+# Results
+
+```{r results_setup, include=FALSE}
+source("R/labels.R"); source("R/plot_matrix.R")
+fm <- function(x) format(x, big.mark = ",")
+pc <- function(x) paste0(round(100 * x, 1), "%")
+if (!exists("pn")) {
+  prisma <- readr::read_csv("data/prisma/prisma_counts_full.csv", show_col_types = FALSE)
+  pn <- function(start) prisma$n[startsWith(prisma$item, start)][1]
+}
+at <- readr::read_csv("data/analysis/analysis_table.csv", show_col_types = FALSE) |> mutate(id = as.character(id))
+codes_all <- code_labels()
+all_labels <- bind_rows(label_keyword(at), read_ai_labels(), read_gold_labels())
+labels <- resolve_labels(all_labels, c("gold", "keyword"))
+codes <- filter(codes_all, code_id %in% labels$code_id)
+ex <- expand_records(labels, at, codes_all)
+prov <- is_provisional(labels)
+N <- nrow(at); n_txt <- sum(at$text_available_for_coding); n_abs <- sum(at$has_abstract)
+n_ft_only <- sum(!at$has_abstract & at$has_fulltext_features)
+lab_ids <- function(dim) n_distinct(labels$id[labels$dimension == dim])
+ml <- function(dim) labels |> filter(dimension == dim) |> distinct(id, code_id) |> count(code_id, sort = TRUE) |>
+  left_join(codes, by = "code_id")
+top <- function(dim, k = 3) paste(head(ml(dim)$short, k), collapse = ", ")
+cells3 <- count_cells(ex, c("method", "stage", "domain"))
+cl <- function(x) x[x %in% codes$code_id]
+ms <- count_cells(filter(ex, method %in% codes$code_id, stage %in% codes$code_id), c("method", "stage")) |>
+  tidyr::complete(method = cl(codes$code_id[codes$dimension == "METHOD"]), stage = cl(codes$code_id[codes$dimension == "STAGE"]), fill = list(n = 0L))
+md <- count_cells(filter(ex, method %in% codes$code_id, domain %in% codes$code_id), c("method", "domain")) |>
+  tidyr::complete(method = cl(codes$code_id[codes$dimension == "METHOD"]), domain = cl(codes$code_id[codes$dimension == "DOMAIN"]), fill = list(n = 0L))
+sparse_ms <- sum(ms$n < MIN_CELL); sparse_md <- sum(md$n < MIN_CELL)
+gaps_ms <- gap_table(ex, "method", "stage", codes) |> filter(gap)
+gaps_md <- gap_table(ex, "method", "domain", codes) |> filter(gap)
+nm <- function(g) if (nrow(g)) paste0(g$a_label, " x ", g$b_label, " (n = ", g$n, ", expected ", round(g$expected, 1), ")", collapse = "; ") else "none"
+# domain-specific method x stage cells with fewer than MIN_CELL papers
+d3 <- ex |> filter(method %in% codes$code_id, stage %in% codes$code_id, domain %in% codes$code_id) |> count_cells(c("method", "stage", "domain"))
+n3_possible <- sum(codes$dimension == "METHOD") * sum(codes$dimension == "STAGE") * sum(codes$dimension == "DOMAIN")
+n3_sparse <- n3_possible - sum(d3$n >= MIN_CELL)
+no_rule <- setdiff(codes_all$code_id, labels$code_id)
+dec <- at |> mutate(decade = decade_of(year)) |> count(decade, txt = text_available_for_coding) |> tidyr::pivot_wider(names_from = txt, values_from = n, values_fill = 0) |> arrange(decade != "<1980", decade)
+agree <- tryCatch(compare_sources(all_labels), error = function(e) NULL)
+```
+
+```{r provisional_css, echo=FALSE, results='asis'}
+cat('<style>.provisional{border-left:6px solid #b22222;background:#fdf0f0;padding:.6em 1em;margin:1em 0}</style>')
+```
+
+::: {.provisional}
+**PROVISIONAL.** Every method, stage and domain count in this section comes from keyword rules (`R/labels.R`, `data/codebook/keyword_rules_provisional.csv`) applied to titles, abstracts and extracted full-text excerpts. These labels are **unvalidated**: the hand-coded gold sample (`docs/gold_sample_plan.md`) has not been coded, so no classifier accuracy is known. Read the patterns as a description of what the keyword rules detect, not as findings about the literature. `r if (!prov) "(All labels in this run are gold labels, so this notice no longer applies.)"`
+:::
+
+## Corpus and coverage
+
+The screening pipeline retains `r fm(pn("TOTAL included"))` records (`data/prisma/prisma_counts_full.csv`). Screening is not finished, so these are *retained* records, not confirmed inclusions, and all counts below describe an unscreened corpus. Of the `r fm(N)` records in the analysis table, `r fm(n_abs)` (`r pc(n_abs/N)`) have an abstract and a further `r fm(n_ft_only)` have usable extracted full text only, so `r fm(n_txt)` (`r pc(n_txt/N)`) carry text that can be labelled; `r fm(N - n_txt)` (`r pc((N - n_txt)/N)`) have none. These records are shown as a separate "(no text)" margin in every figure and are not counted as gaps in the literature.
+
+Among the `r fm(n_txt)` records with text, the rules assigned at least one method to `r fm(lab_ids("METHOD"))` (`r pc(lab_ids("METHOD")/n_txt)`), at least one DA stage to `r fm(lab_ids("STAGE"))` (`r pc(lab_ids("STAGE")/n_txt)`) and at least one domain to `r fm(lab_ids("DOMAIN"))` (`r pc(lab_ids("DOMAIN")/n_txt)`). The remainder is shown as "(unclassified)". Papers can carry several codes, so a paper contributes to every cell it matches and cell counts do not sum to the number of papers. `r if (length(no_rule)) paste0("No keyword rule exists for ", paste(no_rule, collapse = ", "), "; these codes cannot appear until a classifier or the gold labels provide them.")`
+
+## Methods, stages and domains
+
+The most frequently detected methods are `r top("METHOD")`; the most frequently detected stages are `r top("STAGE")`; the most frequently detected domains are `r top("DOMAIN")`.
+
+```{r fig_ms, fig.width=9, fig.height=7, fig.cap="PROVISIONAL. Method x DA stage, all domains (keyword labels). Printed numbers are papers per cell; italic grey with * = fewer than 5 papers."}
+plot_method_stage(ex, labels, codes, by_domain = FALSE)
+```
+
+::: {.provisional}
+**PROVISIONAL.** Of the `r nrow(ms)` method x stage cells, `r sparse_ms` have fewer than `r MIN_CELL` papers. Stage codes S3 (uncertainty) and S2 (objectives and alternatives) are matched by very common words (`uncertainty`, `objectives`, `alternatives`), so their large counts partly reflect rule breadth, not practice.
+:::
+
+```{r fig_msd, fig.width=15, fig.height=16, fig.cap="PROVISIONAL. Method x DA stage, one panel per domain (keyword labels).", out.width="100%"}
+plot_method_stage(ex, labels, codes)
+```
+
+Split by domain, `r n3_sparse` of the `r n3_possible` method x stage x domain cells (`r pc(n3_sparse/n3_possible)`) contain fewer than `r MIN_CELL` classified papers.
+
+```{r fig_md, fig.width=9, fig.height=7, fig.cap="PROVISIONAL. Method x domain (keyword labels)."}
+plot_method_domain(ex, labels, codes)
+```
+
+For method x domain, `r sparse_md` of `r nrow(md)` cells have fewer than `r MIN_CELL` papers. An interactive version with a domain selector is in `figures/matrix_method_stage_interactive.html`.
+
+## Trends by decade
+
+The corpus is concentrated in recent decades: the largest decade (`r dec$decade[which.max(dec$"TRUE")]`) has `r fm(max(dec$"TRUE"))` papers with text, the earliest (`r dec$decade[1]`) only `r fm(dec$"TRUE"[1])`. Shares in early decades rest on few papers (cells with fewer than `r MIN_CELL` are starred) and should not be read as trends.
+
+```{r fig_dec, fig.width=9, fig.height=13, fig.cap="PROVISIONAL. Coverage, method share and DA-stage share by decade (keyword labels)."}
+plot_decade_trend(labels, at, codes)
+```
+
+## Reported gaps
+
+A gap is a cell with fewer than `r MIN_CELL` papers where the row and column totals predict at least `r MIN_CELL` if method and stage (or domain) were independent (`gap_table()` in `R/plot_matrix.R`; `data/analysis/matrix_gaps.csv`). Cells that are small only because both margins are small are not flagged.
+
+::: {.provisional}
+**PROVISIONAL gaps.** Method x stage: `r nm(gaps_ms)`. Method x domain: `r nm(gaps_md)`. Because the labels are unvalidated, a gap may be a keyword-rule blind spot (for example a stage that is described in words the rules do not match) rather than an absence of literature. Zero or sparse cells that are structural, such as those in the "(no text)" margin, are not gaps.
+:::
+
+`r if (!is.null(agree)) paste0("As a coverage check, the keyword labels were compared with the AI pre-codes on the ", agree$n_records[1], " gold-sample records (Jaccard overlap of assigned codes: ", paste0(agree$dimension, " ", round(agree$jaccard, 2), collapse = ", "), "). This is agreement between two unvalidated sources, not accuracy.")`

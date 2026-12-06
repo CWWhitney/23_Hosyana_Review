@@ -1,0 +1,16 @@
+dimension,code_id,pattern,note
+STAGE,S1_FRAMING,"problem (structuring|framing)|decision (framing|framework)|influence diagram|structur(e|ing) (of )?the (decision|problem)|decision problem|scoping",keeney_codebook keyword_map; partial
+STAGE,S2_OBJ_ALT,"multi-?attribute|objectives?|alternatives|value-focused|decision criteria|options? (appraisal|assessment)|evaluation criteria",keeney_codebook keyword_map; partial
+STAGE,S3_UNCERTAINTY,"uncertaint(y|ies)|probabilit(y|ies|ic)|bayesian|expert (elicitation|judg(e)?ment)|elicit(ation|ed)|delphi|subjective probabilit",high false-positive risk (generic word uncertainty)
+STAGE,S4_PREFERENCES,"utility function|value function|preferences?|willingness[- ]to[- ]pay|trade-?offs?|risk (attitude|aversion)|stated preference|discrete choice",keeney_codebook keyword_map
+STAGE,S5_EVALUATION,"expected (value|utility|net)|optimi[sz](e|ation|ing)|cost-effectiveness|cost-benefit|decision tree|rollback|maximi[sz]",keeney_codebook keyword_map
+STAGE,S6_SENSITIVITY,"sensitivity analys[ie]s|scenario analys[ie]s|robust(ness)?|monte carlo|probabilistic sensitivity|what-if",bare 'sensitivity' excluded (false-positive risk)
+STAGE,S7_VOI,"value of (perfect |sample |imperfect |partial perfect )?information|\\bevpi\\b|\\bevppi\\b|\\bevsi\\b|\\bevii\\b",keeney_codebook keyword_map
+STAGE,S8_IMPLEMENTATION,"implementation|adoption|dashboard|decision support system|monitoring|communicat(e|ion|ing) (of )?(results|risk|uncertainty)",partial
+DOMAIN,D01_HEALTH,"health|clinical|patients?|disease|medical|hospital|cancer|pharmac|epidemi|therap(y|eutic)",no existing keyword set
+DOMAIN,D02_AGRI_FOOD,"agricultur|farm(s|er|ers|ing)?\\b|crops?\\b|livestock|food|nutrition|agroforest|irrigation|fisher(y|ies)",no existing keyword set
+DOMAIN,D03_ENV_WATER,"environment|water|climate|ecosystem|conservation|biodiversity|forest|wildlife|flood|natural resource|pollution|wetland|groundwater",ENVIRONMENTAL_SUSTAINABILITY
+DOMAIN,D04_ENERGY_ENGINEERING,"energy|power plant|electricity|nuclear|renewable|infrastructure|engineering|construction|safety|reliability|transport|mining|oil and gas",RISK_SAFETY; TECHNOLOGY_INNOVATION
+DOMAIN,D05_BUSINESS_FINANCE,"business|financ|invest(ment|ing|or)|portfolio|supply chain|marketing|inventory|manufactur|banking|insurance|\\bfirms?\\b",ECONOMIC_EVALUATION
+DOMAIN,D06_POLICY_DEV,"public polic|policy|government|public sector|governance|regulat|poverty|municipal|developing countr",POLICY_INTERVENTION
+DOMAIN,D07_IT_SECURITY,"software|information systems?|cyber|network security|computer security|computing|defen[cs]e|military|database|artificial intelligence",COMPUTER_ASSISTED; RISK_SAFETY

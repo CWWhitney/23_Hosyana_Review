@@ -38,6 +38,7 @@ knitr::opts_chunk$set(
 )
 
 options(scipen = 999)
+run_legacy_sankey <- FALSE
 ```
 
 ```{r libraries, message=FALSE, warning=FALSE}
@@ -355,9 +356,60 @@ head(csv_output, 10) %>%
   kable_styling(bootstrap_options = c("striped", "hover"), font_size = 12)
 ```
 
-# Sankey Visualizations
+```{r child="04_Results.Rmd"}
+```
 
-```{r sankey_plots}
+```{r child="05_Discussion.Rmd"}
+```
+
+# Appendix: Summary Statistics
+
+```{r summary_stats}
+# Overall statistics
+total_papers <- nrow(comprehensive_results)
+papers_with_methods <- sum(comprehensive_results$has_methods)
+detection_rate <- round(papers_with_methods / total_papers * 100, 1)
+
+# Method category distribution
+method_distribution <- comprehensive_results %>%
+  filter(has_methods) %>%
+  count(primary_method, sort = TRUE) %>%
+  mutate(
+    percentage = round(n / sum(n) * 100, 1)
+  )
+
+cat("## Analysis Summary\n\n")
+cat("- **Included after screening (PRISMA):** ", format(pn("TOTAL included"), big.mark = ","), "\n")
+cat("- **Total Papers Analyzed (year 1970-2025):** ", format(total_papers, big.mark = ","), "\n")
+cat("- **Papers with Methods:** ", format(papers_with_methods, big.mark = ","),
+    " (", detection_rate, "%)\n")
+cat("- **Method Categories:** ", length(method_categories), "\n")
+cat("- **Years Covered:** ", min(comprehensive_results$YEAR, na.rm = TRUE),
+    " - ", max(comprehensive_results$YEAR, na.rm = TRUE), "\n\n")
+
+cat("## Top Method Categories\n\n")
+method_distribution %>%
+  head(10) %>%
+  mutate(
+    Method = primary_method,
+    Papers = format(n, big.mark = ","),
+    Percentage = paste0(percentage, "%")
+  ) %>%
+  select(Method, Papers, Percentage) %>%
+  kable() %>%
+  kable_styling(bootstrap_options = c("striped", "hover"))
+
+cat("\n## Generated Files\n\n")
+cat("1. **methods_classification.csv** - Hierarchical method classifications\n")
+cat("2. **figures/matrix_*.pdf/png/html** - method x stage x domain outputs (provisional)\n")
+cat("3. **index.html** - This comprehensive analysis report\n")
+```
+
+# Appendix: Legacy decade Sankeys (superseded)
+
+The decade Sankeys are kept for reference. They do not run by default (set `run_legacy_sankey <- TRUE` in the setup chunk); the headline outputs are the matrices in the Results section.
+
+```{r sankey_plots, eval=run_legacy_sankey}
 # Source the plotting function
 source("R/plot_sankey.R")
 
@@ -456,49 +508,6 @@ decade_summary %>%
   ) %>%
   kable(caption = "Sankey Plot Summary by Decade") %>%
   kable_styling(bootstrap_options = c("striped", "hover"))
-```
-
-# Summary Statistics
-
-```{r summary_stats}
-# Overall statistics
-total_papers <- nrow(comprehensive_results)
-papers_with_methods <- sum(comprehensive_results$has_methods)
-detection_rate <- round(papers_with_methods / total_papers * 100, 1)
-
-# Method category distribution
-method_distribution <- comprehensive_results %>%
-  filter(has_methods) %>%
-  count(primary_method, sort = TRUE) %>%
-  mutate(
-    percentage = round(n / sum(n) * 100, 1)
-  )
-
-cat("## Analysis Summary\n\n")
-cat("- **Included after screening (PRISMA):** ", format(pn("TOTAL included"), big.mark = ","), "\n")
-cat("- **Total Papers Analyzed (year 1970-2025):** ", format(total_papers, big.mark = ","), "\n")
-cat("- **Papers with Methods:** ", format(papers_with_methods, big.mark = ","),
-    " (", detection_rate, "%)\n")
-cat("- **Method Categories:** ", length(method_categories), "\n")
-cat("- **Years Covered:** ", min(comprehensive_results$YEAR, na.rm = TRUE),
-    " - ", max(comprehensive_results$YEAR, na.rm = TRUE), "\n\n")
-
-cat("## Top Method Categories\n\n")
-method_distribution %>%
-  head(10) %>%
-  mutate(
-    Method = primary_method,
-    Papers = format(n, big.mark = ","),
-    Percentage = paste0(percentage, "%")
-  ) %>%
-  select(Method, Papers, Percentage) %>%
-  kable() %>%
-  kable_styling(bootstrap_options = c("striped", "hover"))
-
-cat("\n## Generated Files\n\n")
-cat("1. **methods_classification.csv** - Hierarchical method classifications\n")
-cat("2. **sankey_[decade].pdf** - Method distribution plots by decade\n")
-cat("3. **index.html** - This comprehensive analysis report\n")
 ```
 
 ```{r child="References.Rmd"}
