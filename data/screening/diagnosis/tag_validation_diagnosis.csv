@@ -1,0 +1,347 @@
+sample_no,human_decision,ai,agent1,agent2,agent3,abs_words,thin,year,title
+1,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Diverging Incentives and Evolutionary Dynamics within Supply-Chain'
+2,exclude,unsure,unsure,unsure,unsure,0,TRUE,NA,Comparison of Experts in the Non-Additive Case
+3,exclude,exclude,exclude,exclude,exclude,449,FALSE,1987,106775NCJRS.Pdf
+4,exclude,unsure,unsure,unsure,unsure,214,FALSE,1980,Draft Report Aselection Methodology for Lwr Safety'r\&d Programs and Proposals Uc-78
+5,exclude,include,include,include,include,138,FALSE,1981,The Impact of Information on Decisions: Command and Control System Evaluation
+6,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Annotated Listing of New Books
+7,exclude,unsure,unsure,unsure,unsure,271,FALSE,1997,Tutorial on Bayesian Networks
+8,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,The Center for Integrated Study of the Human Dimensions of Global Change: A History
+9,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Research \& Experimentation
+10,exclude,exclude,exclude,exclude,exclude,0,TRUE,2019,International Negotiations: A Bibliography
+11,exclude,exclude,exclude,exclude,exclude,19,TRUE,1980,Issues in Elementary and Secondary Education
+12,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,IT INVESTMENTS AND FIRM PERFORMANCE an Analytic and Empirical Investigation
+13,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Me Construction Engineering and Management (Two Year Full Time) Curriculum--2008 Semester i
+14,exclude,include,include,include,include,183,FALSE,2004,"Operational Design of a Supply Chain System Using the Taguchi Method, Response Surface Methodology, Simulation, and Optimization"
+15,exclude,unsure,exclude,unsure,unsure,0,TRUE,NA,Choosing Responses
+16,keep,exclude,exclude,exclude,exclude,136,FALSE,1985,Research Needs and the Phenomena of Decisionmaking and Operations
+17,exclude,exclude,exclude,exclude,exclude,63,FALSE,1918,The University of California Chronicle
+18,exclude,exclude,exclude,exclude,exclude,0,TRUE,2024,The Impacts of COVID-19 on Route Choice with Guidance Information in Urban Rail Transit of Megacities
+19,exclude,unsure,unsure,unsure,unsure,0,TRUE,2013,Assessing Risks to Endangered and Threatened Species from Pesticides
+20,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Knowledge Management in the Information Age
+21,exclude,unsure,unsure,exclude,unsure,165,FALSE,NA,Value of Information in Der Roll-Out
+22,keep,include,include,include,include,70,FALSE,1959,Chance-Constrained Programming
+23,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,An Automated Software Team Formation Based on Belbin Team Role Using Fuzzy Technique
+24,exclude,unsure,unsure,unsure,unsure,0,TRUE,NA,Strategic Planning for Rail System Design
+25,keep,include,include,include,include,188,FALSE,2022,Fuzzy-Logistic Models for Incorporating Epistemic Uncertainty in Bridge Management Decisions
+26,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Privacy Concerns around Recommendation Systems
+27,exclude,unsure,unsure,unsure,unsure,0,TRUE,NA,Levels to Flood Defences Asset Cost and Performance Using Dynamic Bayesian Networks
+28,keep,include,include,include,include,140,FALSE,2004,Value of Information Literature Analysis: A Review of Applications in Health Risk Management
+29,keep,include,include,include,include,232,FALSE,2018,Probabilistic Decision Tools for Determining Impacts of Agricultural Development Policy on Household Nutrition
+30,exclude,exclude,exclude,exclude,exclude,320,FALSE,1970,The IT Service Part 1 - the Essentials
+31,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Electronic Supply Chain Management: Some Latest Issues and Practices
+32,exclude,exclude,exclude,exclude,exclude,391,FALSE,NA,Knowledge as Nowledge as Nowledge as Contents Encoded in Ncoded in Ncoded in Formal Ontologies Ntologies Ntologies: An African Knowledge Engineering Roadmap for The
+33,keep,exclude,exclude,exclude,exclude,245,FALSE,2020,Resource-Harvester Cycles Caused by Delayed Knowledge of the Harvested Population State Can Be Dampened by Harvester Forecasting
+34,exclude,unsure,include,unsure,unsure,0,TRUE,2004,The Contribution of Economics to the Analysis of Climate Change and Uncertainty: A Survey of Approaches and Findings
+35,keep,include,include,include,include,175,FALSE,2024,"Management Strategy Evaluation of Harvest Control Rules for Pacific Herring in Prince William Sound, Alaska"
+36,exclude,exclude,exclude,exclude,exclude,121,FALSE,NA,Cyber Intelligence Tradecraft Report
+37,keep,include,include,include,include,129,FALSE,2018,Decision Analysis to Support Agriculture for Nutrition
+38,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Late Lessons from Early Warnings: Towards Realism and Precaution with EMF?
+39,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Theory and History in Regional Perspective
+40,keep,unsure,unsure,exclude,unsure,210,FALSE,1960,Optimal Policies for a Multi-Echelon Inventory Problem
+41,keep,include,include,include,include,279,FALSE,2020,Decision Analysis of Agroforestry Options Reveals Adoption Risks for Resource-Poor Farmers
+42,keep,exclude,exclude,exclude,exclude,0,TRUE,2011,The\_Future\_is\_in\_the\_Post\_volume\_3.Pdf
+43,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,President's Letter
+44,exclude,exclude,exclude,exclude,exclude,207,FALSE,2003,Consumer Surplus in the Digital Economy: Estimating the Value of Increased Product Variety at Online Booksellers
+45,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,International Organizations and Information: Intervening between the Causes and Effects of Nuclear Proliferation i
+46,exclude,unsure,exclude,unsure,unsure,0,TRUE,NA,A Web-Based Data Analysis Platform for Collaborative Decision Assistance
+47,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,International Journal of Manufacturing Technology and Management
+48,keep,include,include,include,include,218,FALSE,2003,The Use of Multi-Criteria Decision-Making Methods in the Integrated Assessment of Climate Change: Implications for IA Practitioners
+49,keep,include,include,include,include,139,FALSE,1955,Linear Programming under Uncertainty
+50,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Assessing Functionality and Modifiability in ECM-systems
+51,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,"Appointments, Honors, and Grants"
+52,keep,include,include,include,include,201,FALSE,2004,"Value of Information Analysis in Environmental Health Risk Management Decisions: Past, Present, and Future"
+53,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,The Contested Politics of Corporate Governance: The Case of the Global Reporting Initiative
+54,keep,include,include,unsure,include,63,FALSE,1982,Feature Article---Decision Analysis: An Overview
+55,keep,include,include,include,include,236,FALSE,2019,Improving Development Efficiency through Decision Analysis: Reservoir Protection in Burkina Faso
+56,exclude,exclude,exclude,exclude,exclude,120,FALSE,1988,An Information Systems Keyword Classification Scheme
+57,exclude,unsure,unsure,unsure,unsure,83,FALSE,1960,Optimum Preventive Maintenance Policies
+58,exclude,exclude,exclude,exclude,exclude,199,FALSE,NA,Applicability of the Law of Requisite Variety In Major Military System Acquisition
+59,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Comments and Questions on This Draft Discussion Paper Are Requested and Would Be Greatly Appreciated by the Authors
+60,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,HEDS Discussion Paper
+61,exclude,exclude,exclude,exclude,exclude,189,FALSE,2004,Closed-Loop Supply Chain Models with Product Remanufacturing
+62,keep,include,include,include,include,285,FALSE,2015,Fresh Groundwater for Wajir---Ex-Ante Assessment of Uncertain Benefits for Multiple Stakeholders in a Water Supply Project in Northern Kenya
+63,exclude,unsure,unsure,unsure,unsure,0,TRUE,NA,Identification of Options and Policy Instruments for the Internalisation of External Costs of Electricity Generation
+64,exclude,exclude,exclude,exclude,exclude,186,FALSE,1989,Combining Forecasts: A Review and Annotated Bibliography
+65,exclude,exclude,exclude,exclude,exclude,0,TRUE,1987,Decision Making: An Annotated Bibliography of Selected Recent Literature:
+66,keep,exclude,exclude,exclude,exclude,204,FALSE,1989,Modeling Managerial Behavior: Misperceptions of Feedback in a Dynamic Decision Making Experiment
+67,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,"California Agroecosystem Services: Assessment, Valuation and Policy Perspective"
+68,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Effect of Information Technology Dimensions on Enterprise Risk Management
+69,exclude,unsure,unsure,exclude,unsure,0,TRUE,NA,The Stake of Contract Uncertainty in Bioprospecting
+70,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Information Seeking in Context: An Exploratory Study of \_ Information Use Online by eBay Entrepreneurs\_ Abstract Approved: \_ (Chair) This Study Explored Entrepreneurship within One Particular Type
+71,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Yoris a. Au
+72,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Modelling the Barriers of Integration in an Agile Supply Chain
+73,keep,exclude,exclude,exclude,exclude,0,TRUE,1971,Comparison of Bayesian and Regression Approaches to the Study of Information Processing in Judgment
+74,exclude,exclude,exclude,exclude,exclude,89,FALSE,NA,A Quantitative Analysis of USAF C-17 Pilot Computer Based Continuation Training
+75,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,"Until April 2006, the Canadian Agency for Drugs and Technologies in Health (CADTH) Was Known as the Canadian Coordinating Office for Health Technology Assessment (CCOHTA)"
+76,exclude,exclude,exclude,exclude,exclude,207,FALSE,2023,Evaluating the Cognitive and Psychological Effects of Real-Time Auditory Travel Information on Drivers Using EEG
+77,keep,include,include,include,include,137,FALSE,2013,"Enhanced Adaptive Management: Integrating Decision Analysis, Scenario Analysis and Environmental Modeling for the Everglades"
+78,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,"Authors Pike, Eva,(Project Leader), Researcher Torkilseng, Einar Bj\o rner, Researcher S\ae terdal, Ingvil, Researcher Jimenez, Enrique, Researcher"
+79,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,"William D. Rowe, RREA Inc"
+80,exclude,unsure,unsure,unsure,unsure,33,FALSE,1983,Rural Industrialization - Analysis of Characteristics and an Approach to the Selection of Industrial Plants for Kibbutz Settlements in Israel
+81,exclude,include,include,include,include,144,FALSE,NA,Individual Level Simulation for the Design of Cost-Effective Research Portfolios in Elderly Breast Cancer: Using Indirect Evidence to Derive Prior Distributions for Simulation Parameters
+82,exclude,exclude,exclude,exclude,exclude,52,FALSE,1988,"Soviet Union AVIATION AND COSMONAUTICS No 9,"
+83,keep,exclude,exclude,exclude,exclude,0,TRUE,1981,System and Decision Sciences at IlASA 1973-1980
+84,exclude,unsure,unsure,unsure,unsure,109,FALSE,1980,PATTERN ANALYSIS AND RECOGNITION Aggregating and Communicating Uncertainty
+85,exclude,exclude,exclude,exclude,exclude,124,FALSE,1988,Consumer Safety Regulation: Putting a Price on Life and Limb
+86,exclude,exclude,exclude,exclude,unsure,0,TRUE,NA,Local Energy Planning
+87,exclude,exclude,exclude,exclude,exclude,0,TRUE,2006,Entire Bibliography
+88,exclude,exclude,exclude,exclude,exclude,158,FALSE,NA,The Impact of Non-Stationary Demand on Supply Chain Inventory
+89,keep,include,include,include,include,277,FALSE,2015,Setting Conservation Management Thresholds Using a Novel Participatory Modeling Approach
+90,exclude,exclude,exclude,exclude,exclude,42,FALSE,1979,6143527.Pdf
+91,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,NEWHRI: Unifying Characteristics of Research in Human-Robot Interaction
+92,exclude,unsure,unsure,unsure,unsure,0,TRUE,NA,Data-Driven Decision Analysis in Electric Power Systems
+93,keep,include,include,include,include,212,FALSE,2022,Early Economic Evaluation of an Intervention to Improve Uptake of the NHS England Diabetes Prevention Programme
+94,exclude,unsure,unsure,unsure,unsure,92,FALSE,NA,A Good Practices Handbook for Managing Regulatory Impact Analyses
+95,exclude,include,include,include,include,102,FALSE,NA,"Bayesian Ideas and Discrete Event Simulation: Why, What and How"
+96,exclude,unsure,unsure,unsure,unsure,0,TRUE,NA,Actualisation Partielle Du Guide M\'ethodologique Pour l'\'evaluation \'Economique Des Strat\'egies de Sant\'e
+97,exclude,exclude,exclude,exclude,unsure,0,TRUE,NA,Integrating Consumer Flexibility in Smart Grid and Mobility Systems
+98,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Ethical Dilemmas
+99,exclude,exclude,exclude,exclude,exclude,0,TRUE,2006,Annotated Bibliography on the Economic Effects of Global Climate Change on Fisheries
+100,exclude,exclude,exclude,exclude,exclude,236,FALSE,2011,Humanitarian Logistics and the Cluster Approach: Global Shifts and the U.S. Perspective
+101,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Impacts of Future Environmental Change on Climate-and Air Pollution-Mediated Human Health: Part I-track Record Exploratory Award
+102,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,The Media: An Introduction
+103,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Jcse 2008 년 3 월호$\sim$ 12 월호
+104,exclude,exclude,exclude,exclude,exclude,0,TRUE,1987,"Linking Central New York Business, Libraries, and Syracuse University for Economic Development: Feasibility of a Center for STI Transfer"
+105,exclude,exclude,exclude,exclude,exclude,193,FALSE,2007,Research on Trust: A Bibliography and Brief Bibliometric Analysis of the Special Issue Submissions
+106,keep,unsure,unsure,unsure,unsure,12,TRUE,2020,Model-Based Evaluation of Management Options in Ornamental Plant Nurseries
+107,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,"Journal of Organizational Learning and Leadership Volume 13, Number 1 (ISSN 2154-8927)"
+108,keep,exclude,exclude,exclude,exclude,106,FALSE,2013,Epistemic Paternalism Defended
+109,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Jun Xu
+110,keep,include,include,include,include,252,FALSE,2013,Practical Solutions for Making Models Indispensable in Conservation Decision-Making
+111,exclude,exclude,exclude,exclude,exclude,86,FALSE,NA,"Information Driven, Adaptive Distributed Planning"
+112,exclude,exclude,exclude,exclude,exclude,0,TRUE,1979,Energy Transition Strategies: A Progress Report
+113,keep,unsure,unsure,unsure,unsure,33,FALSE,2004,Forecasting and Scenario Planning: The Challenges of Uncertainty and Complexity
+114,exclude,unsure,include,unsure,unsure,263,FALSE,NA,"2. Using Scenarios and Models to Inform Decision-Making in Diverse Policy, 2 Planning and Management Contexts 3"
+115,exclude,include,include,include,include,155,FALSE,2021,Recent Advances of Quantitative Modeling to Support Invasive Species Eradication on Islands
+116,keep,exclude,exclude,exclude,exclude,130,FALSE,2016,"Knowledge: Is Knowledge Power?, 2nd Edition"
+117,keep,exclude,exclude,exclude,exclude,597,FALSE,2021,"Social Big Data Analytics: Practices, Techniques, and Applications"
+118,exclude,exclude,exclude,exclude,exclude,185,FALSE,2013,Adoption of Human Resource Information Systems Innovation in Pakistani Organizations
+119,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,UNESCO Series on Internet Freedom
+120,exclude,exclude,exclude,exclude,exclude,98,FALSE,NA,"Why Did They March? Networks, Beliefs, and Policy Change"
+121,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Understanding Public Health
+122,exclude,unsure,unsure,exclude,unsure,12,TRUE,2019,Multidimensional Analysis of Vulnerability: Methodological Advances and a Case Study from Malawi
+123,keep,exclude,exclude,exclude,exclude,122,FALSE,2019,Understanding the Decision Rules for 3D Printing Adoption
+124,keep,exclude,exclude,exclude,exclude,889,FALSE,2004,Economics of Standards in Information Networks
+125,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Health Economics and Decision Science Discussion Paper Series No. 08/08
+126,keep,include,include,include,include,263,FALSE,2017,Homegardens and the Future of Food and Nutrition Security in Southwest Uganda
+127,exclude,exclude,exclude,exclude,exclude,311,FALSE,1979,An Analytic Characterization of Navy Command and Control Decisions
+128,exclude,exclude,exclude,exclude,exclude,50,FALSE,NA,Cyber Intelligence Tradecraft Report the State of Cyber Intelligence Practices in the United States
+129,keep,include,include,include,include,147,FALSE,1963,Deterministic Equivalents for Optimizing and Satisficing under Chance Constraints
+130,keep,exclude,exclude,exclude,exclude,210,FALSE,2010,Who Is out There? Exploring the Effects of Trust and Perceived Risk on SaaS Adoption Intentions
+131,exclude,exclude,exclude,exclude,exclude,0,TRUE,2021,Supplementary Lecture Note on Environmental Accounting
+132,exclude,include,include,include,include,235,FALSE,2013,Bayesian Optimization Framework for Cost-Effective Control and Research of Non-Point-Source Sediment
+133,keep,unsure,unsure,exclude,unsure,28,TRUE,1990,The Logic of Decision
+134,exclude,exclude,exclude,exclude,exclude,223,FALSE,2004,50th Anniversary Article: The Evolution of Research on Information Systems: A Fiftieth-Year Survey of the Literature in \emphManagement Science
+135,exclude,unsure,unsure,unsure,unsure,0,TRUE,NA,Assessment of Uncertainties
+136,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Frugality in Reasoning and the Role of Summary
+137,exclude,include,include,unsure,include,273,FALSE,1985,The Value of Biased Information: A Rational Choice Model of Political Advice
+138,keep,exclude,exclude,exclude,exclude,0,TRUE,1971,The Objectives of Accounting in an Accounting Theory Based on Deductive Methodology
+139,keep,include,include,include,include,286,FALSE,2004,Expected Value of Sample Information Calculations in Medical Decision Modeling
+140,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,"Internet Banking: Issues of Security, Trust, Usefulness \& Customer Satisfaction"
+141,exclude,include,include,unsure,include,193,FALSE,1989,Decision Analysis: A Framework for Critical Care Decision Assistance
+142,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Can Global Reporting Initiative Become a Global Institution?(Part I: The Rise of the GRI as a Case of Institutional Entrepreneurship)
+143,exclude,unsure,unsure,exclude,unsure,0,TRUE,NA,Air Pollution and the Risks to Human Health--Science/Policy Interface--
+144,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Graduate Course Descriptions Effective Fall 2008
+145,exclude,exclude,exclude,exclude,exclude,0,TRUE,2007,Supply Chain Management-a Case Study
+146,exclude,exclude,exclude,exclude,exclude,155,FALSE,NA,The Role of Marketing Information System in Decision Making: A Conceptual Framework
+147,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,13th ICCRTS: C2 for Complex Endeavors
+148,exclude,unsure,unsure,unsure,unsure,0,TRUE,1979,The Concept of Influence and Its Use in Structuring Complex Decision Problems:
+149,exclude,unsure,unsure,unsure,unsure,0,TRUE,2004,"Actions, Answers, and Uncertainty: A Decision-Making Perspective on Web-Based Question Answering"
+150,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Welcome Address 3 Committees 5 Sponsors 7 General Information 11 Conference Venue 15
+151,exclude,exclude,exclude,exclude,exclude,75,FALSE,1970,"National Gaming Council, 9th Symposium"
+152,keep,include,include,include,include,268,FALSE,2019,Stochastic Impact Evaluation of an Irrigation Development Intervention in Northern Ethiopia
+153,exclude,unsure,unsure,unsure,unsure,0,TRUE,NA,Continuous Quality Improvement for Cost-Effective Research (QICER): Assessing Health Outcome Analyses and Global Policy
+154,exclude,exclude,exclude,exclude,exclude,150,FALSE,NA,An Explanatory Study on the Co-evolutionary Mechanisms of Business IT Alignment
+155,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,The Role of Online Infomediaries in Price Discrimination: Evidence from the Auto-Retailing Sector
+156,exclude,unsure,unsure,unsure,unsure,0,TRUE,NA,When to Make a Definite Decision Regarding a Conditionally Reimbursed Drug? The Case of Antifungals
+157,exclude,exclude,exclude,exclude,exclude,0,TRUE,1982,International Joint Commission: First Biennial Report under the Great Lakes Water Quality Agreement of 1978: 1982
+158,exclude,exclude,exclude,exclude,exclude,115,FALSE,2004,"The Emerging Global Real Estate Appraisal Research Agenda: Evidence from the ARES, ERES, PPRES and RICS Conferences"
+159,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Orchid
+160,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Investigating Ownership and the Willingness to Share Information Online (Pre-Print Draft)
+161,keep,exclude,exclude,exclude,exclude,251,FALSE,2016,Use of Expert Knowledge to Elicit Population Trends for the Koala (Phascolarctos Cinereus)
+162,keep,exclude,exclude,exclude,exclude,351,FALSE,2022,Artificial Intelligence in Healthcare: 2022 Year in Review
+163,exclude,unsure,include,unsure,unsure,42,FALSE,2009,Bayesian Re-Analyses of Health Technology Assessments: Evaluation of Modelling Assumptions
+164,exclude,exclude,exclude,exclude,exclude,138,FALSE,2004,How Effective Are Electronic Reputation Mechanisms? An Experimental Investigation
+165,exclude,unsure,include,unsure,unsure,170,FALSE,1982,Regret in Decision Making under Uncertainty
+166,exclude,unsure,unsure,unsure,unsure,0,TRUE,NA,Cetuximab plus Radiotherapy for the Treatment of Locally Advanced Squamous Cell Carcinoma of the Head and Neck
+167,keep,exclude,exclude,exclude,exclude,142,FALSE,2004,Incorporating Bayesian Ideas into Health-Care Evaluation
+168,keep,exclude,exclude,exclude,exclude,102,FALSE,1963,Consistency and Optimality in Managerial Decision Making
+169,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,การ ศึกษา ข้อมูล เชิง คุณภาพ ของ ข้อมูล ทางการ บัญชี และ ไม่ใช่ ทางการ บัญชี ที่ เกี่ยวข้อง กับ การ ระดม ทุน สาธารณะ เพื่อ ตราสาร ทุน ของ ไทย a Qualitative-Examination of Accounting and Non-Accounting Information Relevant to Thai Equity-Based Crowdfunding
+170,keep,exclude,exclude,exclude,exclude,218,FALSE,2023,Information Sharing Antecedents in the Supply Chain: A Dynamic Network Perspective
+171,keep,unsure,unsure,unsure,unsure,35,FALSE,1988,Geologic Exploration and Risk Reduction in Underground Construction
+172,exclude,unsure,unsure,unsure,unsure,62,FALSE,1987,A Personalized and Prescriptive Decision Aid for Choice from a Database of Options
+173,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,IMA Health 2007
+174,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Naturnet-Redime NEWSLETTER
+175,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,"Chronic Pain Program Development: Old Town Clinic, Central City Concern"
+176,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Wp Econ 06.32
+177,keep,include,include,include,include,171,FALSE,2017,Enabling Decision-Making for Agricultural Interventions
+178,keep,unsure,unsure,unsure,unsure,116,FALSE,1975,Semi-Annual Technical Report Software Development for Decision Analysis
+179,keep,exclude,exclude,exclude,exclude,216,FALSE,2024,Performance Evaluation of Intelligent Agricultural Supply Chain Based on Structural Equation Model
+180,exclude,exclude,exclude,exclude,exclude,0,TRUE,2020,Genomics and Health in the Developing World - Google Books
+181,exclude,unsure,unsure,unsure,unsure,0,TRUE,NA,Need for a New Risk Methodology
+182,exclude,include,include,include,include,195,FALSE,2019,Integrating Multi-Dynamic Virtual Cellular Manufacturing Systems into Multi-Market Allocation and Production Planning
+183,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Guidance
+184,exclude,unsure,unsure,unsure,unsure,0,TRUE,NA,The Importance of Precision in Greenhouse Gas Emissions Inventories: Comparing Simple and Precise Data Collection Models
+185,keep,unsure,unsure,exclude,unsure,140,FALSE,1989,Uncertainty and Estimation in Reconstructability Analysis
+186,keep,include,include,include,include,272,FALSE,2016,"Development and Evaluation of an Approach to Using Value of Information Analyses for Real-Time Prioritization Decisions within SWOG, a Large Cancer Clinical Trials Cooperative Group"
+187,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Quarterly Newsletter of the International Society of Blood Transfusion
+188,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,A Hierarchical Multivariate Bayesian Approach to Ensemble Model Output Statistics in Atmospheric Prediction
+189,exclude,exclude,exclude,exclude,exclude,131,FALSE,2004,Advertising Disclosures: Clear and Conspicuous or Understood and Used?
+190,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Smartphone-Based Infrastructure Work Order Submission
+191,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Current Issues in Victimization Research and the NCVS's Ability to Study Them
+192,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,University Departments
+193,exclude,exclude,exclude,exclude,unsure,0,TRUE,NA,Of Project: Modeling and Analysis of Clinical Care for HIT Improvement
+194,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,LBC 51.1 (2)+ 52.82 \cyrchar\CYRYA 73 M50
+195,exclude,exclude,exclude,exclude,exclude,34,FALSE,1988,Rethinking the Library in the Information Age: A Summary of Issues in Library Research
+196,keep,unsure,exclude,unsure,unsure,243,FALSE,2024,Twenty Years of Network Meta-Analysis: Continuing Controversies and Recent Developments
+197,keep,exclude,exclude,exclude,exclude,227,FALSE,2003,"Direct Marketing, Indirect Profits: A Strategic Analysis of Dual-Channel Supply-Chain Design"
+198,exclude,unsure,unsure,exclude,unsure,0,TRUE,NA,Applying Gross Savings and Net Savings in an Integrated Policy Framework
+199,keep,exclude,exclude,exclude,exclude,281,FALSE,2020,Outsourcing and Reverse Supply Chain Performance: A Triple Bottom Line Approach
+200,exclude,exclude,exclude,exclude,exclude,0,TRUE,1988,LeveragingInformationTechnology.Proceedingsofthe CAUSENationalConference
+201,exclude,unsure,unsure,unsure,exclude,0,TRUE,NA,Guidance for the Assessment of Treatment Moderation and Patients' Preferences
+202,exclude,exclude,exclude,exclude,unsure,36,FALSE,1989,Use and Value of Geographic Information: Initiative 4 Specialist Meeting Summary Report and Proceedings
+203,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Handling Changes through Diagrams
+204,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,"Arlington, Virginia 22203 Air Force Materiel Command"
+205,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,The Research Contributions Of
+206,exclude,unsure,unsure,unsure,unsure,0,TRUE,NA,Description of Adaptation Options and Their Costs and Benefits
+207,exclude,exclude,exclude,exclude,exclude,246,FALSE,2004,Meeting the Information Needs of Psychiatric Inpatients: Staff and Patient Perspectives
+208,exclude,exclude,exclude,exclude,exclude,0,TRUE,1971,Food Fortification
+209,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,``Mapping City Profiles and Positioning through City Benchmarking: A New Methodology for Strategic City Planning''
+210,exclude,exclude,exclude,exclude,exclude,0,TRUE,2013,Issues in Energy Research and Application: 2013 Edition
+211,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Review of Autonomy/Agent System Algorithms and Techniques to Inform Operator Interface Design
+212,exclude,unsure,unsure,unsure,unsure,63,FALSE,1980,Applied DECISION ANALYSIS
+213,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,FOCUS Program
+214,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Electronic Communications Privacy Act
+215,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Cal/Med
+216,exclude,unsure,unsure,unsure,unsure,0,TRUE,NA,Value-Based Clinical Trials: Selecting Trial Lengths and Recruitment Rates in Different Regulatory Contexts
+217,keep,unsure,unsure,unsure,unsure,0,TRUE,2018,Vulnerability Models Allowing for Incomplete Information and Imprecision Application to Eldercare
+218,exclude,exclude,exclude,exclude,exclude,132,FALSE,2013,What Is Privacy Worth?
+219,exclude,exclude,exclude,exclude,exclude,0,TRUE,2015,Bibliography (Note This Has Only Partial Coverage of Book Chapters)
+220,keep,exclude,exclude,exclude,exclude,262,FALSE,2020,Computer Applications to Library
+221,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,ePortfolios Technologies
+222,exclude,exclude,exclude,exclude,exclude,135,FALSE,2004,The Knowledge Economy
+223,keep,include,include,include,include,302,FALSE,2022,Communication of Personalised Disease Risk by General Practitioners to Motivate Smoking Cessation in England: A Cost-Effectiveness and Research Prioritisation Study
+224,keep,exclude,exclude,exclude,exclude,325,FALSE,2021,We Can Better Manage Ecosystems by Connecting Solutions to Constraints: Learning from Wetland Plant Invasions
+225,exclude,exclude,exclude,exclude,exclude,23,TRUE,1987,ADA345746.Pdf
+226,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,This File Was Downloaded from: http://eprints. Qut. Edu. Au/79532
+227,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,"Rice, RE (2008). Unusual Routines: Organizational (Non) Sensemaking. Journal of Communication, 58 (1), 1-19"
+228,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,"Council, Washington, DC; National Aeronautics and Space. Administration, Washington, DC"
+229,exclude,include,include,include,include,0,TRUE,NA,Decision Analysis for Cost Benefit Studies--Example: HIV Test-How Do We Handle Uncertainty of Parameter Estimation?
+230,exclude,exclude,exclude,exclude,exclude,257,FALSE,2022,Opinion Makers Section
+231,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Privacy-Enhanced Personalization (Pep2005)
+232,exclude,exclude,exclude,exclude,exclude,282,FALSE,2012,How Much Energy in Energy Policy? The Media on Energy Problems in Developing Countries (with the Example of Poland)
+233,keep,include,include,include,include,156,FALSE,1999,A Survey of Approaches for Assessing and Managing the Risk of Extremes
+234,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,VI Issue Edition: 2009
+235,keep,exclude,exclude,exclude,unsure,3,TRUE,2013,Multiple Criteria Decision Aiding
+236,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,The Regulation of Complementary and Alternative Medicinal Products in the EU and the US from a Comparative Law and Economics Perspective
+237,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Reducing One Aspect of the Digital Divide--Connectivity
+238,keep,include,include,include,include,347,FALSE,2004,Value of Information in Decision Systems
+239,exclude,include,include,unsure,include,0,TRUE,NA,Sequential Decision Problems Represented by Set-Valued Influence Diagrams
+240,exclude,exclude,exclude,exclude,exclude,0,TRUE,1981,People: Creativity and Quality with Technology
+241,exclude,exclude,exclude,exclude,unsure,197,FALSE,NA,Why It Pays to Conceal--on the Optimal Timing of Acquiring Verifiable Information RM/06/020
+242,exclude,unsure,unsure,unsure,unsure,0,TRUE,NA,"Portions of This Chapter Are Based on Clemen, RT, and Winkler, RL (1999), Combining Probability Distributions from Experts in Risk Analysis,'' Risk Analysis, 19, 187-203"
+243,keep,include,include,include,include,260,FALSE,2019,Early Economic Evaluation of Diagnostic Technologies: Experiences of the NIHR Diagnostic Evidence Co-Operatives
+244,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Analysis of ICT Strategic Alignment in a Public Organisation
+245,keep,exclude,exclude,exclude,exclude,0,TRUE,1965,Phase Theory and the Judicial Process
+246,keep,exclude,exclude,exclude,exclude,188,FALSE,1965,Weighting Multiple Criteria
+247,exclude,exclude,exclude,exclude,exclude,261,FALSE,2021,Towards a Conceptual Definition for IT Assets through Interrogating Their Nature and Epistemic Uncertainty
+248,exclude,exclude,exclude,exclude,exclude,167,FALSE,2003,A Conceptual Framework and Belief-Function Approach to Assessing Overall Information Quality
+249,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,For Official Use DSTI/ICCP/IE (2006) 7/REV1
+250,keep,exclude,exclude,exclude,exclude,0,TRUE,1904,The Credit Man and His Work
+251,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Third Draft
+252,exclude,exclude,exclude,exclude,exclude,40,FALSE,1982,A Library and Information Science Research Agenda for the 1980s: SummaryReport
+253,keep,exclude,exclude,exclude,unsure,64,FALSE,1984,Software Engineering Economics
+254,exclude,exclude,exclude,exclude,exclude,82,FALSE,1983,Cognitive Simplification Processes in Strategic Decision-Making: Insights from Behavioral Decision Theory and Cognitive Psychology
+255,keep,include,include,exclude,include,110,FALSE,2015,Foundations of Decision Analysis
+256,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,The Applicability of Technology Acceptance Model 3 in an Education Management Information System in the Kingdom of Saudi Arabia
+257,keep,unsure,unsure,unsure,unsure,1,TRUE,2016,Diagnosing Agrosilvopastoral Practices Using Bayesian Networks
+258,keep,include,include,include,include,614,FALSE,2015,Methods for the Estimation of the National Institute for Health and Care Excellence Cost-Effectiveness Threshold
+259,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,15th Annual Conference
+260,exclude,exclude,exclude,exclude,exclude,281,FALSE,NA,"Assessing and Evaluating Department of Defense Efforts to Inform, Influence, and Persuade: Work Example"
+261,keep,include,include,include,include,259,FALSE,2008,Decision Analysis for Resource Allocation in Health Care
+262,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Booklet of Abstracts
+263,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Improving Engineering Information Access and Knowledge Discovery through Model-Based Information Navigation
+264,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,"Marcel Philipp M\uller, Sebastian St\ockl"
+265,exclude,include,include,include,include,110,FALSE,2017,Communicating Supply Chain Risks and Mitigation Strategies: A Comprehensive Framework
+266,exclude,unsure,unsure,unsure,unsure,0,TRUE,NA,A New Map of the World of Public Health and an Ethical Code for Decision Analysts
+267,keep,unsure,unsure,exclude,unsure,190,FALSE,1962,How Rational Should a Manager Be?
+268,exclude,exclude,exclude,exclude,exclude,39,FALSE,1976,Four Perspectives on the Status of Child Abuse and Neglect Research
+269,exclude,exclude,exclude,exclude,exclude,167,FALSE,2004,The Potential for Achieving Mass Customization in Primary Production Supply Chains via a Unified Taxonomy
+270,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Log of Document
+271,keep,unsure,unsure,exclude,unsure,224,FALSE,1987,What's Wrong with Decision Analysis? Can the Left Brain Influence the Right?
+272,exclude,unsure,unsure,unsure,unsure,149,FALSE,2021,Early Health Technology Assessment of E-health
+273,keep,exclude,exclude,exclude,exclude,0,TRUE,2012,Advanced Manufacturing and Enterprise Engineering
+274,exclude,exclude,exclude,exclude,exclude,0,TRUE,1986,"Planning and Designing Effective Defence and Related Information Services: Conference Proceedings of the Technical Information Panel Specialists' Meeting Held in Ankara, Turkey on 10-11 September 1986"
+275,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,The International Journal of Business \& Management
+276,exclude,unsure,unsure,unsure,unsure,0,TRUE,NA,Modeling and Decision Analysis to Support Formulation Selection and Trial Sequencing
+277,keep,exclude,exclude,exclude,exclude,265,FALSE,2011,Fundamentals of Supply Chain Management
+278,exclude,exclude,exclude,exclude,exclude,44,FALSE,1979,MIS Software Effectiveness
+279,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Value-Based and Automated Process Design
+280,exclude,exclude,exclude,exclude,exclude,19,TRUE,NA,Comparative Effectiveness of New Oral Anticoagulants for Thromboprophylaxis
+281,exclude,exclude,exclude,exclude,exclude,134,FALSE,2004,Obesity and the Role of Food Marketing: A Policy Analysis of Issues and Remedies
+282,exclude,exclude,exclude,exclude,exclude,225,FALSE,2009,1. Biographical Data 1. A Current Employment
+283,exclude,exclude,exclude,exclude,exclude,0,TRUE,2004,Intertemporal Aggregation and Incentives
+284,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,An Advanced Multi-Disciplinary Facility for Measurement and Experimentation in the Social Sciences
+285,exclude,include,include,include,include,0,TRUE,NA,Sustainable Energy Development under Uncertainty Based on the Real Options Theory Approach
+286,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Economic Evidence in Antitrust: Defining Markets and Measuring Market Power Jonathan B. Baker and Timothy F. Bresnahan
+287,exclude,exclude,exclude,exclude,exclude,0,TRUE,2007,ナレッジ・マネジャーを教育する: コンピタンス・ベース・アプローチ
+288,exclude,exclude,exclude,exclude,exclude,0,TRUE,1988,Improving Science Teaching Practices
+289,keep,exclude,exclude,exclude,exclude,23,TRUE,1988,Workshop on Human-Machine Symbiotic Systems Proceedings
+290,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,"Part One Management Information System, Decision-Making Support System, Expert System, Artificial Intelligence and Electronic Commerce"
+291,keep,exclude,exclude,exclude,exclude,5,TRUE,2011,"International Journal of Economics, Management \& Accounting"
+292,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,2.1 Expenditures in the United States and Worldwide
+293,keep,exclude,exclude,exclude,exclude,38,FALSE,1957,Discrete-Variable Extremum Problems
+294,exclude,exclude,exclude,exclude,exclude,0,TRUE,2003,Web-Based Interorganizational Information Systems for Logistics Outsourcing
+295,exclude,exclude,exclude,exclude,exclude,386,FALSE,NA,Industry Briefing Cybersecurity for the Internet of Things and Artificial Intelligence in the Ambient Environment
+296,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,"College of Business Administration Alvah H. Chapman, Jr., Graduate School of Business"
+297,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Learning First
+298,exclude,exclude,exclude,exclude,exclude,294,FALSE,2021,A Blockchain-Coordinated Supply Chain to Minimize Bullwhip Effect with an Enhanced Trust Consensus Algorithm
+299,exclude,unsure,unsure,exclude,unsure,0,TRUE,1981,Decision Aids Derived from HARPOON/TOMAHAWK Targeting Considerations
+300,keep,exclude,exclude,exclude,exclude,12,TRUE,2011,Sprouting Seeds
+301,keep,include,include,include,include,300,FALSE,2021,Adapting Sweet Cherry Orchards to Extreme Weather Events--Decision Analysis in Support of Farmers' Investments in Central Chile
+302,keep,exclude,exclude,exclude,exclude,218,FALSE,2017,Barriers to Third-Party Logistics Integration: Empirical Evidence from China
+303,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Water Resources Information Systems for Regional Planning
+304,exclude,exclude,exclude,exclude,exclude,189,FALSE,2004,Stopping Behavior of Systems Analysts during Information Requirements Elicitation
+305,exclude,exclude,exclude,exclude,exclude,25,TRUE,1987,Training m Anagers' Perceptions of Incentives and Disincentives Affecting Their Use of Cost-Benefit Analysis of Training
+306,exclude,include,include,include,include,141,FALSE,2004,A Bayesian Tutoring System for Newtonian Mechanics: Can It Adapt to Different Learners?
+307,exclude,exclude,exclude,exclude,exclude,362,FALSE,2021,How to Increase Coordination and Integrate Supply Chain Management in Construction
+308,keep,include,include,include,include,201,FALSE,2006,Multiparameter Evidence Synthesis in Epidemiology and Medical Decision-Making: Current Approaches
+309,exclude,exclude,exclude,exclude,exclude,0,TRUE,2012,The Continuum of Excludability and the Limits of Patents
+310,keep,include,include,include,include,371,FALSE,2018,Decision Analysis Methods Guide: Agricultural Policy for Nutrition
+311,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Strategic Role of Information Systems in Contemporary Management
+312,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,A Qualitative Study of Cancer Survivors' Responses to Information on the Long Term and Late Effects of Pelvic Radiotherapy One to Eleven Years Post Treatment
+313,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,The Role of Institutional Environments in Shaping SME Credit Availability: A European Perspective
+314,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,"Appointments, Honors, and Grants"
+315,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Idea Appropriation \& Entrepreneurship within Organizations
+316,exclude,exclude,exclude,exclude,exclude,35,FALSE,1976,ADA164839.Pdf
+317,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Responsiveness
+318,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Medical World
+319,keep,include,include,include,include,19,TRUE,2023,Review of Methods for Supporting Decisions under Uncertainty
+320,exclude,exclude,exclude,exclude,exclude,84,FALSE,NA,On-Board Robot Interactive Training
+321,exclude,unsure,unsure,exclude,unsure,51,FALSE,1979,Progress Report Analytic Procedures for Evaluating Decision Aids
+322,exclude,exclude,exclude,exclude,exclude,66,FALSE,2019,Enforcing Shareholders' Duties
+323,exclude,exclude,exclude,exclude,exclude,176,FALSE,NA,Uncertainties of a Regional Terrestrial Biota Full Carbon Account: A Systems Analysis
+324,exclude,unsure,unsure,unsure,unsure,0,TRUE,NA,Enclosure a US Environmental Protection Agency Science Advisory Board Expert Elicitation Advisory Panel
+325,keep,exclude,exclude,unsure,exclude,244,FALSE,2018,Smaller Crowds Outperform Larger Crowds and Individuals in Realistic Task Conditions
+326,exclude,unsure,unsure,unsure,exclude,0,TRUE,NA,Balancing Production Speed and Development Learning in Smart Industries
+327,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Subject Index ValSe 1-10
+328,keep,exclude,exclude,exclude,exclude,140,FALSE,2018,"Direct and Indirect Effects of Eco-Innovation, Environmental Orientation and Supplier Collaboration on Hotel Performance: An Empirical Study"
+329,exclude,exclude,exclude,exclude,exclude,24,TRUE,1986,Economic Benefits of Mt. Cook National Park
+330,keep,unsure,unsure,exclude,unsure,116,FALSE,2004,Making Better Decision Makers
+331,exclude,exclude,exclude,exclude,exclude,0,TRUE,2008,"Space Technologies and Climate Change: Implications for Water Management, Marine Resources and Maritime Transport"
+332,exclude,exclude,exclude,exclude,exclude,112,FALSE,1978,Transfer of Water Resources Knowledge
+333,keep,exclude,exclude,exclude,exclude,247,FALSE,2014,Forecasting Product Returns for Recycling in Indian Electronics Industry
+334,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Ahmed Riahi-Belkaoui
+335,keep,include,include,include,include,129,FALSE,2022,decisionSupport: Quantitative Support of Decision Making under Uncertainty
+336,exclude,unsure,unsure,unsure,unsure,0,TRUE,NA,MSM Donor Deferral Risk Assessment: An Analysis Using Risk Management Principles
+337,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,Using the Incremental Commitment Model (ICM) to Help Execute Competitive Prototyping (CP)
+338,keep,exclude,exclude,exclude,exclude,259,FALSE,2016,"Persistent, Bioaccumulative, and Toxic (PBT) Chemicals: Technical Aspects, Policies, and Practices"
+339,keep,include,include,include,include,369,FALSE,2020,Targeted Evidence Collection for Uncertain Supplier Selection
+340,exclude,exclude,exclude,exclude,exclude,186,FALSE,NA,Determinants of Individual-Level Demand Forecasting Performance
+341,exclude,exclude,exclude,exclude,exclude,360,FALSE,2009,Roadmapping Bibliography
+342,exclude,unsure,unsure,unsure,unsure,44,FALSE,1989,Assessing the Value of Information: Problems and Approaches
+343,exclude,exclude,exclude,exclude,exclude,141,FALSE,1975,"Related to the Economics of the, Scientific and Technical 'information Industry"
+344,exclude,unsure,unsure,unsure,unsure,261,FALSE,NA,"Malaria Decision Analysis Support Tool (MDAST): Evaluating Health, Social and Environmental Impacts and Policy Tradeoffs"
+345,exclude,exclude,exclude,exclude,exclude,0,TRUE,NA,---Geological Carbon Sequestration
+346,keep,exclude,exclude,exclude,exclude,0,TRUE,2013,Next Generation Knowledge Machines: Design and Architecture
