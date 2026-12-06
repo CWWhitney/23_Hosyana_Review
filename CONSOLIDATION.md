@@ -41,13 +41,13 @@ For review. Nothing is merged to `main`; no PR opened; no paid API calls.
 
 1. ~~Drop or keep the 6 affected gold records~~ Resolved: dropped (3 removed from Zotero, 3 retracted) in `data/gold/gold_sample_v2.csv` (394 rows; dropped ids and reasons in `gold_sample_v2_dropped.csv`; not redrawn). Record 6561 (moved to another collection, still in the library) is kept and flagged.
 2. ~~Rerun the pipeline on `records_master_v2.csv`~~ Done (`build_resync_v2()`, outputs in `data/*/v2/`, `figures/v2/`). Not re-run: paid screening, live Europe PMC title lookups for uncached records (v1 candidates re-merged instead), Semantic Scholar/CORE (no keys), full-text features (v1 filtered).
-3. Approve the paid LLM v2 screening run (`R/screen_llm_v2.R`, cost-gated).
-4. Obtain free Semantic Scholar / CORE API keys for abstract recovery.
+3. Open: approve the paid LLM v2 screening run (`R/screen_llm_v2.R`, cost-gated).
+4. Open: obtain free Semantic Scholar / CORE API keys for abstract recovery.
 5. Method family merge.
 6. Keeney reference gaps in the bibliography.
 7. Humans are done with the calibration sheets: decide whether criteria_v2 (survey/SEM scope rule) is final.
-8. Zotero re-sync handling (decided provisionally, please confirm): 14 included records moved to other collections are kept and flagged (not excluded); 50 removed-from-Zotero and 8 retracted records are excluded in the flow (11,151 -> 11,093); 73 new items stay "not yet screened" and out of the analysis table until screened.
-9. Screen the 73 new items and the 11,093 retained records with the v2 LLM screen (same cost gate as #3); the final INCLUDED count stays pending until then.
+8. ~~Zotero re-sync handling~~ Resolved: the 14 records moved to other Zotero collections are kept (included, flagged); 50 removed-from-Zotero and 8 retracted records are excluded in the flow (11,151 -> 11,093); 73 new items stay "not yet screened" and out of the analysis table. Moving the 14 back is manual (no safe Zotero write route; see `docs/zotero_move_back.md`, `data/prisma/v2/zotero_move_back_14.csv`); once done, re-running `build_resync_v2.R` clears the moved-out flag.
+9. Open: screen the 73 new items and the 11,093 retained records with the v2 LLM screen (same cost gate as #3); the final INCLUDED count stays pending until then.
 
 ## Retired scripts
 
