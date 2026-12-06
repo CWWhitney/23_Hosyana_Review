@@ -1,0 +1,5 @@
+pair,n,agree,kappa
+Cory vs Dorcas,300,0.933,0.878
+Cory vs Prajna,300,0.933,0.88
+Dorcas vs Prajna,300,0.927,0.867
+"Fleiss kappa, 3 humans",300,NA,0.875

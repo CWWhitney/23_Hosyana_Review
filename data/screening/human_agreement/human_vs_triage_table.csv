@@ -1,0 +1,4 @@
+human_consensus_by_triage,high,low,medium,none
+exclude,25,67,11,80
+include,43,10,2,1
+unsure,10,23,9,19

@@ -42,7 +42,7 @@ API steps (abstract recovery, LLM labelling) need network access and, for LLM la
 R/            pipeline scripts (see table)
 bib/          bibliography files used by the report; bib_raw/ = Zotero exports
 data/         prisma/, screening/, codebook/, gold/, fulltext/, analysis/, analysis_results/ (legacy), reports/
-docs/         codebook_keeney.md, gold_sample_plan.md
+docs/         codebook_keeney.md, gold_sample_plan.md, screening/ (protocol.md, coder_instructions.md)
 figures/      PRISMA and matrix figures
 prompts/      LLM labelling prompt
 scripts/r/    legacy workflow helpers

@@ -1,0 +1,48 @@
+# Consolidation (integration branch `cwwhitney-consolidate-branches`)
+
+For review. Nothing is merged to `main`; no PR opened; no paid API calls.
+
+## Branches included
+
+| Branch | Tip | How included |
+|---|---|---|
+| cwwhitney-keeney-codebook-schema | 4722c8d | already in chain (ancestor, verified) |
+| cwwhitney-gold-sample-and-classifier | 1dc3253 | already in chain |
+| cwwhitney-abstract-fulltext-recovery | ad3afad | already in chain |
+| cwwhitney-matrix-outputs-and-writeup | 986f8ec | already in chain |
+| cwwhitney-repo-housekeeping | fd14ea9 | already in chain |
+| cwwhitney-prisma-flow-in-r | faff9eb | already in chain |
+| cwwhitney-zotero-resync | b36ca4c | already in chain |
+| cwwhitney-screening-recalibration | eb1c7db | merged (b4964a3), no conflicts |
+| cwwhitney-ai-filled-coder-sheets | c7e4097 | merged (40a4439), no conflicts; stays under `data/screening/ai_filled/`, labelled AI |
+| main | 4fd3edf | merged (2ca340c) so the branch fast-forwards onto main later |
+
+`main` held two commits the chain lacked: 4fd3edf (the human-filled coder sheets) and ee79368 (Sankey PDF removal).
+
+## Conflicts and resolution
+
+- `data/screening/coder_sheets/coder_{Cory,Dorcas,Prajna}.xlsx` conflicted: main has the human-filled sheets, the recalibration branch had refreshed blank sheets at the same path. Resolution: human-filled kept at the original path (byte-identical to the attachments, checked by md5); a copy sits in `coder_sheets/human_filled/`; the refreshed blank criteria_v2 sheets moved to `coder_sheets/blank_criteria_v2/`.
+- Caution: `R/make_coder_sheets.R` writes blank sheets to `coder_sheets/` and would overwrite human data. Point it at `blank_criteria_v2/` before re-running.
+- Human sheets were already in history (4fd3edf on main), so they were not new.
+
+## Docs
+
+`docs/` removed from `.gitignore`. Tracked: `docs/codebook_keeney.md`, `docs/gold_sample_plan.md`, and `docs/screening/{protocol,coder_instructions}.md` (existed only as ignored files in another worktree; copied in). `R/calibration_report.R` references to these paths now resolve. README tree updated.
+
+## Human agreement (HUMAN labels)
+
+`R/human_agreement.R` -> `data/screening/human_agreement/` (report, pairwise kappa, consensus, comparisons). Cohen kappa 0.87-0.88 pairwise, Fleiss 0.875 (target 0.70); consensus 183 exclude / 56 include / 61 unsure, no 3-way splits. AI-filled consensus vs human consensus: kappa 0.775. No LLM v2 screen exists, so no LLM-vs-human kappa yet.
+
+## Sanity checks
+
+`Rscript R/make_prisma_flow.R` OK; `R/make_matrix_outputs.R` OK; `index.Rmd` knits (output to a temp dir). Regenerated figures were reverted to avoid noise.
+
+## Open decisions
+
+1. Drop or keep the 6 affected gold records after the Zotero re-sync.
+2. Rerun the pipeline on `records_master_v2.csv`.
+3. Approve the paid LLM v2 screening run (`R/screen_llm_v2.R`, cost-gated).
+4. Obtain free Semantic Scholar / CORE API keys for abstract recovery.
+5. Method family merge.
+6. Keeney reference gaps in the bibliography.
+7. Humans are done with the calibration sheets: decide whether criteria_v2 (survey/SEM scope rule) is final.
