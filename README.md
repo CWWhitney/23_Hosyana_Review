@@ -1,194 +1,50 @@
-# Hosyana Review: Comprehensive Decision Support Methods Analysis
+# Hosyana Review: decision-support methods in the literature
 
-A systematic analysis of decision support methods in literature using automated text mining and visualization techniques.
+A systematic review of decision-support methods, coded by method, decision-analysis stage (Keeney-based) and application domain. The pipeline is written in R and driven by scripts in `R/`. Counts below are taken from the current data files.
 
-## 🎯 Project Overview
+## Current state (from `data/`)
 
-This project analyzes **12,625+ papers** from comprehensive bibliography collections to identify and categorize decision support methods across **70+ years** of research (1955-2024). It provides automated method detection, statistical analysis, and publication-ready visualizations.
+- 12,625 records in the Zotero exports (`bib/bib_raw/*.bib`); 11,151 included after de-duplication and screening (`data/prisma/prisma_counts_full.csv`).
+- 7,039 included records had an abstract after enrichment; abstract recovery (Zotero full text, Semantic Scholar, Europe PMC) raised this to 8,949 records with usable text (`data/prisma/abstract_recovery_report.md`). 2,140 have no text.
+- Gold sample: 400 records drawn from the abstract frame (`data/gold/frame_summary.txt`). Human coding sheets exist; classifier evaluation is run on them.
+- The method x stage x domain matrix is PROVISIONAL (keyword and AI labels) until gold labels cover it.
 
-### Key Achievements
-- ✅ **Complete Coverage**: Processes ALL .bib files (33 files, 12,625+ papers)
-- ✅ **High Detection Rate**: 66.4% method detection across 20 categories
-- ✅ **Multi-Format Output**: CSV data, PDF plots, interactive HTML visualizations
-- ✅ **Publication Ready**: Clean Sankey plots with consistent formatting
+## Pipeline (run from the project root)
 
-## 📁 Project Structure
+| Step | Script | Output |
+|---|---|---|
+| 1. Import, de-duplicate, screen | `R/prisma_pipeline.R` | `data/prisma/records_*.csv`, PRISMA counts |
+| 2. Enrich DOIs and abstracts | `R/enrich_records.R`, `R/review_weak_matches.R` | `data/prisma/records_enriched.csv` |
+| 3. Final PRISMA counts and figure | `R/prisma_counts_final.R`, `R/plot_prisma.R` | `data/prisma/prisma_counts_full.csv`, `figures/02_PRISMA_Flow.png` |
+| 4. Relevance screening (title + abstract) | `R/relevance_screening.R` | `data/screening/` (criteria in `criteria.md`) |
+| 5. Codebook | `data/codebook/keeney_codebook.csv`, `docs/codebook_keeney.md` | codes for method, stage, domain |
+| 6. Abstract recovery | `R/recover_abstracts_local.R` -> `recover_abstracts_api.R` -> `recover_abstracts_merge.R` | `data/prisma/abstracts_recovered.csv`, `records_enriched_v2.csv` |
+| 7. Full-text features and analysis table | `R/fulltext_features.R`, `R/build_analysis_table.R` | `data/analysis/analysis_table.csv` (see `ANALYSIS_TABLE_README.md`) |
+| 8. Gold sample and coder sheets | `R/make_gold_sample.R`, `R/make_gold_sheets.R`, `R/make_coder_sheets.R` | `data/gold/` (protocol: `docs/gold_sample_plan.md`) |
+| 9. Classifier evaluation | `R/evaluate_classifier.R`, `R/check_coding_agreement.R` | `data/gold/eval_*` |
+| 10. Matrix outputs | `R/make_matrix_outputs.R` | `figures/matrix_*`, `data/analysis/matrix_*.csv` |
+| 11. Report | `Rscript -e "rmarkdown::render('index.Rmd')"` (chapters `01`-`05_*.Rmd`) | `index.html` |
+
+API steps (abstract recovery, LLM labelling) need network access and, for LLM labelling, `ANTHROPIC_API_KEY`; they cache their results under `data/`.
+
+## Legacy keyword workflow
+
+`run_comprehensive_analysis.R`, `R/classify_methods.R` and `scripts/r/` are the first-generation keyword classifier. They read `bib/bib_raw/*.bib` directly and write `data/analysis_results/FINAL_methods_analysis.csv` and `COMPREHENSIVE_methods_classification.csv`, plus the `sankey_*.pdf` files. They predate screening and abstract recovery, so their counts (e.g. 12,625 papers) are not the included set above.
+
+## Layout
 
 ```
-hosyana_review/
-├── 📊 data/
-│   ├── analysis_results/          # CSV files with analysis results
-│   │   ├── FINAL_methods_analysis.csv           # Main classification output (12,625 papers)
-│   │   ├── COMPREHENSIVE_methods_classification.csv  # R-compatible format (8,380 papers)
-│   │   └── *.csv                  # Additional analysis results
-│   └── reports/                   # JSON reports and logs
-│       ├── FINAL_analysis_report.json
-│       ├── FINAL_sankey_data.json
-│       └── *.log
-├── 📈 figures/
-│   ├── sankey_plots/             # Publication-ready PDF plots
-│   │   ├── comprehensive_sankey_1970.pdf
-│   │   ├── comprehensive_sankey_1980.pdf
-│   │   ├── ...                   # One plot per decade + 2020-2024
-│   │   └── comprehensive_sankey_2024.pdf
-│   └── interactive/              # Interactive HTML visualizations
-│       ├── decade_method_sankey.html
-│       ├── method_evolution_sankey.html
-│       └── *.html
-├── 🔧 scripts/
-│   └── r/                        # R visualization scripts
-│       ├── create_comprehensive_sankey.R     # PDF Sankey plots
-│       └── create_comprehensive_csv.R        # Data format conversion
-├── 📖 docs/                      # Documentation
-│   ├── COMPREHENSIVE_ANALYSIS_SUMMARY.md
-│   └── *.md                      # Additional documentation
-├── 🗂️ bib/                       # Bibliography data
-│   └── bib_raw/                  # Raw .bib files (33 files)
-├── 🛠️ R/                         # R functions
-│   ├── classify_methods.R        # Method classification engine
-│   └── plot_sankey.R             # Sankey plotting functions
-├── 📄 Core Files
-│   ├── index.Rmd                 # Main R Markdown report
-│   ├── index.html                # Generated HTML report
-│   └── run_comprehensive_analysis.R   # Main R workflow
-└── 🔧 Config Files
-    └── hosyana_review.Rproj      # RStudio project
+R/            pipeline scripts (see table)
+bib/          bibliography files used by the report; bib_raw/ = Zotero exports
+data/         prisma/, screening/, codebook/, gold/, fulltext/, analysis/, analysis_results/ (legacy), reports/
+docs/         codebook_keeney.md, gold_sample_plan.md
+figures/      PRISMA and matrix figures
+prompts/      LLM labelling prompt
+scripts/r/    legacy workflow helpers
+archive/      files no script reads (see archive/README.md)
+index.Rmd, 01-05_*.Rmd, References.Rmd   the report
 ```
 
-## 🚀 Quick Start
+## Citation
 
-### Prerequisites
-
-**R Environment:**
-```r
-install.packages(c("dplyr", "stringr", "purrr", "readr", "tibble", "jsonlite", "tidyr", "ggplot2", "rmarkdown", "knitr"))
-```
-
-### Option 1: Complete Analysis (Recommended)
-
-Run the full R workflow, from raw bibliography to HTML report:
-
-```r
-Rscript run_comprehensive_analysis.R
-```
-
-This processes ALL .bib files and generates:
-- CSV analysis results in `data/analysis_results/`
-- PDF Sankey plots in `figures/sankey_plots/`
-- Comprehensive HTML report: `index.html`
-
-### Option 2: Manual Step-by-Step
-
-```r
-# Step 1: Classify methods (processes all 33 .bib files)
-Rscript R/classify_methods.R
-
-# Step 2: R-Compatible Data
-Rscript scripts/r/create_comprehensive_csv.R
-
-# Step 3: Publication Sankey Plots
-Rscript scripts/r/create_comprehensive_sankey.R
-
-# Step 4: HTML Report
-Rscript -e "rmarkdown::render('index.Rmd')"
-```
-
-## 📊 Key Results Summary
-
-### Papers Analyzed
-- **Total Papers**: 12,625 across all .bib files
-- **Papers with Methods**: 8,380 (66.4% detection rate)
-- **Time Coverage**: 1955-2024 (70 years)
-- **Peak Decade**: 2010s with 4,130 papers
-- **Recent Trends**: 2,077 papers in 2020-2024
-
-### Top Decision Support Methods
-1. **Decision Analysis**: 1,513 papers
-2. **Computer Assisted**: 1,131 papers
-3. **Evaluation Assessment**: 787 papers
-4. **Systems Complexity**: 712 papers
-5. **Policy Intervention**: 694 papers
-6. **Bayesian Probabilistic**: 522 papers
-7. **Uncertainty Analysis**: 498 papers
-8. **Technology Innovation**: 400 papers
-
-### Method Evolution Insights
-- **1970s-1990s**: Traditional decision analysis and optimization
-- **2000s**: Computer-assisted methods and evaluation frameworks
-- **2010s+**: Complexity science, Bayesian approaches, multi-criteria analysis
-- **2020-2024**: Evaluation assessment dominance (39% of recent research)
-
-## 📈 Output Files Guide
-
-### Analysis Data
-- **`FINAL_methods_analysis.csv`**: Complete classification output (12,625 papers with binary method indicators)
-- **`COMPREHENSIVE_methods_classification.csv`**: R-compatible format (8,380 papers with primary methods)
-
-### Visualizations
-- **PDF Sankey Plots**: 7 publication-ready plots (1970s-2024, including 2020-2024 focus)
-- **Interactive HTML**: 4 dynamic visualizations for exploration
-
-### Reports
-- **`index.html`**: Complete integrated analysis report
-- **JSON Reports**: Statistical summaries and data for further analysis
-- **Markdown Docs**: Comprehensive analysis documentation
-
-##  Method Categories
-
-The analysis detects 20 comprehensive method categories:
-
-**Core Decision Methods:**
-- Decision Analysis, Multi-Criteria Decision Analysis, Game Theory
-
-**Quantitative Approaches:**
-- Bayesian/Probabilistic, Optimization, Economic Evaluation
-
-**Technology & Innovation:**
-- Computer Assisted, Technology Innovation, Systems Complexity
-
-**Assessment & Evaluation:**
-- Evaluation Assessment, Quality Performance, Risk Safety
-
-**Human-Centered Methods:**
-- Stakeholder Expert, Behavioral Psychology, Uncertainty Analysis
-
-**And more...** (see full list in analysis results)
-
-## 🔍 Data Sources
-
-- **33 .bib files** in `bib/bib_raw/` directory
-- Comprehensive coverage of decision support literature
-- Multiple publication types: journal articles, books, reports, conference papers
-- Automated duplicate detection and quality filtering
-
-## 🤝 Contributing
-
-1. **Add new .bib files** to `bib/bib_raw/` directory
-2. **Run analysis** with `Rscript run_comprehensive_analysis.R`
-3. **Review results** in organized output directories
-4. **Update documentation** as needed
-
-## 📄 Citation
-
-When using this analysis or methodology, please cite:
-
-```bibtex
-@misc{hosyana_review_2024,
-  title={Comprehensive Decision Support Methods Analysis: Automated Literature Review of 12,625+ Papers},
-  author={Whitney, Cory and Contributors},
-  year={2024},
-  note={Systematic analysis covering 1955-2024}
-}
-```
-
-## 📞 Support
-
-- **Documentation**: See `docs/` directory for detailed guides
-- **Method Details**: Review `R/classify_methods.R` and `scripts/` for implementation specifics
-
----
-
-**Last Updated**: December 2024  
-**Version**: 2.0 (Organized Structure)  
-**Coverage**: 12,625 papers across 70 years  
-**Status**: ✅ Complete Analysis Available
+See `CITATION.cff`.

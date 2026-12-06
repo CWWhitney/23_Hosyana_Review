@@ -8,7 +8,7 @@ This is a draft. It does not change the pipeline, data or `data/screening/criter
 
 - DA as a structured cycle (structure the problem, assess uncertainty and preferences, evaluate alternatives, test sensitivity, decide and communicate): Keeney 1982, *Decision Analysis: An Overview* (`keeneyFeatureArticleDecision1982b` in `bib/01_Introduction.bib`).
 - Decisions needing formal vs. informal support: Keeney 2004, *Making Better Decision Makers* (`keeneyMakingBetterDecision2004b`, `bib/01_Introduction.bib`).
-- Risk communication as part of the analysis: Keeney & von Winterfeldt 1986, *Improving Risk Communication* (`keeneyImprovingRiskCommunication1986`, `bib/Bib_clean.bib`).
+- Risk communication as part of the analysis: Keeney & von Winterfeldt 1986, *Improving Risk Communication* (`keeneyImprovingRiskCommunication1986`, `archive/bib/Bib_clean.bib`).
 - Value-focused thinking (S2) is Keeney 1992, *Value-Focused Thinking*. It appears in `bib/` only inside reference lists of other records and has no own entry. Add a proper entry before citing it.
 - Decision levels (L1/L2) follow `01_Introduction.Rmd` (decision to act vs. decision to allocate resources to reduce uncertainty).
 - The mapping of S1-S8 onto the Keeney cycle is our operationalisation, not a quotation.
