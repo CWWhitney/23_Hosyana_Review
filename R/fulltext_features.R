@@ -18,7 +18,7 @@ library(stringr)
 library(purrr)
 library(readr)
 
-source("R/fulltext_abstract.R")     # finds + reads Zotero text, checks title match
+source("R/recover_common.R")        # ft_abstract_for_record(): finds + reads Zotero text, checks title match
 
 dir.create("data/fulltext", showWarnings = FALSE)
 

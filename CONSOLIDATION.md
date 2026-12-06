@@ -22,7 +22,7 @@ For review. Nothing is merged to `main`; no PR opened; no paid API calls.
 ## Conflicts and resolution
 
 - `data/screening/coder_sheets/coder_{Cory,Dorcas,Prajna}.xlsx` conflicted: main has the human-filled sheets, the recalibration branch had refreshed blank sheets at the same path. Resolution: human-filled kept at the original path (byte-identical to the attachments, checked by md5); a copy sits in `coder_sheets/human_filled/`; the refreshed blank criteria_v2 sheets moved to `coder_sheets/blank_criteria_v2/`.
-- Caution: `R/make_coder_sheets.R` writes blank sheets to `coder_sheets/` and would overwrite human data. Point it at `blank_criteria_v2/` before re-running.
+- `R/make_coder_sheets.R` is retired (tag `archive/coder-sheets-v1`) because a rerun would overwrite human data; never rerun it.
 - Human sheets were already in history (4fd3edf on main), so they were not new.
 
 ## Docs
@@ -46,3 +46,7 @@ For review. Nothing is merged to `main`; no PR opened; no paid API calls.
 5. Method family merge.
 6. Keeney reference gaps in the bibliography.
 7. Humans are done with the calibration sheets: decide whether criteria_v2 (survey/SEM scope rule) is final.
+
+## Retired scripts
+
+Old scripts (coder sheets, tag validation, simulated coders, legacy Sankey/PRISMA plots, first-generation classifier in `run_comprehensive_analysis.R`, `R/classify_methods.R`, `scripts/`, `qs/`, old abstract diagnostics) were removed from the tree and kept under local `archive/*` git tags. See `docs/ARCHIVED_SCRIPTS.md`. `R/make_gold_sample.R` stays until the final gold draw.

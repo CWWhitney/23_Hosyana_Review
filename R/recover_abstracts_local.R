@@ -5,10 +5,9 @@
 #   id, key, abstract, source, confidence, ft_chars, note
 #   source "zotero_fulltext"       text after an 'Abstract'/'Summary' heading, title words found in text
 #   source "zotero_fulltext_lead"  no heading: first 1800 chars. FLAG ONLY, never merged as an abstract.
-# Uses abstract_from_text() from R/fulltext_abstract.R (wrong-attachment and contents-list checks included).
+# Uses abstract_from_text() from R/recover_common.R (wrong-attachment and contents-list checks included).
 # ============================================================
 source("R/recover_common.R")
-source("R/fulltext_abstract.R")
 
 m <- load_missing()
 m$ft <- map_chr(m$file, ft_file_for_record)

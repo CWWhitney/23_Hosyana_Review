@@ -407,10 +407,10 @@ cat("3. **index.html** - This comprehensive analysis report\n")
 
 # Appendix: Legacy decade Sankeys (superseded)
 
-The decade Sankeys are kept for reference. They do not run by default (set `run_legacy_sankey <- TRUE` in the setup chunk); the headline outputs are the matrices in the Results section.
+The decade Sankeys are kept for reference. They do not run by default (set `run_legacy_sankey <- TRUE` in the setup chunk and first restore `R/plot_sankey.R` from tag `archive/sankey-prisma-legacy`, see `docs/ARCHIVED_SCRIPTS.md`); the headline outputs are the matrices in the Results section.
 
 ```{r sankey_plots, eval=run_legacy_sankey}
-# Source the plotting function
+# plot_sankey() lives in the archive: git show archive/sankey-prisma-legacy:R/plot_sankey.R > R/plot_sankey.R
 source("R/plot_sankey.R")
 
 # Create decade-specific Sankey plots with consistent formatting
