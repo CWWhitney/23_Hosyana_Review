@@ -8,8 +8,10 @@
 # A number that cannot be read (or does not exist yet) is drawn as "pending".
 # AI labels are always tagged as AI and never counted as human review.
 #
-# After re-syncing Zotero: re-run the pipeline (README), set RESYNC_PENDING
-# to FALSE below (or env PRISMA_RESYNC_PENDING=false), then re-run this script.
+# Zotero re-sync: R/resync_zotero.R, R/check_retractions.R and R/build_records_v2.R write
+# data/prisma/zotero_resync_counts.csv, which feeds the re-sync note below. The counts in the
+# flow are still the snapshot until the pipeline is re-run on records_master_v2.csv (then set
+# env PRISMA_RESYNC_PENDING=false).
 # Snapshot date: newest commit touching bib/bib_raw; override with
 # env ZOTERO_SNAPSHOT_DATE=YYYY-MM-DD.
 # ============================================================
@@ -221,8 +223,15 @@ T(119, R2 - 51, paste0("of ", fm(D$text_ok), " with text\n(method + stage)"), 2.
 # --- title, legend, footnote ---------------------------------------------
 T(0, 214, "Process for reviewing methods that support decisions under uncertainty", 7.5, "bold", hjust = 0)
 T(0, 206, "Following PRISMA: Preferred Reporting Items for Systematic Reviews and Meta-Analyses. All numbers are read from the repository data.", 3.8, hjust = 0)
-note <- paste0("Zotero snapshot of ", snapshot_date, if (RESYNC_PENDING) "; re-sync pending" else "",
-               if (RESYNC_PENDING) " (live Zotero has 73 new items, ~109 snapshot records no longer match, retracted items not yet handled)." else ".")
+rs <- rd("data/prisma/zotero_resync_counts.csv")
+rsn <- function(start) cnt(rs, start)
+note <- paste0("Zotero snapshot of ", snapshot_date, if (RESYNC_PENDING) "; flow counts above are the snapshot, not yet updated for the re-sync." else ".")
+resync_note <- if (is.null(rs)) "Zotero re-sync: not run yet." else paste0(
+  "Zotero re-sync (live library vs snapshot, not yet re-screened): ", fm(rsn("New in Zotero")), " new items (", fm(rsn("  of new")),
+  " with abstract); of included records ", fm(rsn("Snapshot records removed")), " removed from Zotero, ", fm(rsn("Snapshot records moved")),
+  " moved out of the export collections, ", fm(rsn("Snapshot records edited")), " edited; ", fm(rsn("Retracted (Zotero")),
+  " retracted (Crossref/Zotero). Gold sample records affected: ", fm(rsn("Gold sample")), ".")
+T(0, -50.5, resync_note, 2.6, "italic", hjust = 0)
 T(0, -56, note, 3, "bold", hjust = 0)
 T(0, -63, paste0("'pending' = number does not exist yet (not invented). Classification labels are PROVISIONAL keyword rules; no human gold labels yet.",
                  "\nAI labels are never counted as human review. Identification counts are as reported at search time and cannot be re-checked from files."), 2.5, hjust = 0)
