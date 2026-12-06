@@ -16,6 +16,7 @@ A systematic review of decision-support methods, coded by method, decision-analy
 | 1. Import, de-duplicate, screen | `R/prisma_pipeline.R` | `data/prisma/records_*.csv`, PRISMA counts |
 | 2. Enrich DOIs and abstracts | `R/enrich_records.R`, `R/review_weak_matches.R` | `data/prisma/records_enriched.csv` |
 | 3. Final PRISMA counts and figure | `R/prisma_counts_final.R`, `R/plot_prisma.R` | `data/prisma/prisma_counts_full.csv`, `figures/02_PRISMA_Flow.png` |
+| 3b. Whole-process PRISMA flow (chevron figure) | `Rscript R/make_prisma_flow.R` | `figures/prisma_flow.png`, `figures/prisma_flow.pdf` |
 | 4. Relevance screening (title + abstract) | `R/relevance_screening.R` | `data/screening/` (criteria in `criteria.md`) |
 | 5. Codebook | `data/codebook/keeney_codebook.csv`, `docs/codebook_keeney.md` | codes for method, stage, domain |
 | 6. Abstract recovery | `R/recover_abstracts_local.R` -> `recover_abstracts_api.R` -> `recover_abstracts_merge.R` | `data/prisma/abstracts_recovered.csv`, `records_enriched_v2.csv` |
@@ -26,6 +27,10 @@ A systematic review of decision-support methods, coded by method, decision-analy
 | 11. Report | `Rscript -e "rmarkdown::render('index.Rmd')"` (chapters `01`-`05_*.Rmd`) | `index.html` |
 
 API steps (abstract recovery, LLM labelling) need network access and, for LLM labelling, `ANTHROPIC_API_KEY`; they cache their results under `data/`.
+
+## Regenerating the PRISMA flow figure
+
+`Rscript R/make_prisma_flow.R` (project root) rebuilds `figures/prisma_flow.png` and `.pdf` from the data files; every number is read from `data/` and missing numbers show as "pending". After a Zotero re-sync, re-run the pipeline steps above, then run `PRISMA_RESYNC_PENDING=false Rscript R/make_prisma_flow.R` to drop the "re-sync pending" footnote (set `ZOTERO_SNAPSHOT_DATE=YYYY-MM-DD` to override the snapshot date, otherwise taken from the last commit touching `bib/bib_raw`). `02_Review.Rmd` includes the PNG.
 
 ## Legacy keyword workflow
 

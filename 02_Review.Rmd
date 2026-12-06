@@ -50,9 +50,10 @@ study.
   notes, preprints (where we already have the published journal article)
 - All non-scientific reports and case studies
 
-![(#fig:02_prisma) Overview of the methods review process following the
-the Preferred Reporting Items for Systematic Reviews and Meta-Analyses
-(PRISMA)](figures/02_PRISMA_Flow.png)
+```{r 02_prisma, echo=FALSE, out.width="100%", fig.cap="Overview of the methods review process following the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA). Generated from the repository data by R/make_prisma_flow.R."}
+if (!file.exists("figures/prisma_flow.png")) system2("Rscript", "R/make_prisma_flow.R")
+knitr::include_graphics("figures/prisma_flow.png")
+```
 
 We followed the Preferred Reporting Items for Systematic Reviews and
 Meta-Analyses (PRISMA) \@ref(fig:02_prisma)
