@@ -2,7 +2,7 @@
 
 These scripts were used at some point in the review but are no longer part of the active pipeline. They were removed from the working tree and are kept in git under local annotated tags (tags are not pushed unless you push them: `git push origin 'refs/tags/archive/*'`).
 
-Restore one file to inspect it: `git show <tag>:R/<file>` (or `git show <tag>:R/<file> > archive/<file>` to put it back; do not restore into `R/`, which is now the hosyanaR package source and is loaded as a whole). Restore a directory: `git checkout <tag> -- <dir>`. Data files produced by these scripts were **not** deleted.
+Restore one file to inspect it: `git show <tag>:R/<file>` (or `git show <tag>:R/<file> > archive/<file>` to put it back; do not restore into `R/`, which is now the hosyanaReview package source and is loaded as a whole). Restore a directory: `git checkout <tag> -- <dir>`. Data files produced by these scripts were **not** deleted.
 
 > **Never rerun `make_coder_sheets.R` or `make_gold_sheets.R`.** They write blank coder sheets and would overwrite the human-coded sheets in `data/screening/coder_sheets/` and `data/gold/human_sheets/`.
 

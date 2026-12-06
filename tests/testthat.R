@@ -1,4 +1,4 @@
 library(testthat)
-library(hosyanaR)
+library(hosyanaReview)
 
-test_check("hosyanaR")
+test_check("hosyanaReview")

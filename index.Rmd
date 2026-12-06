@@ -58,12 +58,12 @@ suppressPackageStartupMessages({
   library(bibtex)
 })
 
-# hosyanaR: the project's package (functions in R/). Loaded from the working tree when
+# hosyanaReview: the project's package (functions in R/). Loaded from the working tree when
 # pkgload is available, otherwise from the installed package.
 if (requireNamespace("pkgload", quietly = TRUE) && file.exists("DESCRIPTION")) {
   pkgload::load_all(".", quiet = TRUE)
 } else {
-  library(hosyanaR)
+  library(hosyanaReview)
 }
 
 # Generate bibliography for packages

@@ -3,5 +3,5 @@
 # Run after resync_zotero.R and check_retractions.R.
 # Usage (project root): Rscript inst/scripts/build_records_v2.R
 # Optional env vars: ZOTERO_SQLITE, CROSSREF_MAILTO
-if (!requireNamespace("hosyanaR", quietly = TRUE)) pkgload::load_all(here::here(), quiet = TRUE)
-hosyanaR::build_records_v2()
+if (!requireNamespace("hosyanaReview", quietly = TRUE)) pkgload::load_all(here::here(), quiet = TRUE)
+hosyanaReview::build_records_v2()

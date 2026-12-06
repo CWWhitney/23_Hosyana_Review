@@ -1,8 +1,8 @@
 # Results
 
 ```{r results_setup, include=FALSE}
-if (!"hosyanaR" %in% loadedNamespaces()) {
-  if (requireNamespace("pkgload", quietly = TRUE) && file.exists("DESCRIPTION")) pkgload::load_all(".", quiet = TRUE) else library(hosyanaR)
+if (!"hosyanaReview" %in% loadedNamespaces()) {
+  if (requireNamespace("pkgload", quietly = TRUE) && file.exists("DESCRIPTION")) pkgload::load_all(".", quiet = TRUE) else library(hosyanaReview)
 }
 MIN_CELL <- min_cell()
 fm <- function(x) format(x, big.mark = ",")

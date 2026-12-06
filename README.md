@@ -1,6 +1,6 @@
 # Hosyana Review: decision-support methods in the literature
 
-A systematic review of decision-support methods, coded by method, decision-analysis stage (Keeney-based) and application domain. The pipeline is written in R and packaged as hosyanaR (functions in `R/`, runnable wrappers in `inst/scripts/`). Counts below are taken from the current data files.
+A systematic review of decision-support methods, coded by method, decision-analysis stage (Keeney-based) and application domain. The pipeline is written in R and packaged as hosyanaReview (functions in `R/`, runnable wrappers in `inst/scripts/`). Counts below are taken from the current data files.
 
 ## Current state (from `data/`)
 
@@ -11,14 +11,14 @@ A systematic review of decision-support methods, coded by method, decision-analy
 
 ## Package and pipeline map
 
-The repo is an R package, **hosyanaR** (`DESCRIPTION`, `NAMESPACE`, `man/`, `tests/`). Every function lives in its own file in `R/`, named after the function. Each pipeline step is a function with paths as arguments (defaults are under the project root via `here::here()`), plus a thin runnable wrapper in `inst/scripts/`. Run from the project root, either with a wrapper (`Rscript inst/scripts/make_prisma_flow.R`) or interactively:
+The repo is an R package, **hosyanaReview** (`DESCRIPTION`, `NAMESPACE`, `man/`, `tests/`). Every function lives in its own file in `R/`, named after the function. Each pipeline step is a function with paths as arguments (defaults are under the project root via `here::here()`), plus a thin runnable wrapper in `inst/scripts/`. Run from the project root, either with a wrapper (`Rscript inst/scripts/make_prisma_flow.R`) or interactively:
 
 ```r
-devtools::load_all()          # or library(hosyanaR) if installed
+devtools::load_all()          # or library(hosyanaReview) if installed
 make_prisma_flow()
 ```
 
-The data (`data/`, `bib/`, `figures/`, `prompts/`) stays at the project root and is not part of the installed package, so the pipeline runs from a clone. The Rmds load the package with `pkgload::load_all()` (or `library(hosyanaR)`).
+The data (`data/`, `bib/`, `figures/`, `prompts/`) stays at the project root and is not part of the installed package, so the pipeline runs from a clone. The Rmds load the package with `pkgload::load_all()` (or `library(hosyanaReview)`).
 
 | Step | Function (`inst/scripts/<function>.R` runs it) | Output |
 |---|---|---|
@@ -51,7 +51,7 @@ Retired scripts (first-generation classifier, tag validation, simulated coders, 
 ## Layout
 
 ```
-R/            hosyanaR package source: one function per file
+R/            hosyanaReview package source: one function per file
 inst/scripts/ thin runnable wrappers, one per pipeline function
 man/, NAMESPACE, DESCRIPTION, tests/   package metadata, generated docs, testthat tests
 bib/          bibliography files used by the report; bib_raw/ = Zotero exports

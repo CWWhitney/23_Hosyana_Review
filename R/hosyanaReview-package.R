@@ -1,4 +1,4 @@
-#' hosyanaR: pipeline for the Hosyana review
+#' hosyanaReview: pipeline for the Hosyana review
 #'
 #' Functions for the Hosyana systematic review of decision-support methods.
 #' Paths default to locations under the project root (found with
