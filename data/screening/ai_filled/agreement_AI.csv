@@ -1,0 +1,32 @@
+comparison,pair,n,agree,kappa
+AI vs AI (300 records),Cory_AI vs Dorcas_AI,300,0.94,0.874
+AI vs AI (300 records),Cory_AI vs Prajna_AI,300,0.927,0.854
+AI vs AI (300 records),Cory_AI vs coder1_AI,300,0.927,0.857
+AI vs AI (300 records),Cory_AI vs coder2_AI,300,0.783,0.632
+AI vs AI (300 records),Dorcas_AI vs Prajna_AI,300,0.907,0.807
+AI vs AI (300 records),Dorcas_AI vs coder1_AI,300,0.9,0.797
+AI vs AI (300 records),Dorcas_AI vs coder2_AI,300,0.767,0.597
+AI vs AI (300 records),Prajna_AI vs coder1_AI,300,0.94,0.884
+AI vs AI (300 records),Prajna_AI vs coder2_AI,300,0.8,0.659
+AI vs AI (300 records),coder1_AI vs coder2_AI,300,0.81,0.679
+AI vs AI (spot check 54),Cory_AI vs Dorcas_AI,54,0.907,0.843
+AI vs AI (spot check 54),Cory_AI vs Prajna_AI,54,0.852,0.742
+AI vs AI (spot check 54),Dorcas_AI vs Prajna_AI,54,0.833,0.699
+AI vs simulated coders,Cory_AI vs Cory_sim,300,0.9,0.81
+AI vs simulated coders,Cory_AI vs Prajna_sim,300,0.867,0.75
+AI vs simulated coders,Cory_AI vs Dorcas_sim,300,0.867,0.746
+AI vs simulated coders,Cory_AI vs consensus,300,0.887,0.786
+AI vs simulated coders,Dorcas_AI vs Cory_sim,300,0.87,0.744
+AI vs simulated coders,Dorcas_AI vs Prajna_sim,300,0.85,0.711
+AI vs simulated coders,Dorcas_AI vs Dorcas_sim,300,0.853,0.711
+AI vs simulated coders,Dorcas_AI vs consensus,300,0.863,0.733
+AI vs simulated coders,Prajna_AI vs Cory_sim,300,0.857,0.728
+AI vs simulated coders,Prajna_AI vs Prajna_sim,300,0.837,0.696
+AI vs simulated coders,Prajna_AI vs Dorcas_sim,300,0.85,0.715
+AI vs simulated coders,Prajna_AI vs consensus,300,0.857,0.73
+Spot check: AI vs manual tag (tag side contested by old AI screen),Cory_AI vs manual_tag,54,0.019,-0.331
+Spot check: AI vs original AI screen,Cory_AI vs original_ai,54,0.685,0.437
+Spot check: AI vs manual tag (tag side contested by old AI screen),Dorcas_AI vs manual_tag,54,0.019,-0.375
+Spot check: AI vs original AI screen,Dorcas_AI vs original_ai,54,0.741,0.508
+Spot check: AI vs manual tag (tag side contested by old AI screen),Prajna_AI vs manual_tag,54,0.019,-0.441
+Spot check: AI vs original AI screen,Prajna_AI vs original_ai,54,0.833,0.643
