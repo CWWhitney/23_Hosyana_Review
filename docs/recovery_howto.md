@@ -12,7 +12,7 @@ No paid API and no LLM is used. Nothing is overwritten: caches and result tables
    UNPAYWALL_EMAIL=you@example.org
    CORE_API_KEY=your-core-key
    ```
-   If `UNPAYWALL_EMAIL` is empty, `git config user.email` is used. Without `CORE_API_KEY`, only Unpaywall is asked.
+   `UNPAYWALL_EMAIL` is the only source of the e-mail (no fallback). Without it Unpaywall is skipped; without `CORE_API_KEY` CORE is skipped.
 3. Dry run (no requests, nothing written) shows what would be asked:
    ```r
    devtools::load_all()

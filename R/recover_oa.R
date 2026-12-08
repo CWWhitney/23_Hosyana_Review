@@ -1,21 +1,13 @@
 #' Contact e-mail for the Unpaywall API
 #'
-#' Unpaywall needs only a contact e-mail, no key. Read from the environment
-#' variable `UNPAYWALL_EMAIL`; if that is empty, `git config user.email` is used
-#' (the source is returned as the attribute `source`).
+#' Unpaywall needs only a contact e-mail, no key. It is read from the environment
+#' variable `UNPAYWALL_EMAIL` and from nowhere else (no git or other fallback).
 #'
-#' @return The e-mail address, or `""` if none is available.
+#' @return The e-mail address, or `""` if the variable is not set.
 #' @family recovery
 #' @export
 oa_email <- function() {
-  e <- trimws(Sys.getenv("UNPAYWALL_EMAIL", ""))
-  src <- "env"
-  if (e == "") {
-    e <- tryCatch(trimws(system2("git", c("config", "user.email"), stdout = TRUE, stderr = FALSE))[1], error = function(x) "", warning = function(x) "")
-    if (is.na(e)) e <- ""
-    src <- if (e == "") "none" else "git_config"
-  }
-  structure(e, source = src)
+  trimws(Sys.getenv("UNPAYWALL_EMAIL", ""))
 }
 
 #' Title similarity in 0..1 (normalised edit distance on normalised titles)
@@ -233,7 +225,7 @@ oa_targets <- function(analysis_csv = here::here("data", "analysis", "v2", "anal
 recover_oa <- function(analysis_csv = here::here("data", "analysis", "v2", "analysis_table.csv"),
                        cache_dir = here::here("data", "fulltext", "v2", "oa_recovery"),
                        results_csv = here::here("data", "prisma", "v2", "oa_recovery_results.csv"),
-                       n_max = Inf, dry_run = FALSE, email = as.character(oa_email()),
+                       n_max = Inf, dry_run = FALSE, email = oa_email(),
                        core_key = Sys.getenv("CORE_API_KEY", ""), use_title = TRUE, fetch_pdf = TRUE,
                        rate = 1, types = NULL, getter = api_get, downloader = oa_download_pdf,
                        today = Sys.Date()) {
@@ -254,8 +246,10 @@ recover_oa <- function(analysis_csv = here::here("data", "analysis", "v2", "anal
     ))
     return(invisible(tg))
   }
+  if (!have_email) message("UNPAYWALL_EMAIL is not set: Unpaywall is skipped. See docs/recovery_howto.md.")
+  if (!have_core) message("CORE_API_KEY is not set: CORE is skipped. See docs/recovery_howto.md.")
   if (!have_email && !have_core) {
-    message("Neither UNPAYWALL_EMAIL nor CORE_API_KEY is set; nothing asked. See docs/recovery_howto.md.")
+    message("Nothing asked.")
     return(invisible(tg[0, ]))
   }
   dir.create(cache_dir, showWarnings = FALSE, recursive = TRUE)

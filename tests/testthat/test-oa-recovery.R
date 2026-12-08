@@ -129,3 +129,20 @@ test_that("build_ill_list ranks, batches and keeps tracking; characterise reads 
   expect_equal(p$status[p$step == "4"], "partial")
   expect_match(p$note[p$step == "end"], "2 of 5")
 })
+
+test_that("the e-mail comes only from UNPAYWALL_EMAIL and Unpaywall is skipped without it", {
+  withr::local_envvar(UNPAYWALL_EMAIL = "")
+  expect_equal(oa_email(), "")
+  d <- withr::local_tempdir()
+  csv <- mk_at(d)
+  urls <- character()
+  g <- function(url, ...) {
+    urls <<- c(urls, url)
+    list(code = 404, body = NULL)
+  }
+  suppressMessages(recover_oa(csv, file.path(d, "c"), file.path(d, "r.csv"), n_max = 2, core_key = "K", getter = g, downloader = function(...) NULL))
+  expect_false(any(grepl("unpaywall", urls)))
+  expect_true(any(grepl("core.ac.uk", urls)))
+  withr::local_envvar(UNPAYWALL_EMAIL = " me@x.org ")
+  expect_equal(oa_email(), "me@x.org")
+})

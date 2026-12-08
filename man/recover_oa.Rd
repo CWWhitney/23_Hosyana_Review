@@ -10,7 +10,7 @@ recover_oa(
   results_csv = here::here("data", "prisma", "v2", "oa_recovery_results.csv"),
   n_max = Inf,
   dry_run = FALSE,
-  email = as.character(oa_email()),
+  email = oa_email(),
   core_key = Sys.getenv("CORE_API_KEY", ""),
   use_title = TRUE,
   fetch_pdf = TRUE,

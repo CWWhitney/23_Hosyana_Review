@@ -7,12 +7,11 @@
 oa_email()
 }
 \value{
-The e-mail address, or \code{""} if none is available.
+The e-mail address, or \code{""} if the variable is not set.
 }
 \description{
-Unpaywall needs only a contact e-mail, no key. Read from the environment
-variable \code{UNPAYWALL_EMAIL}; if that is empty, \verb{git config user.email} is used
-(the source is returned as the attribute \code{source}).
+Unpaywall needs only a contact e-mail, no key. It is read from the environment
+variable \code{UNPAYWALL_EMAIL} and from nowhere else (no git or other fallback).
 }
 \seealso{
 Other recovery:
