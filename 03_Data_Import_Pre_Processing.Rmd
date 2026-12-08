@@ -51,7 +51,7 @@ bib_data <- enriched %>%
 
 Our Zotero export holds `r fm(pn("Records in Zotero"))` records. After duplicate removal and screening, `r fm(pn("TOTAL included"))` records are included.
 
-```{r prisma_flow, echo=FALSE, out.width="100%", fig.cap="PRISMA flow, drawn by R/make_prisma_flow.R from the counts of R/prisma_pipeline.R"}
+```{r prisma_flow, echo=FALSE, out.width="100%", fig.cap="PRISMA flow as a Sankey diagram, drawn by build_prisma_sankey() from the counts of prisma_pipeline()"}
 knitr::include_graphics("figures/prisma_flow.png")
 ```
 

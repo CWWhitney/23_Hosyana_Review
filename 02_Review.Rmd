@@ -50,8 +50,8 @@ study.
   notes, preprints (where we already have the published journal article)
 - All non-scientific reports and case studies
 
-```{r 02_prisma, echo=FALSE, out.width="100%", fig.cap="Overview of the methods review process following the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA). Generated from the repository data by R/make_prisma_flow.R."}
-if (!file.exists("figures/prisma_flow.png")) system2("Rscript", "R/make_prisma_flow.R")
+```{r 02_prisma, echo=FALSE, out.width="100%", fig.cap="Overview of the methods review process following the Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA). Drawn as a Sankey diagram from the repository data by build_prisma_sankey()."}
+if (!file.exists("figures/prisma_flow.png")) system2("Rscript", "inst/scripts/build_prisma_sankey.R")
 knitr::include_graphics("figures/prisma_flow.png")
 ```
 

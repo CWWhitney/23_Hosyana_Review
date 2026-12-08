@@ -6,7 +6,7 @@ Authors@R:
            comment = c(ORCID = "0000-0003-4988-4583"))
 Description: Functions behind the Hosyana systematic review of decision-support
     methods: Zotero/bibliography import and de-duplication, DOI and abstract
-    enrichment, PRISMA counts and flow figure, relevance screening, gold-sample
+    enrichment, PRISMA counts and Sankey flow figure, relevance screening, gold-sample
     construction, human and classifier agreement (Cohen and Fleiss kappa), and the
     method x decision-stage x domain matrix outputs. The functions read and write
     the project's data directory (data/, bib/, figures/) and are meant to be used
@@ -20,8 +20,8 @@ Depends:
 Imports: 
     DBI,
     dplyr,
-    ggforce,
     ggplot2,
+    grid,
     htmlwidgets,
     here,
     httr2,

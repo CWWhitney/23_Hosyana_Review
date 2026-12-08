@@ -11,11 +11,11 @@ A systematic review of decision-support methods, coded by method, decision-analy
 
 ## Package and pipeline map
 
-The repo is an R package, **hosyanaReview** (`DESCRIPTION`, `NAMESPACE`, `man/`, `tests/`). Every function lives in its own file in `R/`, named after the function. Each pipeline step is a function with paths as arguments (defaults are under the project root via `here::here()`), plus a thin runnable wrapper in `inst/scripts/`. Run from the project root, either with a wrapper (`Rscript inst/scripts/make_prisma_flow.R`) or interactively:
+The repo is an R package, **hosyanaReview** (`DESCRIPTION`, `NAMESPACE`, `man/`, `tests/`). Every function lives in its own file in `R/`, named after the function. Each pipeline step is a function with paths as arguments (defaults are under the project root via `here::here()`), plus a thin runnable wrapper in `inst/scripts/`. Run from the project root, either with a wrapper (`Rscript inst/scripts/build_prisma_sankey.R`) or interactively:
 
 ```r
 devtools::load_all()          # or library(hosyanaReview) if installed
-make_prisma_flow()
+build_prisma_sankey()
 ```
 
 The data (`data/`, `bib/`, `figures/`, `prompts/`) stays at the project root and is not part of the installed package, so the pipeline runs from a clone. The Rmds load the package with `pkgload::load_all()` (or `library(hosyanaReview)`).
@@ -26,7 +26,7 @@ The data (`data/`, `bib/`, `figures/`, `prompts/`) stays at the project root and
 | 1b. Re-sync with Zotero, retractions, records v2 | `resync_zotero()`, `check_retractions()`, `build_records_v2()` | `data/prisma/zotero_resync_*.csv`, `records_enriched_v2.csv` |
 | 2. Enrich DOIs and abstracts | `enrich_records()`, `review_weak_matches()` | `data/prisma/records_enriched.csv` |
 | 3. Final PRISMA counts | `prisma_counts_final()` (counting step: `prisma_counts_full()`), `prisma_counts_screening()` (`prisma_screening_counts()`) | `data/prisma/prisma_counts_full.csv` |
-| 3b. Whole-process PRISMA flow (chevron figure) | `make_prisma_flow()` | `figures/prisma_flow.png`, `figures/prisma_flow.pdf` |
+| 3b. Whole-process PRISMA flow (Sankey) | `build_prisma_sankey()` | `figures/prisma_flow.png`, `figures/prisma_flow.pdf` |
 | 4. Relevance screening (title + abstract) | `relevance_screening()`, `screen_llm_v2()`, `llm_hybrid_dryrun()` (dry run unless `CONFIRM_PAID=yes`) | `data/screening/` (criteria in `criteria.md`) |
 | 5. Codebook | `data/codebook/keeney_codebook.csv`, `docs/codebook_keeney.md` | codes for method, stage, domain |
 | 6. Abstract recovery | `recover_abstracts_local()` -> `recover_abstracts_api()` -> `recover_abstracts_merge()` | `data/prisma/abstracts_recovered.csv`, `records_enriched_v2.csv` |
@@ -42,7 +42,7 @@ API steps (abstract recovery, LLM labelling) need network access and, for LLM la
 
 ## Regenerating the PRISMA flow figure
 
-`Rscript inst/scripts/make_prisma_flow.R` (project root) or `make_prisma_flow()` rebuilds `figures/prisma_flow.png` and `.pdf` from the v2 data files (`PRISMA_VERSION=v1` reproduces the pre-re-sync figure); every number is read from `data/` and missing numbers show as "pending". The Zotero re-sync is built with `Rscript inst/scripts/build_resync_v2.R` (no paid calls), which writes `data/prisma/v2/`, `data/analysis/v2/`, `figures/v2/`, `data/fulltext/v2/` and `data/gold/gold_sample_v2.csv`. The 14 records moved to other Zotero collections are kept and flagged; moving them back is manual (`docs/zotero_move_back.md`), and re-running `build_resync_v2.R` afterwards clears the flag. Set `ZOTERO_SNAPSHOT_DATE=YYYY-MM-DD` to override the snapshot date. `02_Review.Rmd` includes the PNG.
+`Rscript inst/scripts/build_prisma_sankey.R` (project root) or `build_prisma_sankey()` rebuilds `figures/prisma_flow.png` and `.pdf` from the v2 data files (`PRISMA_VERSION=v1` reproduces the pre-re-sync figure) as a Sankey diagram; every number is read from `data/` and missing numbers show as "pending". The Zotero re-sync is built with `Rscript inst/scripts/build_resync_v2.R` (no paid calls), which writes `data/prisma/v2/`, `data/analysis/v2/`, `figures/v2/`, `data/fulltext/v2/` and `data/gold/gold_sample_v2.csv`. The 14 records moved to other Zotero collections are kept and flagged; moving them back is manual (`docs/zotero_move_back.md`), and re-running `build_resync_v2.R` afterwards clears the flag. Set `ZOTERO_SNAPSHOT_DATE=YYYY-MM-DD` to override the snapshot date. `02_Review.Rmd` includes the PNG.
 
 ## Legacy keyword workflow
 

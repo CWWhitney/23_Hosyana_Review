@@ -43,7 +43,11 @@ Retired: a process test only, replaced by the real human coders.
 | Script | What it did | Replaced by |
 |---|---|---|
 | `R/plot_sankey.R` | `plot_sankey()` used for the decade Sankeys | matrices from `inst/scripts/make_matrix_outputs.R` |
-| `R/plot_prisma.R` | `plot_prisma()` ggplot PRISMA figure (`figures/02_PRISMA_Flow.png`) | `inst/scripts/make_prisma_flow.R` (`figures/prisma_flow.png`) |
+| `R/plot_prisma.R` | `plot_prisma()` ggplot PRISMA figure (`figures/02_PRISMA_Flow.png`) | `inst/scripts/build_prisma_sankey.R` (`figures/prisma_flow.png`) |
+| `R/make_prisma_flow.R`, `inst/scripts/make_prisma_flow.R` | `make_prisma_flow()` box/chevron PRISMA process figure (`figures/prisma_flow.png/.pdf`) | `build_prisma_sankey()` (same output files) |
+
+
+The box-style code is kept in git history: `git show archive/prisma-flow-boxes:R/make_prisma_flow.R` (tag `archive/prisma-flow-boxes`).
 
 `03_Data_Import_Pre_Processing.Rmd` now includes `figures/prisma_flow.png`. The legacy Sankey appendix in `index.Rmd` is off by default (`run_legacy_sankey <- FALSE`); to run it, restore `plot_sankey.R` into `archive/` first (see above; not into `R/`).
 

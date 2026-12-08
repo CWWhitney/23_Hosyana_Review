@@ -35,7 +35,7 @@ For review. Nothing is merged to `main`; no PR opened; no paid API calls.
 
 ## Sanity checks
 
-`Rscript R/make_prisma_flow.R` OK; `R/make_matrix_outputs.R` OK; `index.Rmd` knits (output to a temp dir). Regenerated figures were reverted to avoid noise.
+`Rscript inst/scripts/build_prisma_sankey.R` OK (was `R/make_prisma_flow.R`); `R/make_matrix_outputs.R` OK; `index.Rmd` knits (output to a temp dir). Regenerated figures were reverted to avoid noise.
 
 ## Open decisions
 
