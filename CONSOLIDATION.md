@@ -50,6 +50,7 @@ For review. Nothing is merged to `main`; no PR opened; no paid API calls.
 9. Open: screen the 73 citation-chasing records and the 11,093 retained records with the v2 LLM screen (same cost gate as #3); the final INCLUDED count stays pending until then.
 
 10. Open: the 2,193 records without text are now "reports not retrieved" (kept, not excluded; `characterise_missing_text()`, `docs/missing_text_justification.md`). Decide on further recovery (CORE/Unpaywall, interlibrary loan for books and chapters) and on human title screening of a sample.
+    Tools built (`recover_oa()`, `build_ill_list()`, `ingest_ill_scans()`; `docs/recovery_howto.md`). To do by the user: set `CORE_API_KEY` and `UNPAYWALL_EMAIL` in `~/.Renviron`, run the pilot and full OA run, and request the ILL batches via the library.
 
 ## Retired scripts
 

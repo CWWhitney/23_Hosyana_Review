@@ -28,6 +28,9 @@
 #'
 #' @param analysis_csv Path to `analysis_table.csv` (v2).
 #' @param api_csv,local_csv Candidate files from the abstract recovery routes.
+#' @param oa_csv,ill_csv Results of [recover_oa()] and [ingest_ill_scans()] (protocol steps 3
+#'   and 4); when present, the protocol counts what was attempted and recovered, and the
+#'   final row shows the records still without text.
 #' @param rules,rmd Keyword rules and `index.Rmd`, see [label_keyword()].
 #' @param out_dir Directory for the output files; `NULL` skips writing.
 #' @param min_level Levels with fewer records than this are pooled as "other" in tests.
@@ -42,7 +45,9 @@ characterise_missing_text <- function(analysis_csv = here::here("data", "analysi
                                       rules = here::here("data", "codebook", "keyword_rules_provisional.csv"),
                                       rmd = here::here("index.Rmd"),
                                       out_dir = here::here("data", "prisma", "v2"),
-                                      min_level = 30) {
+                                      min_level = 30,
+                                      oa_csv = file.path(out_dir, "oa_recovery_results.csv"),
+                                      ill_csv = file.path(out_dir, "ill_recovery_results.csv")) {
   at <- read_csv(analysis_csv, show_col_types = FALSE) |>
     mutate(
       id = as.character(id),
@@ -143,22 +148,47 @@ characterise_missing_text <- function(analysis_csv = here::here("data", "analysi
       )
     )
   }
-  prot <- c(prot, list(
+  rd <- function(f) if (length(f) == 1 && file.exists(f)) read_csv(f, show_col_types = FALSE, col_types = cols(.default = "c")) else NULL
+  oa <- rd(oa_csv)
+  il <- rd(ill_csv)
+  ill_req <- rd(file.path(dirname(ill_csv), "ill_tracking.csv"))
+  got <- function(x) if (is.null(x)) character() else x$id[x$status %in% c("recovered_abstract", "recovered_lead_text") & x$id %in% miss_ids]
+  oa_got <- got(oa)
+  ill_got <- got(il)
+  n_doi <- sum(at$missing & at$has_doi)
+  n_bk <- sum(at$missing & at$type %in% c("book", "incollection"))
+  s3 <- if (is.null(oa)) {
+    step("3", "CORE / Unpaywall open-access full text", n_doi, NA_integer_, "not_attempted", "eligible: records with a DOI")
+  } else {
+    n_oa <- n_distinct(oa$id[oa$id %in% miss_ids & oa$status != "skipped_no_credentials"])
     step(
-      "3", "CORE / Unpaywall open-access full text", NA_integer_, NA_integer_, "not_attempted",
-      "eligible: records with a DOI"
-    ),
-    step(
-      "4", "Library / interlibrary loan for books and chapters", NA_integer_, NA_integer_, "not_attempted", "books and chapters have no abstracts in the databases"
-    ),
-    step(
-      "5", "Human title-and-metadata screening of a sample", NA_integer_, NA_integer_, "not_attempted",
-      "fallback; needs a decision"
+      "3", "CORE / Unpaywall open-access full text", n_oa, length(oa_got),
+      if (n_oa >= length(miss_ids)) "attempted" else "partial",
+      sprintf(
+        "%d of %d missing records asked (%d with a DOI eligible); %d recovered (abstract %d, open-access PDF lead text %d, the latter awaiting human check)",
+        n_oa, n_miss, n_doi, length(oa_got), sum(oa$status[oa$id %in% oa_got] == "recovered_abstract"), sum(oa$status[oa$id %in% oa_got] == "recovered_lead_text")
+      )
     )
+  }
+  n_req <- if (is.null(ill_req)) 0L else sum(!is.na(ill_req$requested_date))
+  s4 <- if (n_req == 0 && is.null(il)) {
+    step("4", "Library / interlibrary loan for books and chapters", n_bk, NA_integer_, "not_attempted", "books and chapters have no abstracts in the databases")
+  } else {
+    step(
+      "4", "Library / interlibrary loan for books and chapters", n_req, length(ill_got),
+      if (n_req >= n_bk) "attempted" else "partial",
+      sprintf("%d of %d books/chapters requested; %d received with usable lead text (awaiting human check)", n_req, n_bk, length(ill_got))
+    )
+  }
+  prot <- c(prot, list(s3, s4, step(
+    "5", "Human title-and-metadata screening of a sample", NA_integer_, NA_integer_, "not_attempted",
+    "fallback; needs a decision"
+  )))
+  n_rec <- length(unique(c(oa_got, ill_got)))
+  protocol <- bind_rows(prot, step(
+    "end", "Remaining without text after all attempted steps", n_miss - n_rec, NA_integer_, "result",
+    if (n_rec == 0) "reports not retrieved" else sprintf("reports not retrieved; %d of %d retrieved by OA recovery / ILL", n_rec, n_miss)
   ))
-  protocol <- bind_rows(prot, step("end", "Remaining without text after all attempted steps", n_miss, NA_integer_, "result", "reports not retrieved"))
-  protocol$records_attempted[protocol$step == "3"] <- sum(at$missing & at$has_doi)
-  protocol$records_attempted[protocol$step == "4"] <- sum(at$missing & at$type %in% c("book", "incollection"))
 
   # ---- 4. bias tests
   pool <- function(x) {

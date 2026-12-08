@@ -38,6 +38,8 @@ The data (`data/`, `bib/`, `figures/`, `prompts/`) stays at the project root and
 
 Tests: `devtools::test()`; check: `devtools::check()`.
 
+Further recovery for the records without text (free, no LLM): `recover_oa()` (Unpaywall/CORE; `UNPAYWALL_EMAIL`, `CORE_API_KEY`; `n_max = 25` pilot, `dry_run = TRUE`), `build_ill_list()` and `ingest_ill_scans()` (interlibrary loan for books and chapters); see `docs/recovery_howto.md`. `characterise_missing_text()` reads their results into protocol steps 3 and 4.
+
 API steps (abstract recovery, LLM labelling) need network access and, for LLM labelling, `ANTHROPIC_API_KEY`; they cache their results under `data/`.
 
 ## Regenerating the PRISMA flow figure

@@ -11,7 +11,9 @@ characterise_missing_text(
   rules = here::here("data", "codebook", "keyword_rules_provisional.csv"),
   rmd = here::here("index.Rmd"),
   out_dir = here::here("data", "prisma", "v2"),
-  min_level = 30
+  min_level = 30,
+  oa_csv = file.path(out_dir, "oa_recovery_results.csv"),
+  ill_csv = file.path(out_dir, "ill_recovery_results.csv")
 )
 }
 \arguments{
@@ -24,6 +26,10 @@ characterise_missing_text(
 \item{out_dir}{Directory for the output files; \code{NULL} skips writing.}
 
 \item{min_level}{Levels with fewer records than this are pooled as "other" in tests.}
+
+\item{oa_csv, ill_csv}{Results of \code{\link[=recover_oa]{recover_oa()}} and \code{\link[=ingest_ill_scans]{ingest_ill_scans()}} (protocol steps 3
+and 4); when present, the protocol counts what was attempted and recovered, and the
+final row shows the records still without text.}
 }
 \value{
 Invisibly, a list with \code{subgroups}, \code{profile}, \code{protocol}, \code{tests},

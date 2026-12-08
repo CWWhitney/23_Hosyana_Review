@@ -1,0 +1,829 @@
+id,key,priority_rank,batch,title,requested_date,received_date,scanned_date,extracted_date,scan_file,notes
+1819,laragavilanezSensitivityAnalysisEvidence2022,1,1,Sensitivity Analysis to the Evidence in Bayesian Networks to Analyze the Elements of Humanized Childbirth Care,NA,NA,NA,NA,NA,NA
+1620,mernMonteCarloPlanning2021,2,1,Monte Carlo Planning and Reinforcement Learning for Large Scale Sequential Decision Problems,NA,NA,NA,NA,NA,NA
+1521,ricciAnalysisCatastrophesTheir2020,3,1,"Analysis of Catastrophes and Their Public Health Consequences: Descriptions, Predictions, and Aggregation of Expert Judgment Supporting Science Policy",NA,NA,NA,NA,NA,NA
+846,munRealOptionsAnalysis2012,4,1,Real Options Analysis: Tools and Techniques for Valuing Strategic Investments and Decisions,NA,NA,NA,NA,NA,NA
+104,meyerElicitingAnalyzingExpert2001,5,1,Eliciting and Analyzing Expert Judgment: A Practical Guide,NA,NA,NA,NA,NA,NA
+1599,havranekMulticriteriaDecisionMaking2023,6,1,"Multicriteria Decision Making: Systems Modeling, Risk Assessment, and Financial Analysis for Technical Projects",NA,NA,NA,NA,NA,NA
+1884,somaniNeuralNetworksDeep2023,7,1,Neural Networks for Deep Learning,NA,NA,NA,NA,NA,NA
+1655,zhaoUncertaintyInformationMachine2022,8,1,Uncertainty and Information for Machine Learning Powered Decision-Making,NA,NA,NA,NA,NA,NA
+1577,dawarReinforcementLearningWell2021,9,1,Reinforcement Learning for Well Location Optimization,NA,NA,NA,NA,NA,NA
+1595,haighCognitiveElectronicWarfare2021,10,1,Cognitive Electronic Warfare: An Artificial Intelligence Approach,NA,NA,NA,NA,NA,NA
+1613,liGraphicalDeepLearning2021,11,1,Graphical and Deep Learning Models for Natural Language Labelling Tasks with Multiple Annotators,NA,NA,NA,NA,NA,NA
+1725,almagtomeArtificialIntelligenceApplications2021,12,1,Artificial Intelligence Applications in Accounting and Financial Reporting Systems: An International Perspective,NA,NA,NA,NA,NA,NA
+1442,cypkoDevelopmentClinicalDecision2020b,13,1,Development of Clinical Decision Support Systems Using Bayesian Networks: With an Example of a Multi-Disciplinary Treatment Decision for Laryngeal Cancer,NA,NA,NA,NA,NA,NA
+1466,hoglerEvaluatingBusinessValue2019,14,1,Evaluating the Business Value of Information and Communications Systems in a Mobile World,NA,NA,NA,NA,NA,NA
+1515,prabhuFogComputingDeep2019,15,1,"Fog Computing, Deep Learning and Big Data Analytics-Research Directions",NA,NA,NA,NA,NA,NA
+1546,wodeckiArtificialIntelligenceValue2019,16,1,Artificial Intelligence in Value Creation: Improving Competitive Advantage,NA,NA,NA,NA,NA,NA
+1409,turnadgeSensitivityUncertaintyAnalysis2018,17,1,Sensitivity and Uncertainty Analysis of a Regional-Scale Groundwater Flow Model Featuring Coal Seam Gas Extraction,NA,NA,NA,NA,NA,NA
+1263,charlesworthDecisionAnalysisManagers2017,18,1,Decision Analysis for Managers: A Guide for Making Better Personal and Business Decisions,NA,NA,NA,NA,NA,NA
+1306,groverManualStrategicEconomic2016,19,1,The Manual of Strategic Economic Decision Making: Using Bayesian Belief Networks to Solve Complex Problems,NA,NA,NA,NA,NA,NA
+1353,musokeInformedHealthyTheoretical2016,20,1,Informed and Healthy: Theoretical and Applied Perspectives on the Value of Information to Health Care,NA,NA,NA,NA,NA,NA
+1001,beckfordIntelligentOrganisationRealising2015,21,1,The Intelligent Organisation: Realising the Value of Information,NA,NA,NA,NA,NA,NA
+1020,burbankEverydayDecisionAnalysis2015,22,1,Everyday Decision Analysis,NA,NA,NA,NA,NA,NA
+1201,torraModelingDecisionsArtificial2015,23,1,"Modeling Decisions for Artificial Intelligence: 12th International Conference, MDAI 2015, Sk\ovde, Sweden, September 21-23, 2015, Proceedings",NA,NA,NA,NA,NA,NA
+1919,wrightResearchPrioritiesValue2015a,24,1,Research Priorities and Value of Information Analysis,NA,NA,NA,NA,NA,NA
+985,abrahamInfluencingDesignDecision2015,25,1,Influencing the Design Decision Process: Information Visualization in Multi-Criteria Decision Support Systems for Early-Stage Building Design,NA,NA,NA,NA,NA,NA
+988,almondBayesianNetworksEducational2015,26,1,Bayesian Networks in Educational Assessment,NA,NA,NA,NA,NA,NA
+989,ameneBayesianStatisticalFrameworks2015,27,1,Bayesian Statistical Frameworks and Quantitative Methods for the Analysis of Imperfect Global Health Datasets,NA,NA,NA,NA,NA,NA
+1008,bistlineEssaysUncertaintyAnalysis2013,28,1,"Essays on Uncertainty Analysis in Energy Modeling: Capacity Planning, R\&D Portfolio Management, and Fat-Tailed Uncertainty",NA,NA,NA,NA,NA,NA
+1014,brewerScientificModelsLegal2013,29,1,"Scientific Models of Legal Reasoning: Economics, Artificial Intelligence, and the Physical Sciences",NA,NA,NA,NA,NA,NA
+1209,wangCrisisDecisionAnalysis2013,30,1,Crisis Decision Analysis: How to Save More Lives?,NA,NA,NA,NA,NA,NA
+1808,kaspersonCopingDeepUncertainty2012,31,1,Coping with Deep Uncertainty: Challenges for Environmental Assessment and Decision-Making,NA,NA,NA,NA,NA,NA
+781,jammerneggSequentialBinaryInvestment2012,32,1,Sequential Binary Investment Decisions: A Bayesian Approach,NA,NA,NA,NA,NA,NA
+966,wangFuzzyStochasticOptimization2012,33,1,"Fuzzy Stochastic Optimization: Theory, Models and Applications",NA,NA,NA,NA,NA,NA
+1807,kapoorNewFrontiersMachine2010,34,1,New Frontiers in Machine Learning for Predictive User Modeling,NA,NA,NA,NA,NA,NA
+639,anandBayesianFrameworkImproved2010,35,1,Bayesian Framework for Improved R\&D Decisions,NA,NA,NA,NA,NA,NA
+778,jacobiEnvironmentalSystemsDecision2010,36,1,Environmental Systems and Decision Analysis Models for Aiding Environmental Policy Decisions under Deterministic and Stochastic Settings,NA,NA,NA,NA,NA,NA
+270,artmannValueInformationUpdating2009,37,1,The Value of Information Updating in New Product Development,NA,NA,NA,NA,NA,NA
+288,bernardoBayesianTheory2008,38,1,Bayesian Theory,NA,NA,NA,NA,NA,NA
+557,saloojeeInvestigatingBusinessValue2008,39,1,Investigating the Business Value of Information Technology in South Africa,NA,NA,NA,NA,NA,NA
+569,shaqadanDecisionAnalysisConsidering2008,40,1,Decision Analysis Considering Welfare Impacts in Water Resources Using the Benefit Transfer Approach,NA,NA,NA,NA,NA,NA
+260,alexandridisModellingRegionalGrazing2007,41,1,Modelling Regional Grazing Viability in Outback Australia Using Bayesian Livelihood Networks,NA,NA,NA,NA,NA,NA
+385,grandersonHumancenteredSensorbasedBayesian2007,42,1,Human-Centered Sensor-Based Bayesian Control: Increased Energy Efficiency and User Satisfaction in Commercial Lighting,NA,NA,NA,NA,NA,NA
+361,eliasDemandModelManagement2006,43,1,Demand Model Management: A Model-Based Expert System for the Forecasting of Semiconductor Product Demand,NA,NA,NA,NA,NA,NA
+615,vossIntroductionComputationalOptimization2006,44,1,Introduction to Computational Optimization Models for Production Planning in a Supply Chain,NA,NA,NA,NA,NA,NA
+183,brownRationalChoiceJudgment2005,45,1,Rational Choice and Judgment: Decision Analysis for the Decider,NA,NA,NA,NA,NA,NA
+191,elhayekCatastropheInsurancePortfolio2005,46,1,Catastrophe Insurance Portfolio Optimization and Information Management,NA,NA,NA,NA,NA,NA
+246,yokotaImprovingValueInformation2003,47,1,Improving Value of Information Analysis in Health Risk Management,NA,NA,NA,NA,NA,NA
+119,perryModelbasedMethodologyEvaluation2002,48,1,A Model-Based Methodology for the Evaluation of Computerized Group Decision-Making,NA,NA,NA,NA,NA,NA
+122,polkKeyCompetenciesInstitutional2001,49,1,Key Competencies for Institutional Researchers in the First Decade of the Twenty-First Century: A Delphi Technique for Curriculum Planning,NA,NA,NA,NA,NA,NA
+160,vardyEssaysAppliedGame2001,50,1,Essays in Applied Game Theory,NA,NA,NA,NA,NA,NA
+59,haesekerIncorporatingUncertaintySt2001,51,2,Incorporating Uncertainty into St. Marys River Sea Lamprey Management through Decision Analysis,NA,NA,NA,NA,NA,NA
+83,koetsinchaiHeuristicPlanningWater2001,52,2,Heuristic Planning for Water Quality Management in Thailand: Dealing with Data Deficiencies and a Difficult Optimization Setting,NA,NA,NA,NA,NA,NA
+1706,pradhanEfficientApproximationDecision1997,53,2,Efficient Approximation in Decision Models Using Monte Carlo Simulation,NA,NA,NA,NA,NA,NA
+1720,watsonDecisionSynthesisPrinciples1987,54,2,Decision Synthesis: The Principles and Practice of Decision Analysis,NA,NA,NA,NA,NA,NA
+1557,ansonFollowingTickerPolitical2023,55,2,Following the Ticker: The Political Origins and Consequences of Stock Market Perceptions,NA,NA,NA,NA,NA,NA
+1559,awatiDataScienceAnalytics2023,56,2,Data Science and Analytics Strategy: An Emergent Design Approach,NA,NA,NA,NA,NA,NA
+1560,beckerSustainabilityScienceManaging2023,57,2,Sustainability Science: Managing Risk and Resilience for Sustainable Development,NA,NA,NA,NA,NA,NA
+1567,cheeArchitectureAffectPrecarious2023,58,2,Architecture and Affect: Precarious Spaces,NA,NA,NA,NA,NA,NA
+1572,codyNewsEventPopular2023,59,2,The News Event: Popular Sovereignty in the Age of Deep Mediatization,NA,NA,NA,NA,NA,NA
+1581,dimitrovDictatorshipInformationAuthoritarian2023,60,2,Dictatorship and Information: Authoritarian Regime Resilience in Communist Europe and China,NA,NA,NA,NA,NA,NA
+1593,gibadullinInformationTechnologiesIntelligent2023,61,2,"Information Technologies and Intelligent Decision Making Systems: Second International Conference, ITIDMS 2022, Virtual Event, December 12--14, 2022, Revised Selected Papers",NA,NA,NA,NA,NA,NA
+1600,hensonHealthcareFinancialManagement2023,62,2,Healthcare Financial Management: Applied Concepts and Practical Analyses,NA,NA,NA,NA,NA,NA
+1606,kentRoutledgeHandbookGeospatial2023,63,2,The Routledge Handbook of Geospatial Technologies and Society,NA,NA,NA,NA,NA,NA
+1609,kornbergCongressionalCommitteesFunction2023,64,2,Inside Congressional Committees: Function and Dysfunction in the Legislative Process,NA,NA,NA,NA,NA,NA
+1615,maiaDeliberativeSystemInterConnected2023,65,2,The Deliberative System and Inter-Connected Media in Times of Uncertainty,NA,NA,NA,NA,NA,NA
+1617,mazzocchiniInvestorsPreferencesFinancing2023,66,2,Investors' Preferences in Financing New Ventures: A Data Mining Approach to Equity,NA,NA,NA,NA,NA,NA
+1622,morettiNewPerspectivesNetwork2023,67,2,New Perspectives in Network Studies: A Multidisciplinary Approach,NA,NA,NA,NA,NA,NA
+1626,ocallaghanDecisionIntelligenceHuman2023a,68,2,Decision Intelligence: Human--Machine Integration for Decision-Making,NA,NA,NA,NA,NA,NA
+1628,picotBoundarylessEnterpriseInformation2023,69,2,"The Boundaryless Enterprise: Information, Organization \& Leadership",NA,NA,NA,NA,NA,NA
+1631,rouseBiggerPicturesInnovation2023,70,2,"Bigger Pictures for Innovation: Creating Solutions, Managing Enterprises, and Influencing Policies",NA,NA,NA,NA,NA,NA
+1646,venuslunShippingLogisticsManagement2023,71,2,Shipping and Logistics Management,NA,NA,NA,NA,NA,NA
+1654,zhangBlockchainApplicationsFood2023,72,2,Blockchain Applications in Food Supply Chain Management: Case Studies and Implications,NA,NA,NA,NA,NA,NA
+1740,burianNewTeamsFlight2023,73,2,New Teams on the Flight Deck: Humans and Context-Sensitive Information Automation,NA,NA,NA,NA,NA,NA
+1742,cadetDecisionMakingIntegratedContexts2023,74,2,"Decision-Making in Integrated Contexts: Epistemological, Methodological and Cognitive Choices---towards New Requirements in Psychological Research?",NA,NA,NA,NA,NA,NA
+1749,charbonnierActivePlayersLocal2023,75,2,Active Players in Local Energy Markets,NA,NA,NA,NA,NA,NA
+1813,kryzhanovskyModelingDecisionMakingProcesses2023a,76,2,Modeling of Decision-Making Processes in Transport Management,NA,NA,NA,NA,NA,NA
+1832,mazzocchiniEntrepreneurialFinanceFactors2023,77,2,About Entrepreneurial Finance and Factors Affecting Crowd-Investor Preferences,NA,NA,NA,NA,NA,NA
+1843,nicolettiSupplyNetworkSustainability2023,78,2,Supply Network 5.0 Sustainability,NA,NA,NA,NA,NA,NA
+1888,strikwerdaOrganizationDesignComplexity2023,79,2,Organization Design and Complexity,NA,NA,NA,NA,NA,NA
+1556,andersonImplementationP3pPersonal2022,80,2,Implementation of the P3p: The Personal Patient Profile-Prostate Decision Aid for Men as Adjunct before Their Consultation at a Urology Clinic or a Prostate Cancer Multidisciplinary Clinic,NA,NA,NA,NA,NA,NA
+1565,brambergerOpenBankingRepositioning2022,81,2,Open Banking: Repositioning of European Financial Institutions,NA,NA,NA,NA,NA,NA
+1650,wintleImprovingReliabilityJudgements2022a,82,2,Improving the Reliability of Judgements,NA,NA,NA,NA,NA,NA
+1739,brintrupDigitalSupplyChain2022,83,2,"Digital Supply Chain Surveillance: Concepts, Challenges, and Frameworks",NA,NA,NA,NA,NA,NA
+1754,chudleighResultsPhaseImplementation2022,84,2,"Results of Phase 3: Implementation, Feasibility and Evaluation of the Co-Designed Interventions",NA,NA,NA,NA,NA,NA
+1775,duarteConceptualisationDecisionModel2022,85,2,Conceptualisation of the Decision Model and Identification of Evidence Requirements for Future Assessments,NA,NA,NA,NA,NA,NA
+1776,dubeyDistributedCloudData2022,86,2,Distributed Cloud Data Center for Efficient Services in Logistics Management,NA,NA,NA,NA,NA,NA
+1781,espinoza-espinozaWorkedExampleCostUtility2022,87,2,Worked Example in Cost-Utility Analysis,NA,NA,NA,NA,NA,NA
+1801,haslerApplicationsPrinciplesCase2022,88,2,Applications of Principles to Case Studies Focusing on Non-Monetary Surveillance Values,NA,NA,NA,NA,NA,NA
+1829,madniMultimodelBasedDecisionSupport2022,89,2,Multi-Model-Based Decision Support in Pandemic Management,NA,NA,NA,NA,NA,NA
+1836,millerClinicalAmbiguityIntelligent2022,90,2,Clinical Ambiguity in the Intelligent Machine Era (Treats Breaks and Discharges),NA,NA,NA,NA,NA,NA
+1855,rausserPrinciplesPolicyModeling2022,91,2,Principles of Policy Modeling in Food and Agriculture,NA,NA,NA,NA,NA,NA
+1870,sarajotiSustainabilityCorporateInnovation2022,92,2,Sustainability and Corporate Innovation,NA,NA,NA,NA,NA,NA
+1876,sharplesHealthEconomicAnalysis2022,93,2,Health Economic Analysis,NA,NA,NA,NA,NA,NA
+1896,tranevaMultilayeredInterCriteriaAnalysis2022,94,2,Multi-Layered InterCriteria Analysis as a Digital Tool for Studying the Dependencies of Some Key Indicators of Mortality during the Pandemic in the European Union,NA,NA,NA,NA,NA,NA
+1922,zelenkovExplainingITValue2022,95,2,Explaining the IT Value through the Information Support of Decision-Making,NA,NA,NA,NA,NA,NA
+1923,zhangDecisionMakingMethods2022,96,2,Decision-Making Methods,NA,NA,NA,NA,NA,NA
+1924,zhangRelationOwnershipEnvironmental2022,97,2,"The Relation among Ownership, Environmental, Social, Governance (ESG), and Corporate Social Responsibility (CSR) in China",NA,NA,NA,NA,NA,NA
+1554,aghimienConstructionDigitalisationCapability2021,98,2,Construction Digitalisation: A Capability Maturity Model for Construction Organisations,NA,NA,NA,NA,NA,NA
+1555,aljouanUnderstandingJointAudit2021,99,2,An Understanding of the Joint Audit Role in Enhancing the External Audit Practices in Kuwait,NA,NA,NA,NA,NA,NA
+1562,bhattacharyyaRecentTrendsComputational2021,100,2,Recent Trends in Computational Intelligence Enabled Research: Theoretical Foundations and Applications,NA,NA,NA,NA,NA,NA
+1563,blankenshipDeepFakesFake2021,101,3,"Deep Fakes, Fake News, and Misinformation in Online Teaching and Learning Technologies",NA,NA,NA,NA,NA,NA
+1566,burkItsAllAnalyticspart2021,102,3,"It's All Analytics-Part II: Designing an Integrated AI, Analytics, and Data Science Architecture for Your Organization",NA,NA,NA,NA,NA,NA
+1570,cirankaComputationalMechanismsSocial2021,103,3,Computational Mechanisms of Social Influence during Adolescence,NA,NA,NA,NA,NA,NA
+1571,clackWorldInformationWar2021,104,3,"The World Information War: Western Resilience, Campaigning, and Cognitive Effects",NA,NA,NA,NA,NA,NA
+1574,cookPetroleumEconomicsRisk2021,105,3,Petroleum Economics and Risk Analysis: A Practical Guide to E\&P Investment Decision-Making,NA,NA,NA,NA,NA,NA
+1583,fangEconomicsPandemicWeathering2021,106,3,Economics of the Pandemic: Weathering the Storm and Restoring Growth,NA,NA,NA,NA,NA,NA
+1586,framinanModellingSupplyChain2021,107,3,Modelling Supply Chain Dynamics,NA,NA,NA,NA,NA,NA
+1587,freilingMisinformationSocialMedia2021,108,3,Misinformation on Social Media: A User Perspective on Information Evaluation Comparing Germany and the United States,NA,NA,NA,NA,NA,NA
+1590,garoupaHighCourtsGlobal2021,109,3,"High Courts in Global Perspective: Evidence, Methodologies, and Findings",NA,NA,NA,NA,NA,NA
+1591,geridoUnequalBurdenBreast2021,110,3,The Unequal Burden of Breast Cancer: An Exploration of Information Behaviors and Racial Disparities in Genomic Screening Decisions,NA,NA,NA,NA,NA,NA
+1597,harrisAirTrafficControl2021,111,3,Air Traffic Control Specialists' Perceptions of Simulation for Developing Job-Related Competencies,NA,NA,NA,NA,NA,NA
+1601,ibrahimInternationalEnergyAgency2021,112,3,International Energy Agency,NA,NA,NA,NA,NA,NA
+1602,kaddour-treaUKClimateChange2021,113,3,UK Climate Change and Energy Policy under the Conservatives since 2010: Multiple-Elitism or Neo Pluralism?,NA,NA,NA,NA,NA,NA
+1603,kamothoDecisionUsefulnessIntegrated2021,114,3,Decision Usefulness of Integrated Reports,NA,NA,NA,NA,NA,NA
+1619,merisaluManagingHydrogeologicalRisks2021,115,3,Managing Hydrogeological Risks in Underground Construction,NA,NA,NA,NA,NA,NA
+1621,miyaAccordingInfluenceeQualitative2021,116,3,According to the Influencee: A Qualitative Investigation of Factors Informing Influencee Engagement with Influencers,NA,NA,NA,NA,NA,NA
+1625,negraoMultidisciplinaryApproachesCrowdfunding2021,117,3,Multidisciplinary Approaches to Crowdfunding Platforms,NA,NA,NA,NA,NA,NA
+1629,pourbabaeeEssaysVentureCapital2021,118,3,"Essays in Venture Capital, Reputation and Learning",NA,NA,NA,NA,NA,NA
+1637,songSmartSupplyChain2021,119,3,Smart Supply Chain Finance,NA,NA,NA,NA,NA,NA
+1641,talebIncerto5bookBundle2021,120,3,"Incerto 5-Book Bundle: Fooled by Randomness, the Black Swan, the Bed of Procrustes, Antifragile, Skin in the Game",NA,NA,NA,NA,NA,NA
+1642,tesfayDevelopingStructuredProcedural2021,121,3,Developing Structured Procedural and Methodological Engineering Designs: Applied Industrial Engineering Tools,NA,NA,NA,NA,NA,NA
+1644,valeevProcessSafetyBig2021,122,3,Process Safety and Big Data,NA,NA,NA,NA,NA,NA
+1645,vamvoudakisHandbookReinforcementLearning2021,123,3,Handbook of Reinforcement Learning and Control,NA,NA,NA,NA,NA,NA
+1647,weisbrodPublicInterestLaw2021,124,3,Public Interest Law: An Economic and Institutional Analysis,NA,NA,NA,NA,NA,NA
+1648,whitmanPrinciplesIncidentResponse2021,125,3,Principles of Incident Response and Disaster Recovery,NA,NA,NA,NA,NA,NA
+1649,wickensInformationProcessing2021,126,3,Information Processing,NA,NA,NA,NA,NA,NA
+1651,wirtschafterPeopleFormerlyKnown2021,127,3,The People Formerly Known as the Audience: The Political Effects of Crowdsourcing News about Violence,NA,NA,NA,NA,NA,NA
+1652,wrightExaminingInfluencesPracticing2021,128,3,Examining Influences on Practicing Nurse Educators' Values and Beliefs of the Need for Training in Teaching Methodologies,NA,NA,NA,NA,NA,NA
+1848,palma-oliveiraWhyDidRisk2021,129,3,"Why Did Risk Communication Fail for the COVID-19 Pandemic, and How Can We Do Better?",NA,NA,NA,NA,NA,NA
+1878,shortleWayForward2021,130,3,The Way Forward,NA,NA,NA,NA,NA,NA
+1883,smithEconomicAnalysisUniversal2021,131,3,Economic Analysis of Universal versus Selective Ultrasound Screening in Late-Stage Pregnancy: Cost-Effectiveness and Value-of-Information Analyses,NA,NA,NA,NA,NA,NA
+1890,suranaReinforcementLearningIndustrial2021,132,3,Reinforcement Learning: An Industrial Perspective,NA,NA,NA,NA,NA,NA
+1905,valeEconomicEvaluation2021a,133,3,Economic Evaluation,NA,NA,NA,NA,NA,NA
+1430,bajgoricEnhancingBusinessContinuity2020,134,3,Enhancing Business Continuity and IT Capability: System Administration and Server Operating Platforms,NA,NA,NA,NA,NA,NA
+1453,erringtonShoutingZerosOnes2020,135,3,"Shouting Zeros and Ones: Digital Technology, Ethics and Policy in New Zealand",NA,NA,NA,NA,NA,NA
+1468,islamDrillingEngineeringACHIEVING2020,136,3,Drilling Engineering: TOWARDS ACHIEVING TOTAL SUSTAINABILITY,NA,NA,NA,NA,NA,NA
+1473,khoramchahiEquityCrowdfundingEssays2020,137,3,Equity Crowdfunding: Essays about the Scientific Development and the Investor Perspective,NA,NA,NA,NA,NA,NA
+1474,kimCitiesClimateChange2020,138,3,"Cities, Climate Change, and Public Health: Building Human Resilience to Climate Change at the Local Level",NA,NA,NA,NA,NA,NA
+1540,smithStructuredDecisionMaking2020,139,3,Structured Decision Making,NA,NA,NA,NA,NA,NA
+1429,awasthiHandbookResearchInterdisciplinary2019,140,3,Handbook of Research on Interdisciplinary Approaches to Decision Making for Sustainable Supply Chains,NA,NA,NA,NA,NA,NA
+1443,delautourStrategicManagementAccounting2019,141,3,"Strategic Management Accounting, Volume III: Aligning Ethics, Social Performance and Governance",NA,NA,NA,NA,NA,NA
+1445,derevankoReputationManagementBusiness2019,142,3,"Reputation Management in Business: Theory, Methodology and Country Features: (The Case of Ukraine): Monograph",NA,NA,NA,NA,NA,NA
+1463,hammittProbabilityAllWe2019,143,3,"Probability Is All We Have: Uncertainties, Delays, and Environmental Policy Making",NA,NA,NA,NA,NA,NA
+1487,linkovSciencePracticeResilience2019,144,3,The Science and Practice of Resilience,NA,NA,NA,NA,NA,NA
+1526,ruanDigitalAssetValuation2019a,145,3,Digital Asset Valuation and Cyber Risk Management: Principles of Cybernomics,NA,NA,NA,NA,NA,NA
+1529,sankaranImprovingForecastsIntegrated2019,146,3,Improving Forecasts with Integrated Business Planning: From Short-Term to Long-Term Demand Planning Enabled by SAP IBP,NA,NA,NA,NA,NA,NA
+1797,handaManagingRisksKnowledge2019,147,3,Managing Risks of Knowledge Assets,NA,NA,NA,NA,NA,NA
+1866,saetersdalHRInfluence2019,148,3,HR and Influence,NA,NA,NA,NA,NA,NA
+1246,berger-vachonComplexSystemsSolutions2018,149,3,"Complex Systems: Solutions and Challenges in Economics, Management and Engineering: Dedicated to Professor Jaime Gil Aluja",NA,NA,NA,NA,NA,NA
+1279,diasElicitationScienceArt2018,150,3,Elicitation: The Science and Art of Structuring Judgement,NA,NA,NA,NA,NA,NA
+1318,joannidesdelautourStrategicManagementAccounting2018,151,4,"Strategic Management Accounting, Volume I: Aligning Strategy, Operations and Finance",NA,NA,NA,NA,NA,NA
+1357,nyhusWhoopingCranesBiology2018,152,4,Whooping Cranes: Biology and Conservation: Biodiversity of the World: Conservation from Genes to Landscapes,NA,NA,NA,NA,NA,NA
+1382,scheidtQuantifyingUncertaintySubsurface2018,153,4,Quantifying Uncertainty in Subsurface Systems,NA,NA,NA,NA,NA,NA
+1292,frankeDynamicCapabilitiesUnd2017,154,4,Dynamic Capabilities Und Wettbewerbsf\ahigkeit Durch Cloud Computing,NA,NA,NA,NA,NA,NA
+1297,frodemanOxfordHandbookInterdisciplinarity2017,155,4,The Oxford Handbook of Interdisciplinarity,NA,NA,NA,NA,NA,NA
+1299,fujimotoResearchChallengesModeling2017,156,4,Research Challenges in Modeling and Simulation for Engineering Complex Systems,NA,NA,NA,NA,NA,NA
+1332,lapiraRevolvingDoorLobbying2017,157,4,"Revolving Door Lobbying: Public Service, Private Influence, and the Unequal Representation of Interests",NA,NA,NA,NA,NA,NA
+1338,lohneBarrierDefinitionsRisk2017,158,4,Barrier Definitions and Risk Assessment Tools for Geothermal Wells,NA,NA,NA,NA,NA,NA
+1349,minnerReviewMultisupplierInventory2017,159,4,Review of Multi-Supplier Inventory Models in Supply Chain Management: An Update,NA,NA,NA,NA,NA,NA
+1361,pasaribuBoardDiversityFirm2017,160,4,Board Diversity and Firm Survival: Evidence from Non-Executive Directors in the Uk Listed Firms,NA,NA,NA,NA,NA,NA
+1367,psarrosEnergyEfficiencyClauses2017,161,4,Energy Efficiency Clauses in Charter Party Agreements,NA,NA,NA,NA,NA,NA
+1377,roseEconomicConsequenceAnalysis2017,162,4,Economic Consequence Analysis of Disasters: The E-CAT Software Tool,NA,NA,NA,NA,NA,NA
+1378,roseEconomicConsequenceAnalysis2017a,163,4,Economic Consequence Analysis of Disasters,NA,NA,NA,NA,NA,NA
+1411,ValuingClimateDamages2017,164,4,Valuing Climate Damages: Updating Estimation of the Social Cost of Carbon Dioxide,NA,NA,NA,NA,NA,NA
+1415,wangCloudbasedCyberphysicalSystems2017,165,4,Cloud-Based Cyber-Physical Systems in Manufacturing,NA,NA,NA,NA,NA,NA
+1419,worldhealthorganizationChemicalMixturesSource2017,166,4,Chemical Mixtures in Source Water and Drinking-Water,NA,NA,NA,NA,NA,NA
+1732,berubeDisruptionManagementInformation2017,167,4,Disruption and the Management of Information,NA,NA,NA,NA,NA,NA
+1771,deMakingBusinessCase2017,168,4,Making the Business Case,NA,NA,NA,NA,NA,NA
+1862,robertsMathematicalModeling2017,169,4,Mathematical Modeling,NA,NA,NA,NA,NA,NA
+1229,abiodunCultivatingLeadersGuide2016,170,4,Cultivating Leaders from within: A Guide to Growing Leadership,NA,NA,NA,NA,NA,NA
+1230,abrahamsBrandRiskAdding2016,171,4,Brand Risk: Adding Risk Literacy to Brand Management,NA,NA,NA,NA,NA,NA
+1235,andressBuildingPracticalInformation2016,172,4,Building a Practical Information Security Program,NA,NA,NA,NA,NA,NA
+1236,arasDurableCorporationStrategies2016,173,4,The Durable Corporation: Strategies for Sustainable Development,NA,NA,NA,NA,NA,NA
+1237,autryAchievingSupplyChain2016,174,4,Achieving Supply Chain Integration: Connecting the Supply Chain inside and out for Competitive Advantage,NA,NA,NA,NA,NA,NA
+1240,banzerusWillingnessAcceptInstagram2016,175,4,Willingness to Accept for Instagram Accounts. First Empirical Evidence,NA,NA,NA,NA,NA,NA
+1242,batesonSmallArcsLarger2016,176,4,Small Arcs of Larger Circles,NA,NA,NA,NA,NA,NA
+1244,bellLeanITEnabling2016,177,4,Lean IT: Enabling and Sustaining Your Lean Transformation,NA,NA,NA,NA,NA,NA
+1248,bhalManagingFlexibilityPeople2016,178,4,"Managing Flexibility: People, Process, Technology and Business",NA,NA,NA,NA,NA,NA
+1250,blackEarlyInformationSociety2016,179,4,The Early Information Society: Information Management in Britain before the Computer,NA,NA,NA,NA,NA,NA
+1254,brockRightBeForgotten2016,180,4,The Right to Be Forgotten: Privacy and the Media in the Digital Age,NA,NA,NA,NA,NA,NA
+1255,brounerCharacteristicsInformationNeeded2016,181,4,Characteristics of Information Needed and Used by Pharmacists during Nursing Home Admissions,NA,NA,NA,NA,NA,NA
+1257,burkhardtTeachingInformationLiteracy2016,182,4,Teaching Information Literacy Reframed: 50+ Framework-Based Exercises for Creating Information-Literate Learners,NA,NA,NA,NA,NA,NA
+1258,burnsGrowingBusinessIntelligence2016,183,4,Growing Business Intelligence: An Agile Approach to Leveraging Data and Analytics for Maximum Business Value,NA,NA,NA,NA,NA,NA
+1266,choiInformationSystemsFashion2016,184,4,Information Systems for the Fashion and Apparel Industry,NA,NA,NA,NA,NA,NA
+1268,cimbalaArmsUncertaintyNuclear2016,185,4,Arms for Uncertainty: Nuclear Weapons in US and Russian Security Policy,NA,NA,NA,NA,NA,NA
+1271,coutoMedicinesUsedMultiple2016,186,4,Medicines Used for Multiple Sclerosis--a Health Technology Assessment,NA,NA,NA,NA,NA,NA
+1281,dileggeGlobalRadicalIslamist2016,187,4,Global Radical Islamist Insurgency: Al Qaeda and Islamic State Networks Focus: A Small Wars Journal Anthology,NA,NA,NA,NA,NA,NA
+1282,doddHealthcareITTransformation2016,188,4,"Healthcare IT Transformation: Bridging Innovation, Integration, Interoperability, and Analytics",NA,NA,NA,NA,NA,NA
+1285,ellisAchievingRegulatoryExcellence2016,189,4,Achieving Regulatory Excellence,NA,NA,NA,NA,NA,NA
+1289,flowersExplainingPolicyDifferences2016,190,4,Explaining Policy Differences as a Function of Diverse Governance Institutions,NA,NA,NA,NA,NA,NA
+1293,frantzenRiskbasedAnalysisEnvironmental2016,191,4,Risk-Based Analysis for Environmental Managers,NA,NA,NA,NA,NA,NA
+1296,frewGISbasedAccessibilityModelling2016,192,4,GIS-based Accessibility Modelling as a Means of Evaluating Geospatial Data Usability,NA,NA,NA,NA,NA,NA
+1298,frymanDataAnalyticsPlaybook2016,193,4,The Data and Analytics Playbook: Proven Methods for Governed Data and Analytic Quality,NA,NA,NA,NA,NA,NA
+1314,humphreysImplementingISOIEC2016,194,4,Implementing the ISO/IEC 27001: 2013 ISMS Standard,NA,NA,NA,NA,NA,NA
+1329,kretzerInformationMaterialsSmart2016,195,4,Information Materials: Smart Materials for Adaptive Architecture,NA,NA,NA,NA,NA,NA
+1331,kyriazisChallengingAgingAntisenescence2016,196,4,"Challenging Aging the Anti-Senescence Effects of Hormesis, Environmental Enrichment and Information Exposure",NA,NA,NA,NA,NA,NA
+1334,liebowitzSuccessesFailuresKnowledge2016,197,4,Successes and Failures of Knowledge Management,NA,NA,NA,NA,NA,NA
+1335,liEssaysTheoreticalBehavioral2016,198,4,Essays in Theoretical and Behavioral Economics,NA,NA,NA,NA,NA,NA
+1344,mazumderDatabaseLawPerspectives2016a,199,4,Database Law: Perspectives from India,NA,NA,NA,NA,NA,NA
+1350,mithasDigitalIntelligenceWhat2016,200,4,Digital Intelligence: What Every Smart Manager Must Have for Success in an Information Age,NA,NA,NA,NA,NA,NA
+1351,moninoBigDataOpen2016,201,5,"Big Data, Open Data and Data Development",NA,NA,NA,NA,NA,NA
+1355,nazimKnowledgeManagementLibraries2016,202,5,"Knowledge Management in Libraries: Concepts, Tools and Approaches",NA,NA,NA,NA,NA,NA
+1358,obarStrategiesMediaReform2016,203,5,Strategies for Media Reform: International Perspectives,NA,NA,NA,NA,NA,NA
+1362,patelLawEconomicsIndia2016,204,5,Law and Economics in India: Understanding and Practice,NA,NA,NA,NA,NA,NA
+1371,ramaswamyReconceptualisingParkinsonIllness2016,205,5,Reconceptualising Parkinson's from Illness to Wellness: Advancing Physiotherapy Practice through Action Research,NA,NA,NA,NA,NA,NA
+1375,rodrigoDevelopmentEbusinessCapability2016,206,5,Development of an E-business Capability Maturity Model for Construction Organisations,NA,NA,NA,NA,NA,NA
+1384,scherlingPracticalRiskManagement2016,207,5,Practical Risk Management for the CIO,NA,NA,NA,NA,NA,NA
+1392,skyriusBusinessInformationNeeds2016,208,5,Business Information: Needs and Satisfaction,NA,NA,NA,NA,NA,NA
+1394,soniOrganizationalRestructuring2016,209,5,Organizational Restructuring,NA,NA,NA,NA,NA,NA
+1395,sowdersFactorsInfluencingAdoption2016,210,5,"Factors Influencing the Adoption of Intelligence, Surveillance, and Reconnaissance Technology by Collection Managers",NA,NA,NA,NA,NA,NA
+1401,storyImpactSupplyChain2016,211,5,Impact of Supply Chain Technology Response Capability on Firm Performance and Supply Chain Technology Performance,NA,NA,NA,NA,NA,NA
+1402,suterEcologicalRiskAssessment2016,212,5,Ecological Risk Assessment: Second Edition,NA,NA,NA,NA,NA,NA
+1404,targowskiInformingCivilization2016,213,5,Informing and Civilization,NA,NA,NA,NA,NA,NA
+1406,tisdaleArchitectingCybersecurityManagement2016,214,5,"Architecting a Cybersecurity Management Framework: Navigating and Traversing Complexity, Ambiguity, and Agility",NA,NA,NA,NA,NA,NA
+1408,trimCyberSecurityCulture2016,215,5,Cyber Security Culture: Counteracting Cyber Threats through Organizational Learning and Training,NA,NA,NA,NA,NA,NA
+1410,vaduvaIntegrityBusinessPanorama2016,216,5,Integrity in the Business Panorama: Models of European Best-Practices,NA,NA,NA,NA,NA,NA
+1412,ventreInformationWarfare2016,217,5,Information Warfare,NA,NA,NA,NA,NA,NA
+1414,viswanathanBottomUpEnterprise2016,218,5,Bottom-up Enterprise,NA,NA,NA,NA,NA,NA
+1723,alfirevicAssessmentCosteffectiveness2016,219,5,Assessment of Cost-Effectiveness,NA,NA,NA,NA,NA,NA
+1733,bhattacharyaEconomicEvaluation2016,220,5,Economic Evaluation,NA,NA,NA,NA,NA,NA
+1748,chanUsingRadiofrequencyIdentification2016,221,5,Using Radiofrequency Identification (RFID) Technologies to Improve Decision-Making in Apparel Supply Chains,NA,NA,NA,NA,NA,NA
+1761,cottonTradingUncertaintyInvestigation2016,222,5,Trading under Uncertainty: An Investigation of the Australia Emissions Market,NA,NA,NA,NA,NA,NA
+1766,cullumServiceUserProvider2016,223,5,Service User and Provider Perspectives (Workstream 2),NA,NA,NA,NA,NA,NA
+1787,frantzenEnvironmentalRiskManagement2016,224,5,Environmental Risk Management,NA,NA,NA,NA,NA,NA
+1790,glazenerModelling2016,225,5,Modelling,NA,NA,NA,NA,NA,NA
+1805,hoffmanREALKnowledgeJames2016,226,5,REAL Knowledge and the James Webb Space Telescope: Success and Failure Coexisting in NASA,NA,NA,NA,NA,NA,NA
+1812,knightExtendingUsesObservational2016,227,5,Extending the Uses of Observational Data on Severe Maternal Morbidity: Economic Evaluation of Second-Line Managements for Postpartum Haemorrhage,NA,NA,NA,NA,NA,NA
+1820,leckyHITSNSStreamEconomic2016,228,5,HITS-NS Stream B: Economic Evaluation of Management Pathways for Adult Patients with Stable Suspected Significant Head Injury,NA,NA,NA,NA,NA,NA
+1859,revillEconomicEvaluationHealth2016,229,5,Economic Evaluation of Health Care Programmes and Interventions: Applications to Low-and Middle-Income Countries,NA,NA,NA,NA,NA,NA
+1867,sahaSystemicEnterpriseArchitecture2016,230,5,Systemic Enterprise Architecture as Future: Tackling Complexity in Governments in the Cusp of Change,NA,NA,NA,NA,NA,NA
+1887,steinMethodsPathologyHealth2016,231,5,Methods: Pathology and Health Economic Study,NA,NA,NA,NA,NA,NA
+1910,watkissAssessingClimateresilientDevelopment2016,232,5,Assessing Climate-Resilient Development Options,NA,NA,NA,NA,NA,NA
+1917,wordsworthHealthEconomicPerspectives2016,233,5,Health Economic Perspectives of Genomics,NA,NA,NA,NA,NA,NA
+1004,berangerMedicalInformationSystems2015,234,5,Medical Information Systems Ethics,NA,NA,NA,NA,NA,NA
+1006,bhardwajRoleSocialMedia2015,235,5,Role of Social Media in the Selection of Postsecondary Educational Institution,NA,NA,NA,NA,NA,NA
+1015,briscoeBIMArchitectureInformation2015,236,5,Beyond BIM: Architecture Information Modeling,NA,NA,NA,NA,NA,NA
+1025,chenUnityScienceEconomics2015,237,5,The Unity of Science and Economics,NA,NA,NA,NA,NA,NA
+1043,desaullesInformation20New2015,238,5,"Information 2.0: New Models of Information Production, Distribution and Consumption",NA,NA,NA,NA,NA,NA
+1044,devineAssessmentNurseFacultys2015,239,5,Assessment of Nurse Faculty's Acceptance and Intent to Use Social Media Using the Unified Theory of Acceptance and Use of Technology 2 Model,NA,NA,NA,NA,NA,NA
+1049,edlinCostEffectivenessModelling2015,240,5,Cost Effectiveness Modelling for Health Technology Assessment: A Practical Course,NA,NA,NA,NA,NA,NA
+1057,fangThreeEssaysInnovation2015,241,5,"Three Essays on Innovation: Optimal Licensing Strategies, New Variety Adoption, and Consumer Preference in a Peer Network",NA,NA,NA,NA,NA,NA
+1065,fragoulakisEconomicEvaluationGenomic2015,242,5,Economic Evaluation in Genomic Medicine,NA,NA,NA,NA,NA,NA
+1070,ghoshAnalyzingImpactBuilding2015,243,5,Analyzing the Impact of Building Information Modeling (BIM) on Labor Productivity in Retrofit Construction: Case Study at a Semiconductor Manufacturing Facility,NA,NA,NA,NA,NA,NA
+1075,gullikssonPervasiveDesign2015,244,5,Pervasive Design,NA,NA,NA,NA,NA,NA
+1080,heCosteffectivenessFrameworkEvaluate2015,245,5,A Cost-Effectiveness Framework to Evaluate a Predictive Companion Diagnostics of Selecting Men with High Risk Localized Prostate Cancer for Neoadjuvant or Adjuvant Chemotherapy in the US,NA,NA,NA,NA,NA,NA
+1084,herrmannEngineeringDecisionMaking2015,246,5,Engineering Decision Making and Risk Management,NA,NA,NA,NA,NA,NA
+1091,hunterStrategicUtilizationInformation2015,247,5,Strategic Utilization of Information Systems in Small Business,NA,NA,NA,NA,NA,NA
+1093,jacksonFosteringInnovationCommunity2015,248,5,Fostering Innovation in Community and Institutional Corrections: Identifying High-Priority Technology and Other Needs for the US Corrections Sector,NA,NA,NA,NA,NA,NA
+1095,jaffrayWorldCongressMedical2015,249,5,"World Congress on Medical Physics and Biomedical Engineering, June 7-12, 2015, Toronto, Canada",NA,NA,NA,NA,NA,NA
+1098,johnsonDecisionScienceHousing2015,250,5,Decision Science for Housing and Community Development: Localized and Evidence-Based Responses to Distressed Housing and Blighted Communities,NA,NA,NA,NA,NA,NA
+1108,kangasDecisionSupportForest2015,251,6,Decision Support for Forest Management,NA,NA,NA,NA,NA,NA
+1112,khanDesignAnalysisClinical2015,252,6,Design \& Analysis of Clinical Trials for Economic Evaluation \& Reimbursement: An Applied Approach Using SAS \& STATA,NA,NA,NA,NA,NA,NA
+1119,kunasekaranProceedingsInternationalConference2015,253,6,"Proceedings of the International Conference on eBusiness, eCommerce, eManagement, eLearning and eGovernance 2015: IC5e 2015, London",NA,NA,NA,NA,NA,NA
+1144,monteNetworkAttacksExploitation2015,254,6,Network Attacks and Exploitation: A Framework,NA,NA,NA,NA,NA,NA
+1156,pandeyInteractionPerceivedValue2015,255,6,Interaction between the Perceived Value and Perceived Role of Information Technology (IT) in Development of the It Strategy of a Financial Firm,NA,NA,NA,NA,NA,NA
+1163,pirnerUnknownEngineScience2015,256,6,The Unknown as an Engine for Science: An Essay on the Definite and the Indefinite,NA,NA,NA,NA,NA,NA
+1165,podofilliniSafetyReliabilityComplex2015,257,6,Safety and Reliability of Complex Engineered Systems: ESREL 2015,NA,NA,NA,NA,NA,NA
+1180,sharmaManagementInformationSystem2015,258,6,Management Information System,NA,NA,NA,NA,NA,NA
+1183,shiRenminChineseLaw2015,259,6,"Renmin Chinese Law Review: Selected Papers of the Jurist, Volum",NA,NA,NA,NA,NA,NA
+1191,sloatExaminingValidityState2015,260,6,"Examining the Validity of a State Policy-Directed Framework for Evaluating Teacher Instructional Quality: Informing Policy, Impacting Practice",NA,NA,NA,NA,NA,NA
+1192,sofroniouInformationTechnologyManagement2015,261,6,Information Technology and Management,NA,NA,NA,NA,NA,NA
+1193,sorianoExaminationHowNurse2015,262,6,An Examination of How Nurse Managers Access Information for Nurse-Sensitive Quality Measures,NA,NA,NA,NA,NA,NA
+1195,stricklandDataScienceAnalytics2015,263,6,Data Science and Analytics for Ordinary People,NA,NA,NA,NA,NA,NA
+1202,torresProtectingMaritimeDomain2015,264,6,Protecting the Maritime Domain through Interorganizational Information Sharing,NA,NA,NA,NA,NA,NA
+1217,wilsonMasteringProjectTime2015,265,6,"Mastering Project Time Management, Cost Control, and Quality Management: Proven Methods for Controlling the Three Elements That Define Project Deliverables",NA,NA,NA,NA,NA,NA
+1225,zikmundEssentialsMarketingResearch2015,266,6,Essentials of Marketing Research,NA,NA,NA,NA,NA,NA
+1722,al-taiePresentJourneyCritical2015,267,6,A Past to Present Journey: A Critical Analysis of the Chief Information Officer Role,NA,NA,NA,NA,NA,NA
+1756,claxtonTranslatingMortalityEffects2015,268,6,Translating Mortality Effects into Life-Years and Quality-Adjusted Life-Years,NA,NA,NA,NA,NA,NA
+1794,hallbergFewFinalThoughts2015,269,6,A Few Final Thoughts,NA,NA,NA,NA,NA,NA
+1850,payneEconomicEvaluationsComplex2015,270,6,Economic Evaluations of Complex Interventions,NA,NA,NA,NA,NA,NA
+1861,robertsElectronicParticipation2015,271,6,Electronic Participation,NA,NA,NA,NA,NA,NA
+1918,wrightEconomicEvaluationParenting2015,272,6,Economic Evaluation of Parenting Interventions for Severe Attachment Problems,NA,NA,NA,NA,NA,NA
+990,antonyDataFusionSupport2015,273,6,Data Fusion Support to Activity-Based Intelligence,NA,NA,NA,NA,NA,NA
+991,askariRiskSharingFinance2015,274,6,Risk Sharing in Finance: The Islamic Finance Alternative,NA,NA,NA,NA,NA,NA
+993,ayataEmpiricalInvestigationPerceived2015,275,6,An Empirical Investigation of Perceived Benefits and Challenges of Global Cargo Real-Time Visibility Technologies,NA,NA,NA,NA,NA,NA
+994,baarsFoundationsInformationSecurity2015,276,6,Foundations of Information Security Based on ISO27001 and ISO27002,NA,NA,NA,NA,NA,NA
+995,babinExploringMarketingResearch2015,277,6,Exploring Marketing Research,NA,NA,NA,NA,NA,NA
+997,barkerPatientandFamilycenteredCare2015,278,6,Patient-and Family-Centered Care and Its Influence on Healthcare at the University of Michigan Health System,NA,NA,NA,NA,NA,NA
+1017,bruceVisualPerceptionPhysiology2014,279,6,"Visual Perception: Physiology, Psychology and Ecology",NA,NA,NA,NA,NA,NA
+1003,belkinStrategicICTPlanning2013,280,6,Strategic ICT Planning in Pathology,NA,NA,NA,NA,NA,NA
+1010,blythInformationAssuranceSurviving2013,281,6,Information Assurance: Surviving in the Information Environment,NA,NA,NA,NA,NA,NA
+1019,bryckEnergyEfficiencyPolicy2013,282,6,Energy Efficiency Policy in Arizona Public Participation and Expert Consultation in the Policy Implementation Process,NA,NA,NA,NA,NA,NA
+1021,campbellDecisionmakingAmplificationUncertainty2013,283,6,Decision-Making Amplification under Uncertainty: An Exploratory Study of Behavioral Similarity and Intelligent Decision Support Systems,NA,NA,NA,NA,NA,NA
+1022,caronManagingContinuumCertainty2013,284,6,"Managing the Continuum: Certainty, Uncertainty, Unpredictability in Large Engineering Projects",NA,NA,NA,NA,NA,NA
+1026,ciprianoOptimalInformationCollection2013,285,6,Optimal Information Collection for Dynamic Health Care Policy,NA,NA,NA,NA,NA,NA
+1029,coatesBIMImplementationStrategy2013,286,6,BIM Implementation Strategy Framework for Small Architectural Practices,NA,NA,NA,NA,NA,NA
+1030,cohenBusinessIntelligenceEffectiveness2013,287,6,Business Intelligence: The Effectiveness of Strategic Intelligence and Its Impact on the Performance of Organizations,NA,NA,NA,NA,NA,NA
+1037,councilPerformanceMetricsGlobal2013,288,6,Performance Metrics for the Global Nuclear Detection Architecture: Abbreviated Version,NA,NA,NA,NA,NA,NA
+1046,doswellFoundationsBusinessInformation2013,289,6,Foundations of Business Information Systems,NA,NA,NA,NA,NA,NA
+1047,draskovicKnowledgekeystoneModernEconomy2013,290,6,Knowledge-Keystone of the Modern Economy,NA,NA,NA,NA,NA,NA
+1055,erlandsonMeasurementEvaluation2013,291,6,Measurement and Evaluation,NA,NA,NA,NA,NA,NA
+1056,fadenOptimizingFirmPerformance2013,292,6,Optimizing Firm Performance: Alignment of Operational Success Drivers on the Basis of Empirical Data,NA,NA,NA,NA,NA,NA
+1061,featherInformationSocietyStudy2013,293,6,The Information Society: A Study of Continuity and Change,NA,NA,NA,NA,NA,NA
+1067,garlandTechnologyForecastingTF2013,294,6,"Technology Forecasting (TF) Using Hybrid Tech Mining, TRIZ TF for Research and Development Planning: Forecast for Nonwovens Air Filtration Media",NA,NA,NA,NA,NA,NA
+1068,gasparskiPraxiologicalStudiesPolish2013,295,6,Praxiological Studies: Polish Contributions to the Science of Efficient Action,NA,NA,NA,NA,NA,NA
+1074,guimaraesResearch2013,296,6,Research,NA,NA,NA,NA,NA,NA
+1077,haffnerDigitalDivisionsCalifornias2013,297,6,Digital Divisions: California's Broadband Consortia and the Inequities of 21 St Century Telecommunications,NA,NA,NA,NA,NA,NA
+1082,heltenEnvironment21stCentury2013,298,6,Environment in the 21st Century and New Development Patterns,NA,NA,NA,NA,NA,NA
+1105,kahnClimatopolisHowOur2013,299,6,Climatopolis: How Our Cities Will Thrive in the Hotter Future,NA,NA,NA,NA,NA,NA
+1114,kleinDecisionanalyticIntelligentSystems2013,300,6,Decision-Analytic Intelligent Systems: Automated Explanation and Knowledge Acquisition,NA,NA,NA,NA,NA,NA
+1124,lescaWeakSignalsStrategic2013,301,7,Weak Signals for Strategic Intelligence: Anticipation Tool for Managers,NA,NA,NA,NA,NA,NA
+1126,liEssaysEconomicsCorporate2013,302,7,Essays in Economics and Corporate Finance,NA,NA,NA,NA,NA,NA
+1127,liuOptimizingPatientTreatment2013,303,7,Optimizing Patient Treatment Decisions in an Era of Rapid Technological Advances: Models and Insights,NA,NA,NA,NA,NA,NA
+1128,loaderCybercrimeLawEnforcement2013,304,7,"Cybercrime: Law Enforcement, Security and Surveillance in the Information Age",NA,NA,NA,NA,NA,NA
+1130,lorenziOrganizationalAspectsHealth2013,305,7,Organizational Aspects of Health Informatics: Managing Technological Change,NA,NA,NA,NA,NA,NA
+1135,marschakStrategyRDStudies2013,306,7,Strategy for R\&D: Studies in the Microeconomics of Development,NA,NA,NA,NA,NA,NA
+1147,morrisReconstructingProjectManagement2013,307,7,Reconstructing Project Management,NA,NA,NA,NA,NA,NA
+1158,parsonsCaseStudyFailure2013,308,7,A Case Study on the Failure of Management Controls around Expected Benefit Development,NA,NA,NA,NA,NA,NA
+1160,penfoldChangeManagementInformation2013,309,7,Change Management for Information Services,NA,NA,NA,NA,NA,NA
+1176,sagarWhoGuardsGuardianssecrecy2013,310,7,Who Guards the Guardians-Secrecy in Government,NA,NA,NA,NA,NA,NA
+1181,sheikhImplementingAnalyticsBlueprint2013,311,7,"Implementing Analytics: A Blueprint for Design, Development, and Adoption",NA,NA,NA,NA,NA,NA
+1188,singhUncertaintyFrameworkHydrologic2013,312,7,An Uncertainty Framework for Hydrologic Projections in Gauged and Ungauged Basins under Non-Stationary Climate Conditions,NA,NA,NA,NA,NA,NA
+1190,skowronRoughSetsIntelligent2013,313,7,Rough Sets and Intelligent Systems - Professor Zdzis\l aw Pawlak in Memoriam: Volume 1,NA,NA,NA,NA,NA,NA
+1205,vermesanInternetThingsConverging2013,314,7,Internet of Things: Converging Technologies for Smart Environments and Integrated Ecosystems,NA,NA,NA,NA,NA,NA
+1206,vilasiHistoryMi6Intelligence2013,315,7,The History of Mi6: The Intelligence and Espionage Agency of the British Government,NA,NA,NA,NA,NA,NA
+1738,bridgesRiskManagementContaminated2013,316,7,Risk Management for Contaminated Sediments,NA,NA,NA,NA,NA,NA
+1773,deshpandeProtocol2013,317,7,Protocol,NA,NA,NA,NA,NA,NA
+1796,hanafizadehPerusingEreadinessDigital2013,318,7,Perusing E-Readiness and Digital Divide: From a Critical View,NA,NA,NA,NA,NA,NA
+1799,hannoufCosteffectivenessAnalysisUsing2013,319,7,Cost-Effectiveness Analysis Using Registry and Administrative Data,NA,NA,NA,NA,NA,NA
+1814,kuntzDecisionSimulationModeling2013,320,7,Decision and Simulation Modeling alongside Systematic Reviews,NA,NA,NA,NA,NA,NA
+1815,kuntzExcludedStudies2013,321,7,Excluded Studies,NA,NA,NA,NA,NA,NA
+1816,kuntzUseModelingSystematic2013,322,7,Use of Modeling in Systematic Reviews: The EPC Perspective,NA,NA,NA,NA,NA,NA
+1817,kuntzVerbatimQuotesKey2013,323,7,Verbatim Quotes for Key Themes,NA,NA,NA,NA,NA,NA
+1827,liuAnatomicalLandmarkDetection2013,324,7,Anatomical Landmark Detection,NA,NA,NA,NA,NA,NA
+1828,lordModellingAlgorithmPathways2013,325,7,Modelling Algorithm Pathways in Guidelines Study Protocol,NA,NA,NA,NA,NA,NA
+1833,meadowsCosteffectiveness2013,326,7,Cost-Effectiveness,NA,NA,NA,NA,NA,NA
+1837,mioMaterialityAssuranceBuilding2013,327,7,Materiality and Assurance: Building the Link,NA,NA,NA,NA,NA,NA
+1845,nordhausIntegratedEconomicClimate2013,328,7,Integrated Economic and Climate Modeling,NA,NA,NA,NA,NA,NA
+1852,postmaPharmacoeconomicsPharmacogeneticsContext2013,329,7,Pharmacoeconomics of Pharmacogenetics within the Context of General Health Technology Assessments,NA,NA,NA,NA,NA,NA
+986,ahamedNextGenerationKnowledge2013,330,7,Next Generation Knowledge Machines: Design and Architecture,NA,NA,NA,NA,NA,NA
+987,aleksanderDecisionIntelligence2013,331,7,Decision and Intelligence,NA,NA,NA,NA,NA,NA
+996,barConfidentialityIntegrityCrowdsourcing2013,332,7,Confidentiality and Integrity in Crowdsourcing Systems,NA,NA,NA,NA,NA,NA
+1741,burrEconomicEvaluation2012,333,7,Economic Evaluation,NA,NA,NA,NA,NA,NA
+1844,nikolaidisReverseLogisticsQualitymanagement2012,334,7,Reverse Logistics and Qualitymanagement Issues: State-of-the-Art,NA,NA,NA,NA,NA,NA
+1847,palfreyDevelopmentsEconomicEvaluation2012,335,7,Developments in Economic Evaluation,NA,NA,NA,NA,NA,NA
+650,badkeTeachingResearchProcesses2012,336,7,Teaching Research Processes: The Faculty Role in the Development of Skilled Student Researchers,NA,NA,NA,NA,NA,NA
+652,balmerSecrecyScienceHistorical2012,337,7,Secrecy and Science: A Historical Sociology of Biological and Chemical Warfare,NA,NA,NA,NA,NA,NA
+658,barringtonMachinesThatUnderstand2012,338,7,Machines That Understand Music,NA,NA,NA,NA,NA,NA
+672,blackmonIncentiveRegulationRegulation2012,339,7,Incentive Regulation and the Regulation of Incentives,NA,NA,NA,NA,NA,NA
+674,boardEarthScienceApplications2012,340,7,Earth Science and Applications from Space: A Midterm Assessment of NASA's Implementation of the Decadal Survey,NA,NA,NA,NA,NA,NA
+679,bouchlaghemCollaborativeWorkingConstruction2012,341,7,Collaborative Working in Construction,NA,NA,NA,NA,NA,NA
+686,bruceUnderstandingDecisionmakingProcesses2012,342,7,Understanding Decision-Making Processes in Airline Operations Control,NA,NA,NA,NA,NA,NA
+687,bullAdvancedManufacturingEnterprise2012,343,7,Advanced Manufacturing and Enterprise Engineering,NA,NA,NA,NA,NA,NA
+697,chewKnowledgeDrivenService2012,344,7,Knowledge Driven Service Innovation and Management: IT Strategies for Business Alignment and Value Creation: IT Strategies for Business Alignment and Value Creation,NA,NA,NA,NA,NA,NA
+702,clementsMedicalGeneticsCasebook2012,345,7,Medical Genetics Casebook: A Clinical Introduction to Medical Ethics Systems Theory,NA,NA,NA,NA,NA,NA
+706,cookeStatisticsScienceFoundations2012,346,7,"Statistics in Science: The Foundations of Statistical Methods in Biology, Physics and Economics",NA,NA,NA,NA,NA,NA
+722,dimitrakopoulosGeostatisticsNextCentury2012,347,7,"Geostatistics for the next Century: An International Forum in Honour of Michel David's Contribution to Geostatistics, Montreal, 1993",NA,NA,NA,NA,NA,NA
+727,dwairyForagingTheoryApplied2012,348,7,Foraging Theory Applied to Medical Information Searching,NA,NA,NA,NA,NA,NA
+728,dwyerCommunicationBusinessProfessions2012,349,7,Communication for Business and the Professions: Strategie s and Skills,NA,NA,NA,NA,NA,NA
+730,elmasryTacticalWirelessCommunications2012,350,7,Tactical Wireless Communications and Networks: Design Concepts and Challenges,NA,NA,NA,NA,NA,NA
+735,fennellyHandbookLossPrevention2012,351,8,Handbook of Loss Prevention and Crime Prevention,NA,NA,NA,NA,NA,NA
+741,fladungScientificCommunicationEconomic2012,352,8,Scientific Communication: Economic Analysis of the Electronic Journal Market,NA,NA,NA,NA,NA,NA
+745,furmanClinicalPsychologyIndustry2012,353,8,Clinical Psychology in Industry: A Conceptual Model and Case Study,NA,NA,NA,NA,NA,NA
+766,heimelUnificationOMVsProject2012,354,8,Unification of OMV's Project Management Procedures: Analysis of an Applied Change Management Approach with Regard to Sources of Resistance and Potential Improvements,NA,NA,NA,NA,NA,NA
+787,jousmaGroundwaterContaminationUse2012,355,8,"Groundwater Contamination: Use of Models in Decision-Making: Proceedings of the International Conference on Groundwater Contamination: Use of Models in Decision-Making, Amsterdam, the Netherlands, 26--29 October 1987, Organized by the International Ground Water Modeling Center (IGWMC), Indianapolis---Delft",NA,NA,NA,NA,NA,NA
+789,kallioinenBondsTradeEconomic2012,356,8,The Bonds of Trade: Economic Institutions in Pre-Modern Northern Europe,NA,NA,NA,NA,NA,NA
+791,katsioloudesGlobalStrategicPlanning2012,357,8,Global Strategic Planning,NA,NA,NA,NA,NA,NA
+794,kennedyCrimeTerrorismRisk2012,358,8,Crime and Terrorism Risk: Studies in Criminology and Criminal Justice,NA,NA,NA,NA,NA,NA
+802,kmetzMappingWorkflowsManaging2012,359,8,Mapping Workflows and Managing Knowledge: Capturing Formal andTacit Knowledge to ImprovePerformance,NA,NA,NA,NA,NA,NA
+812,landGravestonesGoogleImpact2012,360,8,From Gravestones to Google: The Impact of Internet Adoption on Genealogists' Information and Communication Behaviors,NA,NA,NA,NA,NA,NA
+813,lapiedraalcamiIntroductionManagementInformation2012,361,8,Introduction to Management Information Systems,NA,NA,NA,NA,NA,NA
+845,morabitoBusinessTechnologyOrganization2012,362,8,Business Technology Organization: Managing Digital Information Technology for Value Creation-the SIGMA Approach,NA,NA,NA,NA,NA,NA
+847,murrayPoliticsPatentLaw2012,363,8,A Politics of Patent Law: Crafting the Participatory Patent Bargain,NA,NA,NA,NA,NA,NA
+857,nicholsonMicroeconomicTheoryBasic2012,364,8,Microeconomic Theory: Basic Principles and Extensions,NA,NA,NA,NA,NA,NA
+863,oliverFoundationsAssumedBusiness2012,365,8,Foundations of the Assumed Business Operations and Strategy Body of Knowledge (BOSBOK): An Outline of Shareable Knowledge,NA,NA,NA,NA,NA,NA
+869,paquetImplementingCiscoIOS2012,366,8,Implementing Cisco IOS Network Security (IINS 640-554) Foundation Learning Guide: Imp Cisco IOS Netw Sec F \_c2,NA,NA,NA,NA,NA,NA
+887,pscheidtAppropriateInformationSystem2012,367,8,Appropriate Information System Development: A Methodology for Sustainable Cross-Cultural Information System Production and Use,NA,NA,NA,NA,NA,NA
+909,schmidbauerOpportunityRecognitionProcess2012,368,8,The Opportunity Recognition Process of Serial Social Entrepreneurs,NA,NA,NA,NA,NA,NA
+911,sebastian-colemanMeasuringDataQuality2012,369,8,Measuring Data Quality for Ongoing Improvement: A Data Quality Assessment Framework,NA,NA,NA,NA,NA,NA
+920,shermanSupplyChainTransformation2012,370,8,Supply Chain Transformation: Practical Roadmap to Best Practice Results,NA,NA,NA,NA,NA,NA
+921,shinerFreedomCommercialExpression2012,371,8,Freedom of Commercial Expression,NA,NA,NA,NA,NA,NA
+927,snorgrassPublicInterestPornography2012,372,8,"The Public Interest, Pornography, \& the Fcc Leadership Dynamic",NA,NA,NA,NA,NA,NA
+939,suStudyEndUsers2012,373,8,A Study of End Users' Perceived Usefulness of and Satisfaction with Enterprise Resource Planning Systems in Higher Education,NA,NA,NA,NA,NA,NA
+960,vanreenenKnowledgeManagementExploratory2012,374,8,Knowledge Management: An Exploratory Overview,NA,NA,NA,NA,NA,NA
+962,vermeuleLawLimitsReason2012,375,8,Law and the Limits of Reason,NA,NA,NA,NA,NA,NA
+968,watersonFrameworkStrategicDeployment2012,376,8,A Framework for the Strategic Deployment of Business Intelligence Systems,NA,NA,NA,NA,NA,NA
+969,weberAnonymization2012,377,8,Anonymization,NA,NA,NA,NA,NA,NA
+974,whitemanNetworksInstitutionsIndividuals2012,378,8,"Networks, Institutions and Individuals: Interactive Effects on the Formation and Maintenance of Social Capital",NA,NA,NA,NA,NA,NA
+976,wickramasingheManagementAccountingChange2012,379,8,Management Accounting Change: Approaches and Perspectives,NA,NA,NA,NA,NA,NA
+981,yacobiUnconciousUnwantedHigh2012,380,8,Unconcious or Unwanted? High School Curriculum Priorities: Leadership Perspectives,NA,NA,NA,NA,NA,NA
+1926,zhouContractualMistakeMisrepresentation2011,381,8,Contractual Mistake and Misrepresentation,NA,NA,NA,NA,NA,NA
+649,babeMediaStructuresPower2011,382,8,"Media, Structures, and Power: The Robert E. Babe Collection",NA,NA,NA,NA,NA,NA
+655,barabbaDecisionLoom2011,383,8,Decision Loom,NA,NA,NA,NA,NA,NA
+663,belangerInformationSystemsBusiness2011,384,8,Information Systems for Business: An Experiential Approach,NA,NA,NA,NA,NA,NA
+703,coleNetworkSecurityBible2011,385,8,Network Security Bible,NA,NA,NA,NA,NA,NA
+708,councilModelingEconomicsGreenhouse2011,386,8,Modeling the Economics of Greenhouse Gas Mitigation: Summary of a Workshop,NA,NA,NA,NA,NA,NA
+714,davisMonsterBed2011,387,8,Monster under the Bed,NA,NA,NA,NA,NA,NA
+715,dayalMangingAcademicLibraries2011,388,8,Manging Academic Libraries,NA,NA,NA,NA,NA,NA
+725,dupreezSTTSThinkSmart2011,389,8,"STTS: Think Smart, Work Smarter: A Practical Guide to Solving Problems Faster, Making Better Decisions and Improving Your Effectiveness through Thinking Smarter",NA,NA,NA,NA,NA,NA
+734,feistelPhysicsSelforganizationEvolution2011,390,8,Physics of Self-Organization and Evolution,NA,NA,NA,NA,NA,NA
+760,guptaManagementInformationSystem2011,391,8,Management Information System,NA,NA,NA,NA,NA,NA
+767,hillAdultEducationHealth2011,392,8,"Adult Education for Health and Wellness: New Directions for Adult and Continuing Education, Number 130",NA,NA,NA,NA,NA,NA
+776,ilmanenExpectedReturnsInvestor2011,393,8,Expected Returns: An Investor's Guide to Harvesting Market Rewards,NA,NA,NA,NA,NA,NA
+788,kalbMultipleSclerosisQuestions2011,394,8,"Multiple Sclerosis: The Questions You Have, the Answers You Need",NA,NA,NA,NA,NA,NA
+828,lymanTrustworthyLeaderLeveraging2011,395,8,The Trustworthy Leader: Leveraging the Power of Trust to Transform Your Organization,NA,NA,NA,NA,NA,NA
+834,mauldinJustOneThing2011,396,8,Just One Thing: Twelve of the World's Best Investors Reveal the One Strategy You Can't Overlook,NA,NA,NA,NA,NA,NA
+840,merrillMeasuringImpactsFederal2011,397,8,Measuring the Impacts of Federal Investments in Research: A Workshop Summary,NA,NA,NA,NA,NA,NA
+841,millnerStrategicAmbiguityProxy2011,398,8,Strategic Ambiguity and Proxy Communication in Organizational Crises: The Peanut Corporation of America Case,NA,NA,NA,NA,NA,NA
+849,nagpalTextbookManagementInformation2011,399,8,Textbook on Management Information Systems,NA,NA,NA,NA,NA,NA
+907,sarraCorporateGovernanceGlobal2011a,400,8,Corporate Governance in Global Capital Markets,NA,NA,NA,NA,NA,NA
+919,shemwellEssaysBusinessInformation2011,401,9,Essays on Business and Information II,NA,NA,NA,NA,NA,NA
+937,sundarConceptualChallengesTheoretical2011,402,9,Conceptual Challenges and Theoretical Opportunities,NA,NA,NA,NA,NA,NA
+938,sundThe_Future_is_in_the_Post_volume_3pdf2011,403,9,The\_Future\_is\_in\_the\_Post\_volume\_3.Pdf,NA,NA,NA,NA,NA,NA
+944,tapieroRiskFinanceAsset2011,404,9,"Risk Finance and Asset Pricing: Value, Measurements, and Markets",NA,NA,NA,NA,NA,NA
+963,walkerUSPresidentsForeign2011,405,9,US Presidents and Foreign Policy Mistakes,NA,NA,NA,NA,NA,NA
+984,zhuMetadataManagementIBM2011,406,9,Metadata Management with IBM InfoSphere Information Server,NA,NA,NA,NA,NA,NA
+1873,scoonesFightingFluRisk2010,407,9,"Fighting the Flu: Risk, Uncertainty and Surveillance",NA,NA,NA,NA,NA,NA
+637,agarwalSupplyChainManagement2010,408,9,"Supply Chain Management: Strategy, Cases and Best Practices",NA,NA,NA,NA,NA,NA
+644,athanasiouKeyTopicsSurgical2010,409,9,Key Topics in Surgical Research and Methodology,NA,NA,NA,NA,NA,NA
+657,barnesNewFrameworkIT2010,410,9,A New Framework for IT Investment Decisions: A Practical Guide to Assessing the True Value of IT Projects in Business,NA,NA,NA,NA,NA,NA
+660,batchelderSocialSoftwareParticipants2010,411,9,Social Software: Participants' Experience Using Social Networking for Learning,NA,NA,NA,NA,NA,NA
+661,beauchampStandingPrinciplesCollected2010,412,9,Standing on Principles: Collected Essays,NA,NA,NA,NA,NA,NA
+662,beijerITArchitectureEssential2010,413,9,IT Architecture \DH Essential Practice for IT Business Solutions,NA,NA,NA,NA,NA,NA
+665,berwickConnectedHealthUsing2010,414,9,Connected for Health: Using Electronic Health Records to Transform Care Delivery,NA,NA,NA,NA,NA,NA
+692,canessaMscienceSensingComputing2010,415,9,"M-Science: Sensing, Computing and Dissemination",NA,NA,NA,NA,NA,NA
+709,councilReviewDepartmentHomeland2010,416,9,Review of the Department of Homeland Security's Approach to Risk Analysis,NA,NA,NA,NA,NA,NA
+716,deakinBattlespaceTechnologiesNetworkenabled2010,417,9,Battlespace Technologies: Network-Enabled Information Dominance,NA,NA,NA,NA,NA,NA
+723,dolguiSupplyChainEngineering2010,418,9,Supply Chain Engineering: Useful Methods and Techniques,NA,NA,NA,NA,NA,NA
+737,ferreiraAdministrativeManagement2010,419,9,Administrative Management,NA,NA,NA,NA,NA,NA
+744,friedmanPrivacySecurityDynamics2010,420,9,"Privacy, Security, and the Dynamics of Networked Information Sharing",NA,NA,NA,NA,NA,NA
+761,haberlingIndividualPurchasedHealthcare2010,421,9,Individual Purchased Healthcare Insurance: Potential Behaviors,NA,NA,NA,NA,NA,NA
+763,hartsliefPresidentialPublicParticipation2010,422,9,The Presidential Public Participation Programme (Imbizo) as Participatory Policy-Making,NA,NA,NA,NA,NA,NA
+773,hosseiniReinforcementLearningApproach2010,423,9,A Reinforcement Learning Approach to Dynamic Norm Generation,NA,NA,NA,NA,NA,NA
+779,jaegerInformationWorldsBehavior2010,424,9,"Information Worlds: Behavior, Technology, and Social Context in the Age of the Internet",NA,NA,NA,NA,NA,NA
+795,keScalabilityFindabilityDecentralized2010,425,9,Scalability of Findability: Decentralized Search and Retrieval in Large Information Networks,NA,NA,NA,NA,NA,NA
+808,krishnamacharyuluCasesRuralMarketing2010,426,9,Cases in Rural Marketing: An Integrated Approach,NA,NA,NA,NA,NA,NA
+809,kshetriGlobalCybercrimeIndustry2010,427,9,"The Global Cybercrime Industry: Economic, Institutional and Strategic Perspectives",NA,NA,NA,NA,NA,NA
+810,kumarBusinessInformationNeeds2010,428,9,Business Information Needs of the Indian Corporate Sector,NA,NA,NA,NA,NA,NA
+818,lewisJournalismInnovationEthic2010,429,9,Journalism Innovation and the Ethic of Participation: A Case Study of the Knight Foundation and Its News Challenge,NA,NA,NA,NA,NA,NA
+820,liebermanAccountingClimateChange2010,430,9,"Accounting for Climate Change: Uncertainty in Greenhouse Gas Inventories-Verification, Compliance, and Trading",NA,NA,NA,NA,NA,NA
+831,mansourovSystemAssuranceDetecting2010,431,9,System Assurance: Beyond Detecting Vulnerabilities,NA,NA,NA,NA,NA,NA
+833,marquezDynamicModellingSupply2010,432,9,"Dynamic Modelling for Supply Chain Management: Dealing with Front-End, Back-End and Integration Issues",NA,NA,NA,NA,NA,NA
+837,mcknightAgileLibrariansGuide2010,433,9,The Agile Librarian's Guide to Thriving in Any Institution,NA,NA,NA,NA,NA,NA
+858,nirmalyaManagementInformationSystems2010,434,9,Management Information Systems,NA,NA,NA,NA,NA,NA
+861,ohOptimalStoppingProblems2010,435,9,Optimal Stopping Problems in Operations Management,NA,NA,NA,NA,NA,NA
+862,oliphantInformationPracticesPeople2010,436,9,The Information Practices of People Living with Depression: Constructing Credibility and Authority,NA,NA,NA,NA,NA,NA
+872,patlakFoundationEvidencedrivenPractice2010,437,9,A Foundation for Evidence-Driven Practice: A Rapid Learning System for Cancer Care: Workshop Summary,NA,NA,NA,NA,NA,NA
+876,phadtareStrategicManagementConcepts2010,438,9,Strategic Management: Concepts and Cases,NA,NA,NA,NA,NA,NA
+880,podolnyStatusSignalsSociological2010,439,9,Status Signals: A Sociological Study of Market Competition,NA,NA,NA,NA,NA,NA
+881,poitrasValuationEquitySecurities2010,440,9,"Valuation of Equity Securities: History, Theory and Application",NA,NA,NA,NA,NA,NA
+886,prunckunHandbookScientificMethods2010,441,9,Handbook of Scientific Methods of Inquiry for Intelligence Analysis,NA,NA,NA,NA,NA,NA
+893,robertoDynamicsIndecisionFailure2010,442,9,The Dynamics of Indecision: A Failure of Leadership,NA,NA,NA,NA,NA,NA
+894,robinsonModelingDecisionMaking2010,443,9,Modeling Decision Making Related to Incident Delays during Hurricane Evacuations,NA,NA,NA,NA,NA,NA
+900,ryanDevelopmentModelHardware2010,444,9,Towards the Development of a Model for Hardware Standards in Information Technology Procurement: Factors for Consideration,NA,NA,NA,NA,NA,NA
+910,scoonesAvianInfluenzaScience2010,445,9,"Avian Influenza: Science, Policy and Politics",NA,NA,NA,NA,NA,NA
+912,serratCompendiumKnowledgeSolutions2010,446,9,Compendium of Knowledge Solutions,NA,NA,NA,NA,NA,NA
+916,shafferMultipleAccountBenefitcost2010,447,9,Multiple Account Benefit-Cost Analysis: A Practical Guide for the Systematic Evaluation of Project and Policy Alternatives,NA,NA,NA,NA,NA,NA
+933,stephensPlainLanguagePlain2010,448,9,Plain Language in Plain English,NA,NA,NA,NA,NA,NA
+936,sturmWeb20Health2010,449,9,Web 2.0 and the Health Care Market: Health Care in the Era of Social Media and the Modern Internet,NA,NA,NA,NA,NA,NA
+951,tiroleTheoryCorporateFinance2010,450,9,The Theory of Corporate Finance,NA,NA,NA,NA,NA,NA
+1841,mullinCorporateCrime2009,451,10,Corporate Crime,NA,NA,NA,NA,NA,NA
+269,arielInteractivityCognitionValue2009,452,10,"Interactivity, Cognition, and Value of Informationinteractive Information Exchanges in Online-Mediated Enviornments",NA,NA,NA,NA,NA,NA
+304,broughtonAssociationFoodborneQuinolonenonsusceptible2009,453,10,The Association between Foodborne Quinolone-Nonsusceptible Salmonella and Hospitalized Salmonellosis Cases in China,NA,NA,NA,NA,NA,NA
+307,burchQuantitativeAnalysisEffects2009,454,10,"A Quantitative Analysis of the Effects of Organizational, Leadership, and Membership Characteristics on Information Technology Adoption in Nonprofit Church-Based Organizations",NA,NA,NA,NA,NA,NA
+308,burnsDeadlyDecisionsHow2009,455,10,"Deadly Decisions: How False Knowledge Sank the Titanic, Blew up the Shuttle, and Led America into War",NA,NA,NA,NA,NA,NA
+314,cendrowskiEnterpriseRiskManagement2009,456,10,"Enterprise Risk Management and COSO: A Guide for Directors, Executives and Practitioners",NA,NA,NA,NA,NA,NA
+317,chewInformationTechnologyStrategy2009,457,10,Information Technology Strategy and Management: Best Practices,NA,NA,NA,NA,NA,NA
+322,colinoImprovingAccuracyOutlook2009,458,10,Improving the Accuracy of Outlook Price Forecasts: An Application to Livestock Markets,NA,NA,NA,NA,NA,NA
+333,councilSocioeconomicEffectsPublic2009,459,10,The Socioeconomic Effects of Public Sector Information on Digital Networks: Toward a Better Understanding of Different Access and Reuse Policies: Workshop Summary,NA,NA,NA,NA,NA,NA
+336,crossWorldDisastersReport2009,460,10,"World Disasters Report: Focus on Early Warning, Early Action. 2009",NA,NA,NA,NA,NA,NA
+345,davisEnsuringInformationAssets2009,461,10,Ensuring Information Assets Protection,NA,NA,NA,NA,NA,NA
+355,dudekCollaborativePlanningSupply2009,462,10,Collaborative Planning in Supply Chains: A Negotiation-Based Approach,NA,NA,NA,NA,NA,NA
+363,ephraimSurpriseAttackVictims2009,463,10,"Surprise Attack: The Victim's Perspective, with a New Preface",NA,NA,NA,NA,NA,NA
+376,fullerStudentEngagementGraduate2009,464,10,Student Engagement in Graduate Theological Education,NA,NA,NA,NA,NA,NA
+429,katsioloudesStrategicManagement2009,465,10,Strategic Management,NA,NA,NA,NA,NA,NA
+432,kelkarManagementInformationSystems2009,466,10,Management Information Systems: A Concise Study 2Nd Ed,NA,NA,NA,NA,NA,NA
+433,kellarInformationSystemsConcise2009,467,10,Information Systems: A Concise Study,NA,NA,NA,NA,NA,NA
+457,lewisiiiIdentifyingCriticalDimensions2009,468,10,Identifying Critical Dimensions That Shape the Business and Information Technology Alignment Process: A Case Study of a University,NA,NA,NA,NA,NA,NA
+470,malhotraHospitalManagementEvaluation2009,469,10,Hospital Management: An Evaluation,NA,NA,NA,NA,NA,NA
+476,maryanchykEconomicsInformationNew2009,470,10,The Economics of Information in the New Economy: A Study of DVD Rental Demand and the Value of the Netflix DVD Ratings System,NA,NA,NA,NA,NA,NA
+477,massonLegalStrategiesHow2009,471,10,Legal Strategies: How Corporations Use Law to Improve Performance,NA,NA,NA,NA,NA,NA
+491,mestrovicDispersionMeaningFading2009,472,10,Dispersion of Meaning: The Fading out of the Doctrinaire World?,NA,NA,NA,NA,NA,NA
+503,morrisonEnvironmentalInformationSystems2009,473,10,Environmental Information Systems: A Challenge to Meet Corporate Environmental Strategy in the South African Mining Industry,NA,NA,NA,NA,NA,NA
+507,muller-langerCreatingRandDIncentives2009,474,10,"Creating RandD Incentives for Medicines for Neglected Diseases: An Economic Analysis of Parallel Imports, Patents, and Alternative Mechanisms to Stimulate Pharmaceutical Research",NA,NA,NA,NA,NA,NA
+521,organizationRiskCharacterizationMicrobiological2009,475,10,Risk Characterization of Microbiological Hazards in Food: Guidelines,NA,NA,NA,NA,NA,NA
+528,perryCIMAOfficialLearning2009,476,10,CIMA Official Learning System Enterprise Operations,NA,NA,NA,NA,NA,NA
+533,pietersCancerPatienttoCancer2009,477,10,From `Cancer Patient'to `Cancer Survivor': Older Breast Cancer Survivors in Transition,NA,NA,NA,NA,NA,NA
+535,ploofReadThisFirst2009,478,10,Read This First: The Executive's Guide to New Media-from Blogs to Social Networks,NA,NA,NA,NA,NA,NA
+539,rasmusListeningFutureWhy2009,479,10,Listening to the Future: Why It's Everybody's Business,NA,NA,NA,NA,NA,NA
+541,reddyMarketingResearch2009,480,10,Marketing Research,NA,NA,NA,NA,NA,NA
+548,richmanEssaysPrivateOrdering2009,481,10,"Essays in Private Ordering: Mechanisms, Efficiencies, and the Law",NA,NA,NA,NA,NA,NA
+571,shepherdOilFieldProduction2009,482,10,Oil Field Production Geology: AAPG Memoir 91,NA,NA,NA,NA,NA,NA
+587,steynUseCorporateBusiness2009,483,10,The Use of Corporate Business Incubators in the Knowledge Economy,NA,NA,NA,NA,NA,NA
+594,tennantTeachingLearningResearch2009,484,10,"Teaching, Learning and Research in Higher Education: A Critical Approach",NA,NA,NA,NA,NA,NA
+595,thaliVirtopsyApproach3D2009,485,10,The Virtopsy Approach: 3D Optical and Radiological Scanning and Reconstruction in Forensic Medicine,NA,NA,NA,NA,NA,NA
+604,tysonSocialMarketingEnvironmental2009,486,10,Social Marketing Environmental Issues,NA,NA,NA,NA,NA,NA
+609,vangrinsvenImprovingOperationalRisk2009,487,10,Improving Operational Risk Management,NA,NA,NA,NA,NA,NA
+611,vermaBusinessProcessManagement2009,488,10,Business Process Management: Profiting from Process,NA,NA,NA,NA,NA,NA
+617,watkinsSistersHopeLooking2009,489,10,"Sisters of Hope, Looking Back, Stepping Forward: The Educational Experiences of African-American Women",NA,NA,NA,NA,NA,NA
+625,wizemannSystemsResearchEvaluation2009,490,10,Systems for Research and Evaluation for Translating Genome-Based Discoveries for Health: Workshop Summary,NA,NA,NA,NA,NA,NA
+1728,bellaEverybodysTalkingMe2008,491,10,`Everybody's Talking at Me': Situating the Client in the Info (r) Mediary Work of the Health Professions,NA,NA,NA,NA,NA,NA
+1734,birolUsingEconomicValuation2008,492,10,"Using Economic Valuation Techniques to Inform Water Resources Management in the Southern European, Mediterranean and Developing Countries: A Survey and Critical Appraisal of Available Techniques",NA,NA,NA,NA,NA,NA
+1735,bolisaniUnderstandingKnowledgeTransfer2008,493,10,Understanding Knowledge Transfer on the Net: Useful Lessons from the Knowledge Economy,NA,NA,NA,NA,NA,NA
+1746,carpendaleEvaluatingInformationVisualizations2008,494,10,Evaluating Information Visualizations,NA,NA,NA,NA,NA,NA
+1755,claesFacingLimitsLaw2008,495,10,Facing the Limits of the Law (Conclusion),NA,NA,NA,NA,NA,NA
+1759,cookNewGlobalDemand2008,496,10,A New Global Demand for Digital Soil Information,NA,NA,NA,NA,NA,NA
+1769,dawesIntroductionDigitalGovernment2008,497,10,Introduction to Digital Government Research in Public Policy and Management,NA,NA,NA,NA,NA,NA
+1778,epsteinMeasuringPerformanceIT2008,498,10,Measuring Performance of IT Investments: Implementing the IT Contribution Model,NA,NA,NA,NA,NA,NA
+1780,espino-rodriguezWhatTypeOutsourcing2008,499,10,What Type of Outsourcing Relationship Should Hotels Maintain? A Model Based on Internal and Relational Strategic Value,NA,NA,NA,NA,NA,NA
+1792,gunasekaranInformationTechnologySystems2008,500,10,Information Technology and Systems Justification,NA,NA,NA,NA,NA,NA
+1853,powellOptimalLearning2008,501,11,Optimal Learning,NA,NA,NA,NA,NA,NA
+1877,shinnickRoleInformationDecision2008,502,11,The Role of Information in Decision Making,NA,NA,NA,NA,NA,NA
+1886,stahlCurrentFutureState2008,503,11,Current and Future State of ICT Deployment and Utilization in Healthcare: An Analysis of Cross-Cultural Ethical Issues,NA,NA,NA,NA,NA,NA
+275,badenhorst-weissBusinessManagementContemporary2008,504,11,Business Management: A Contemporary Approach,NA,NA,NA,NA,NA,NA
+298,boardmanCostBenefitAnalysis2008,505,11,Cost Benefit Analysis,NA,NA,NA,NA,NA,NA
+301,bouwmanMobileServiceInnovation2008,506,11,Mobile Service Innovation and Business Models,NA,NA,NA,NA,NA,NA
+309,bursteinHandbookDecisionSupport2008,507,11,Handbook on Decision Support Systems 2: Variations,NA,NA,NA,NA,NA,NA
+312,camarinha-matosCollaborativeNetworksReference2008,508,11,Collaborative Networks: Reference Modeling,NA,NA,NA,NA,NA,NA
+325,councilAssessingResearchDevelopment2008,509,11,Assessing the Research and Development Plan for the next Generation Air Transportation System: Summary of a Workshop,NA,NA,NA,NA,NA,NA
+329,councilEvaluationMultifunctionPhased2008,510,11,Evaluation of the Multifunction Phased Array Radar Planning Process,NA,NA,NA,NA,NA,NA
+334,councilSurveyingVictimsOptions2008,511,11,Surveying Victims: Options for Conducting the National Crime Victimization Survey,NA,NA,NA,NA,NA,NA
+338,croyAreWeWilling2008,512,11,Are We Willing to Take That Risk?: 10 Questions Every Executive Should Ask about Business Continuity,NA,NA,NA,NA,NA,NA
+341,cumbieRoleInformationTechnology2008,513,11,The Role of Information Technology in Effective Recovery and Aiding Sustainability of Coastal Regions after a Disaster,NA,NA,NA,NA,NA,NA
+343,curtisBusinessInformationSystems2008,514,11,"Business Information Systems: Analysis, Design and Practice",NA,NA,NA,NA,NA,NA
+344,daleyExploringRelationshipSupply2008,515,11,"Exploring the Relationship between Supply Network Configuration, Inter-Organizational Information Sharing and Performance",NA,NA,NA,NA,NA,NA
+347,debonsInformationScience1012008,516,11,Information Science 101,NA,NA,NA,NA,NA,NA
+360,elenBolognaEuropeanResearchintensive2008,517,11,Bologna in European Research-Intensive Universities: Implications for Bachelor and Master Programs,NA,NA,NA,NA,NA,NA
+377,gajosAutomaticallyGeneratingPersonalized2008,518,11,Automatically Generating Personalized User Interfaces,NA,NA,NA,NA,NA,NA
+379,ghoshThreeEssaysEnvironmental2008,519,11,Three Essays on Environmental Decision Making under Uncertainty,NA,NA,NA,NA,NA,NA
+389,guptaManagementInformationSystem2008,520,11,Management Information System,NA,NA,NA,NA,NA,NA
+396,hawleyUnderstandingUnfoldingChange2008,521,11,Understanding Unfolding Change and the Value of Strategic Unification in Recent USU Information Technology Functional Realignment,NA,NA,NA,NA,NA,NA
+404,honeInformationSecurityPolicyan2008,522,11,The Information Security Policy-an Important Information Security Management Control,NA,NA,NA,NA,NA,NA
+408,hunsingerTortureMoralIssue2008,523,11,"Torture Is a Moral Issue: Christians, Jews, Muslims, and People of Conscience Speak Out",NA,NA,NA,NA,NA,NA
+411,iraniEvaluatingInformationSystems2008,524,11,Evaluating Information Systems: Public and Private Sector,NA,NA,NA,NA,NA,NA
+414,janakiramanDecisionSupportSystems2008,525,11,Decision Support Systems,NA,NA,NA,NA,NA,NA
+420,jovicicSupportingSelfmanagementPatients2008,526,11,Supporting Self-Management in Patients with Congestive Heart Failure,NA,NA,NA,NA,NA,NA
+423,jungStudyElectronicCommerce2008,527,11,A Study of Electronic Commerce and Tourism: E-commerce System Evaluation and Consumer Behaviour in the E-business Environment,NA,NA,NA,NA,NA,NA
+424,jurneyHowNonprofessionalInvestors2008,528,11,How Do Nonprofessional Investors Understand and Use Relevance and Reliability of Financial Information?,NA,NA,NA,NA,NA,NA
+426,kangasDecisionSupportForest2008,529,11,Decision Support for Forest Management,NA,NA,NA,NA,NA,NA
+430,katzanFoundationsServiceScience2008,530,11,Foundations of Service Science: A Pragmatic Approach,NA,NA,NA,NA,NA,NA
+431,katzanManagersGuideService2008,531,11,A Manager's Guide to Service Science,NA,NA,NA,NA,NA,NA
+449,kukkonenKokonaismalliPienhiukkastenPaastojen2008,532,11,"Kokonaismalli Pienhiukkasten P\a\ast\ojen, Levi\amisen Ja Riskin Arviointiin-KOPRA",NA,NA,NA,NA,NA,NA
+464,lucasInformationTechnologyStrategic2008,533,11,Information Technology: Strategic Decision Making for Managers,NA,NA,NA,NA,NA,NA
+474,martikainenApplicationDecisionanalyticModelling2008,534,11,Application of Decision-Analytic Modelling in Health Economic Evaluations (P\a\at\osanalyyttisten Mallien Soveltaminen Terveystaloustieteellisess\a Arviointitutkimuksessa),NA,NA,NA,NA,NA,NA
+480,maUncertaintyManagementRemanufacturing2008,535,11,Uncertainty Management in Remanufacturing,NA,NA,NA,NA,NA,NA
+488,mcwilliamCreativeWorkforceHow2008,536,11,Creative Workforce: How to Launch Young People into High-Flying Futures,NA,NA,NA,NA,NA,NA
+497,mitchellComprehensiveApproachCapacity2008,537,11,Comprehensive Approach Capacity Building: Implementing the Effects Based Approach to Military Operations,NA,NA,NA,NA,NA,NA
+498,mitchellUseSimulationDevelopment2008,538,11,The Use of Simulation in the Development of Future Leaders: An Approach for Canadian Forces Health Services 2020,NA,NA,NA,NA,NA,NA
+513,nicksonITProcurementHandbook2008,539,11,IT Procurement Handbook for SMEs,NA,NA,NA,NA,NA,NA
+522,palaSelectiveExposureInformation2008,540,11,Selective Exposure to Information in the Context of Excalation of Commitment,NA,NA,NA,NA,NA,NA
+525,paoliniInvestorRelationsCorporate2008,541,11,Investor Relations and Corporate Reporting: An Empirical Analysis of 10-DAX Companies,NA,NA,NA,NA,NA,NA
+530,petersonNetworkedGenerationYouths2008,542,11,"Networked Generation Youth's Information Seeking Process: An Examination of Cognitive, Affective, and Physical Information Seeking Behaviors and Problem Solving Techniques",NA,NA,NA,NA,NA,NA
+531,philibertAdaptingStrategiesHighreliability2008,543,11,Adapting Strategies from High-Reliability Organizations to Improve Patient Hand-Offs in Teaching Hospitals,NA,NA,NA,NA,NA,NA
+554,salaPhysicianMisconductPublic2008,544,11,Physician Misconduct and Public Disclosure Practices at the Medical Board of California,NA,NA,NA,NA,NA,NA
+564,schonTaxCorporateGovernance2008,545,11,Tax and Corporate Governance,NA,NA,NA,NA,NA,NA
+577,singhIndividualOrganizationalConsequences2008,546,11,Individual and Organizational Consequences and Threats of Utilizing Wireless Technology in a Work Setting,NA,NA,NA,NA,NA,NA
+597,thomasAdministrativeProfessionalsRole2008,547,11,"Administrative Professional's Role in the Processing, Retrieval, Dissemination and Repackaging of Information in the Networked Enterprise",NA,NA,NA,NA,NA,NA
+598,traufferUnderstandingDiscernment212008,548,11,Towards an Understanding of Discernment: A 21 St-Century Model of Decision-Making,NA,NA,NA,NA,NA,NA
+606,vandekarDesigningMobileService2008,549,11,Designing Mobile Service Systems-Revised Second Edition,NA,NA,NA,NA,NA,NA
+607,vanevenhovenTaxonomiesEnvironmentalUncertainty2008,550,11,"Taxonomies of Environmental Uncertainty Sources Perceived by Executives in the United States, Taiwan and Mexico",NA,NA,NA,NA,NA,NA
+614,voseRiskAnalysisQuantitative2008,551,12,Risk Analysis: A Quantitative Guide,NA,NA,NA,NA,NA,NA
+618,watsonDataManagementDatabases2008,552,12,"Data Management, Databases and Organizations",NA,NA,NA,NA,NA,NA
+619,webbStrategicInformationManagement2008,553,12,Strategic Information Management: A Practitioner's Guide,NA,NA,NA,NA,NA,NA
+629,wrightProfessionalDisappointmentDecisions2008,554,12,Professional Disappointment in Decisions of Change: A Study of US Managers,NA,NA,NA,NA,NA,NA
+631,zhangEvaluationEparticipation2008,555,12,Evaluation of E-Participation,NA,NA,NA,NA,NA,NA
+632,zhuAgentBasedModeling2008,556,12,Agent Based Modeling for Supply Chain Management: Examining the Impact of Information Sharing,NA,NA,NA,NA,NA,NA
+1758,coleBestPracticestandardsRegulatory2007,557,12,`Best Practice'Standards for Regulatory Benefit--Cost Analysis,NA,NA,NA,NA,NA,NA
+1770,debruinAdolescentsThinkingRisks2007,558,12,Adolescents' Thinking about the Risks of Sexual Behaviors,NA,NA,NA,NA,NA,NA
+1784,fellerMethodsAssessingScience2007,559,12,Methods of Assessing Science,NA,NA,NA,NA,NA,NA
+1818,laoSecurityRiskManagement2007,560,12,Security Risk Management Strategy of Financial Services Institutions,NA,NA,NA,NA,NA,NA
+1892,tangIntelligentagentsupportedEnterpriseInformation2007,561,12,Intelligent-Agent-Supported Enterprise Information Portal,NA,NA,NA,NA,NA,NA
+256,akpanStrategicAlignmentBusiness2007,562,12,Strategic Alignment: The Business Imperative for Leading Organizations,NA,NA,NA,NA,NA,NA
+266,aokiConclusionWhitherJapans2007,563,12,Conclusion: Whither Japan's Corporate Governance?',NA,NA,NA,NA,NA,NA
+274,backCosteffectivenessSamplingContaminated2007,564,12,On the Cost-Effectiveness of Sampling Contaminated Soil: Comparison of Two Models,NA,NA,NA,NA,NA,NA
+287,bennetKnowledgeMobilizationSocial2007,565,12,Knowledge Mobilization in the Social Sciences and Humanities,NA,NA,NA,NA,NA,NA
+293,bier15ProbabilisticRisk2007,566,12,15 Probabilistic Risk Analysis for Engineered Systems,NA,NA,NA,NA,NA,NA
+328,councilEnhancingProductivityGrowth2007,567,12,Enhancing Productivity Growth in the Information Age: Measuring and Sustaining the New Economy,NA,NA,NA,NA,NA,NA
+332,councilNewDirectionsUnderstanding2007,568,12,New Directions for Understanding Systemic Risk: A Report on a Conference Cosponsored by the Federal Reserve Bank of New York and the National Academy of Sciences,NA,NA,NA,NA,NA,NA
+353,dorociakAlignmentBusinessInformation2007,569,12,The Alignment between Business and Information System Strategies in Small Banks: An Analysis of Performance Impact,NA,NA,NA,NA,NA,NA
+354,doveEmergencyManagementInformation2007,570,12,Emergency Management Information Systems: Application of an Intranet Portal for Disaster Training and Response. An Examination of Emerging Technologies in a Local Emergency Operations Center,NA,NA,NA,NA,NA,NA
+364,ericksonKnowledgeManagement2007,571,12,Knowledge Management,NA,NA,NA,NA,NA,NA
+369,fenichelManyRolesModeling2007,572,12,The Many Roles for Modeling in Ecosystem Science and Management,NA,NA,NA,NA,NA,NA
+387,grimseyPublicPrivatePartnerships2007,573,12,Public Private Partnerships: The Worldwide Revolution in Infrastructure Provision and Project Finance,NA,NA,NA,NA,NA,NA
+388,grossman-vermaasRegulatingAccessControl2007,574,12,Regulating Access to and Control of Dangerous Pathogens: Implications for the Pharmaceutical Industry,NA,NA,NA,NA,NA,NA
+395,hansenDemandSupplyInternational2007,575,12,The Demand and Supply of International Accounting Standards: Empirical Evidence from Lobbying of the IASB,NA,NA,NA,NA,NA,NA
+398,helaakoskiAdoptingAgentTechnology2007,576,12,Adopting Agent Technology in Information Sharing and Networking,NA,NA,NA,NA,NA,NA
+401,higginsSrMargaretCarney2007,577,12,"Sr. Margaret Carney, OSF: The First Fulltime Woman President of Saint Bonaventure University. A Case Study of Franciscan Leadership in Higher Education",NA,NA,NA,NA,NA,NA
+403,hjort-af-ornasTurningHydropowerSocial2007,578,12,Turning Hydropower Social: Where Global Sustainability Conventions Matter,NA,NA,NA,NA,NA,NA
+413,jaisSuccessfulUseInformation2007,579,12,The Successful Use of Information in Multinational Companies,NA,NA,NA,NA,NA,NA
+421,judiciaryMcCarranfergusonActAntitrust2007,580,12,"The McCarran-ferguson Act and Antitrust Immunity: Good for Consumers?: Hearing before the Committee on the Judiciary, United States Senate, One Hundred Tenth Congress, First Session, March 7, 2007",NA,NA,NA,NA,NA,NA
+422,jungPublicDisclosureQuality2007,581,12,Public Disclosure of Quality Information in HMO Markets,NA,NA,NA,NA,NA,NA
+425,kalbachDesigningWebNavigation2007,582,12,Designing Web Navigation: Optimizing the User Experience,NA,NA,NA,NA,NA,NA
+438,kockInformationSystemsAction2007,583,12,Information Systems Action Research: An Applied View of Emerging Concepts and Methods,NA,NA,NA,NA,NA,NA
+439,kockSystemsAnalysisDesign2007,584,12,Systems Analysis \& Design Fundamentals: A Business Process Redesign Approach,NA,NA,NA,NA,NA,NA
+444,kolsakerManagerialismAcademicProfessionalism2007,585,12,Managerialism and Academic Professionalism in English Universities,NA,NA,NA,NA,NA,NA
+448,krutzCISSPCAPPREP2007,586,12,THE CISSP AND CAP PREP GUIDE: PLATINUM ED (with CD),NA,NA,NA,NA,NA,NA
+453,larsonOperationsResearchCenter2007,587,12,The Operations Research Center at MIT,NA,NA,NA,NA,NA,NA
+465,mackGlobalInfectiousDisease2007,588,12,Global Infectious Disease Surveillance and Detection: Assessing the Challenges\^a\textbackslash neg Finding Solutions: Workshop Summary,NA,NA,NA,NA,NA,NA
+468,maierKnowledgeManagementSystems2007,589,12,Knowledge Management Systems: Information and Communication Technologies for Knowledge Management,NA,NA,NA,NA,NA,NA
+469,maleckiDigitalEconomyBusiness2007,590,12,"The Digital Economy: Business Organization, Production Processes and Regional Developments",NA,NA,NA,NA,NA,NA
+471,marcinkoDictionaryHealthInformation2007,591,12,Dictionary of Health Information Technology and Security,NA,NA,NA,NA,NA,NA
+485,mcginnisLearningHealthcareSystem2007,592,12,The Learning Healthcare System: Workshop Summary,NA,NA,NA,NA,NA,NA
+492,metzClimateChange20072007,593,12,Climate Change 2007 Mitigation of Climate Change,NA,NA,NA,NA,NA,NA
+509,nahlInformationEmotionEmergent2007,594,12,Information and Emotion: The Emergent Affective Paradigm in Information Behavior Research and Theory,NA,NA,NA,NA,NA,NA
+510,napToxicityTesting21st2007,595,12,Toxicity Testing in the 21st Century: A Vision and a Strategy,NA,NA,NA,NA,NA,NA
+514,nishimuraFifthDimensionParallel2007,596,12,The Fifth Dimension: Parallel Thinking and Velocity Squared,NA,NA,NA,NA,NA,NA
+515,novakBerekNovaksGynecology2007,597,12,Berek \& Novak's Gynecology,NA,NA,NA,NA,NA,NA
+516,nrcEarthScienceApplications2007,598,12,Earth Science and Applications from Space: National Imperatives for the next Decade and Beyond,NA,NA,NA,NA,NA,NA
+536,popeSynthesisingQualitativeQuantitative2007,599,12,Synthesising Qualitative and Quantitative Health Evidence: A Guide to Methods: A Guide to Methods,NA,NA,NA,NA,NA,NA
+550,rousePeopleOrganizationsExplorations2007,600,12,People and Organizations: Explorations of Human-Centered Design,NA,NA,NA,NA,NA,NA
+552,rozemeijerFrameworksITManagement2007,601,13,Frameworks for IT Management,NA,NA,NA,NA,NA,NA
+562,schindlerRumorsFinancialMarkets2007,602,13,Rumors in Financial Markets: Insights into Behavioral Finance,NA,NA,NA,NA,NA,NA
+565,schusterGlobalRFIDValue2007,603,13,Global RFID: The Value of the EPCglobal Network for Supply Chain Management,NA,NA,NA,NA,NA,NA
+567,shachter10ModelBuilding2007,604,13,10 Model Building with Belief Networks and Influence Diagrams,NA,NA,NA,NA,NA,NA
+572,shiEssaysApplicationsInformation2007,605,13,Essays on Applications of Information Economics,NA,NA,NA,NA,NA,NA
+574,siddiquiTeachingHomeScience2007,606,13,Teaching of Home Science,NA,NA,NA,NA,NA,NA
+578,smithInformationEfficiencyMarkets2007,607,13,Information Efficiency in Markets for State Contingent Claims: A Study of British Horse Race Betting,NA,NA,NA,NA,NA,NA
+583,smockOndemandSupplyManagement2007,608,13,"On-Demand Supply Management: World Class Strategies, Practices, and Technology",NA,NA,NA,NA,NA,NA
+585,stahljrValuationEcologicalResources2007,609,13,Valuation of Ecological Resources: Integration of Ecology and Socioeconomics in Environmental Decision Making,NA,NA,NA,NA,NA,NA
+589,suvarierolMythNationalityStudy2007,610,13,Beyond the Myth of Nationality: A Study of the Networks of European Commission Officials,NA,NA,NA,NA,NA,NA
+599,tsaiDeterminantsConsumerConfidence2007,611,13,Determinants of Consumer Confidence: Am I Sure What I Want as a Consumer?,NA,NA,NA,NA,NA,NA
+603,turnerClinicianReadinessTransition2007,612,13,Clinician Readiness for Transition to a Fully Integrated Electronic Health Care Delivery System,NA,NA,NA,NA,NA,NA
+605,vanbrunschotRiskBalanceSecurity2007,613,13,Risk Balance and Security,NA,NA,NA,NA,NA,NA
+610,vanrooijOpenSourceSoftware2007,614,13,Open Source Software in Higher Education: Freedom at What Price?,NA,NA,NA,NA,NA,NA
+612,videiraIntegratedEvaluationSustainable2007,615,13,Integrated Evaluation for Sustainable River Basin Governance,NA,NA,NA,NA,NA,NA
+622,wickramasingheValueRelevanceEnterprise2007,616,13,The Value Relevance of Enterprise Resource Planning Information,NA,NA,NA,NA,NA,NA
+1774,dhillonClinicalInformationSystem2006,617,13,The Clinical Information System: A Case of Misleading Design Decisions,NA,NA,NA,NA,NA,NA
+1885,ssemaluuluSystemDynamicsTool2006,618,13,A System Dynamics Tool for IT Investments,NA,NA,NA,NA,NA,NA
+248,abdolrasulniaEnvironmentalEffectsElectronic2006,619,13,Environmental Effects on Electronic Health Record Adoption by Physicians,NA,NA,NA,NA,NA,NA
+249,abellCompetingKnowledgeInformation2006,620,13,Competing with Knowledge: The Information Professional in the Knowledge Management Age,NA,NA,NA,NA,NA,NA
+255,ahlawatManagingITPersonnel2006,621,13,Managing IT Personnel: In Corporate Environment,NA,NA,NA,NA,NA,NA
+265,andreouExploratoryStudyIdentify2006,622,13,An Exploratory Study to Identify Operational Knowledge Assets from Intangible Value Drivers in the High Tech Sector,NA,NA,NA,NA,NA,NA
+267,applegateCorporateInformationStrategy2006,623,13,Corporate Information Strategy and Management,NA,NA,NA,NA,NA,NA
+268,arayaTellNotTell2006,624,13,To Tell or Not to Tell? Determinants of Environmental Disclosure and Reporting in Corporate Latin America,NA,NA,NA,NA,NA,NA
+285,ben-shohamInformationMonopolisticPricing2006,625,13,Information and Monopolistic Pricing,NA,NA,NA,NA,NA,NA
+289,bgEndogenousSocialInteractions2006,626,13,Endogenous Social Interactions,NA,NA,NA,NA,NA,NA
+300,boseEconomicsGlobalWarming2006,627,13,On the Economics of Global Warming with Threshold Effects,NA,NA,NA,NA,NA,NA
+310,burtonAssessingImpactInformation2006,628,13,Assessing the Impact of Information Structure and Availability in Surveillance Processes,NA,NA,NA,NA,NA,NA
+326,councilCLEANERNSFsEnvironmental2006,629,13,CLEANER and NSF's Environmental Observatories,NA,NA,NA,NA,NA,NA
+327,councilCompletingForecastCharacterizing2006,630,13,Completing the Forecast: Characterizing and Communicating Uncertainty for Better Decisions Using Weather and Climate Forecasts,NA,NA,NA,NA,NA,NA
+330,councilImprovedSeismicMonitoringimproved2006,631,13,Improved Seismic Monitoring-Improved Decision-Making: Assessing the Value of Reduced Uncertainty,NA,NA,NA,NA,NA,NA
+331,councilLinkingKnowledgeAction2006,632,13,Linking Knowledge with Action for Sustainable Development: The Role of Program Management: Summary of a Workshop,NA,NA,NA,NA,NA,NA
+335,coxjrQuantitativeHealthRisk2006,633,13,Quantitative Health Risk Analysis Methods: Modeling the Human Health Impacts of Antibiotics Used in Food Animals,NA,NA,NA,NA,NA,NA
+340,culpepperRaceEquityPattern2006,634,13,"Race, Equity, and the Pattern of Opportunity",NA,NA,NA,NA,NA,NA
+342,curryManagingInformationSystems2006,635,13,Managing Information \& Systems: The Business Perspective,NA,NA,NA,NA,NA,NA
+350,donnellanSnapshotSchoolInformation2006,636,13,A Snapshot of School Information Support Systems in Nassau and Suffolk Counties of New York State: To What Degree Are Information Support Systems in Place in These School Districts?,NA,NA,NA,NA,NA,NA
+352,donohueGoodEnoughRelease2006,637,13,``Good Enough'' to Release: A Probabilistic Assessment Methodology for Computer-Based Systems,NA,NA,NA,NA,NA,NA
+362,eliotEffectGuidedInquirybased2006,638,13,The Effect of Guided Inquiry-Based Instruction in Secondary Science for Students with Learning Disabilities,NA,NA,NA,NA,NA,NA
+374,fredholmCapitalMarketsDeveloping2006,639,13,"Capital Markets in Developing Countries: A Model for Capital Market Diagnostics, with a Field Study Implementation in Georgia",NA,NA,NA,NA,NA,NA
+375,fuEffectsFinancialInformation2006,640,13,Effects of Financial Information Transparency on Investor Behavior in Taiwan Stock Market,NA,NA,NA,NA,NA,NA
+381,goddenAgriculturalResourcePolicy2006,641,13,Agricultural and Resource Policy: Principles and Practice,NA,NA,NA,NA,NA,NA
+384,gonzalezTransactionCostsApproach2006,642,13,A Transaction Costs Approach to Community Participatory Development: Orthodox Theory vs Reality in Traditional Communities in Mexico,NA,NA,NA,NA,NA,NA
+393,halePerformanceConsultantsFieldbook2006,643,13,The Performance Consultant's Fieldbook: Tools and Techniques for Improving Organizations and People,NA,NA,NA,NA,NA,NA
+397,hayes-rothHyperbeingsHowIntelligent2006,644,13,Hyper-Beings: How Intelligent Organizations Attain Supremacy through Information Superiority,NA,NA,NA,NA,NA,NA
+410,inghamTheoryPracticeEconomic2006,645,13,Theory and Practice of Economic Analysis of Adaptation,NA,NA,NA,NA,NA,NA
+436,khosrow-pourCasesDatabaseTechnologies2006,646,13,Cases on Database Technologies and Applications,NA,NA,NA,NA,NA,NA
+446,krejcarekTechnologyDecisionMaking2006,647,13,Technology Decision Making and the Intersection with Organizational Learning Constructs in Independent Schools,NA,NA,NA,NA,NA,NA
+451,labiosaProbabilisticDecisionAnalytical2006,648,13,A Probabilistic Decision Analytical Approach for Watershed Planning: A Mercury Total Maximum Daily Load Case Study,NA,NA,NA,NA,NA,NA
+456,lewisEffectsInformationSharing2006,649,13,"The Effects of Information Sharing, Organizational Capability and Relationship Characteristics on Outsourcing Performance in the Supply Chain: An Empirical Study",NA,NA,NA,NA,NA,NA
+462,loenenDevelopingGeographicInformation2006,650,13,Developing Geographic Information Infrastructures: The Role of Information Policies,NA,NA,NA,NA,NA,NA
+472,markDevelopmentAnticipatingDecision2006,651,14,Development of an Anticipating Decision Making System Using Evolution and Learning,NA,NA,NA,NA,NA,NA
+475,martinezDecisionMakingPath2006,652,14,Decision Making through Path Diagrams,NA,NA,NA,NA,NA,NA
+482,mcaveyUntanglingITParadox2006,653,14,Untangling the IT Paradox: Using Grounded Theory to Develop a Management Model for Information Technology,NA,NA,NA,NA,NA,NA
+499,moghadamImpactAutomationEfficiency2006,654,14,The Impact of Automation on the Efficiency and Cost Effectiveness of the Quayside and Container Yard Cranes and the Selection Decision for the Yard Operating Systems,NA,NA,NA,NA,NA,NA
+518,ojarantaBINotBI2006,655,14,"To BI or Not to BI, That Is the Question... Corporate Libraries and Business Intelligence Relevance for LIS Professionals?",NA,NA,NA,NA,NA,NA
+519,olascoagaDynamicStrategicAlignment2006,656,14,Dynamic Strategic Alignment: An Integrated Method,NA,NA,NA,NA,NA,NA
+527,payneEnergyConsumptionBehavior2006,657,14,Energy Consumption Behavior in the Commercial Sector: An Ethnographic Analysis of Utility Bill Information and Customer Comprehension in the Workplace,NA,NA,NA,NA,NA,NA
+534,pijpersInformationUsageBehavior2006,658,14,Information Usage Behavior,NA,NA,NA,NA,NA,NA
+545,reynoldsiiiAdolescentsParentsPerceptions2006,659,14,Adolescents' and Parents' Perceptions of Risk and Research Participation,NA,NA,NA,NA,NA,NA
+546,ricciEnvironmentalHealthRisk2006,660,14,Environmental and Health Risk Assessment and Management: Principles and Practices,NA,NA,NA,NA,NA,NA
+551,royEgovernmentCanadaTransformation2006,661,14,E-Government in Canada: Transformation for the Digital Age,NA,NA,NA,NA,NA,NA
+555,salgadoEssaysAppliedMicroeconomics2006,662,14,Essays in Applied Microeconomics and Econometrics,NA,NA,NA,NA,NA,NA
+563,schnellnhuberAvoidingDangerousClimate2006,663,14,Avoiding Dangerous Climate Change,NA,NA,NA,NA,NA,NA
+570,shengIntricatenessSimplificationInterorganizational2006,664,14,Intricateness versus Simplification of Interorganizational Data Exchange and Their Implications on the Operational Uncertainty of Supply Chains,NA,NA,NA,NA,NA,NA
+620,wegarAdoptiveFamiliesDiverse2006,665,14,Adoptive Families in a Diverse Society,NA,NA,NA,NA,NA,NA
+621,weissValueMoneyDefining2006,666,14,Value for Money: Defining and Measuring'value'in MoD's Acquisition Policy of Obtaining Best Value for Money,NA,NA,NA,NA,NA,NA
+624,willanStatisticalAnalysisCosteffectiveness2006,667,14,Statistical Analysis of Cost-Effectiveness Data,NA,NA,NA,NA,NA,NA
+172,auDevelopmentEndUser2005,668,14,Development of an End User Information System Satisfaction Model,NA,NA,NA,NA,NA,NA
+173,bailyPurchasingPrinciplesManagement2005,669,14,Purchasing Principles and Management,NA,NA,NA,NA,NA,NA
+174,baronRationalityIntelligence2005,670,14,Rationality and Intelligence,NA,NA,NA,NA,NA,NA
+1750,choiCollaborativeDecisionMaking2005,671,14,Collaborative Decision Making,NA,NA,NA,NA,NA,NA
+1786,fleischmannReverseLogisticsCapturing2005,672,14,Reverse Logistics---Capturing Value in the Extended Supply Chain,NA,NA,NA,NA,NA,NA
+179,blanchardDigitalChallengeLibraries2005,673,14,The Digital Challenge for Libraries: Understanding the Culture and Technology of Total Information,NA,NA,NA,NA,NA,NA
+180,boettcheriiiPresidentialRiskBehavior2005,674,14,Presidential Risk Behavior in Foreign Policy: Prudence or Peril?,NA,NA,NA,NA,NA,NA
+1802,hechingProductPricingEbusiness2005,675,14,Product Pricing in the E-Business Era,NA,NA,NA,NA,NA,NA
+181,brachaMultipleSelvesEndogenous2005,676,14,Multiple Selves and Endogenous Beliefs,NA,NA,NA,NA,NA,NA
+1823,lenihanRealigningGovernanceEgovernment2005,677,14,Realigning Governance: From e-Government to e-Democracy,NA,NA,NA,NA,NA,NA
+184,carmichaelPensionPowerUnions2005,678,14,"Pension Power: Unions, Pension Funds, and Social Investment in Canada",NA,NA,NA,NA,NA,NA
+186,chantrasaDecisionmakingApproachesInformation2005,679,14,Decision-Making Approaches for Information Sharing in a Supply Chain,NA,NA,NA,NA,NA,NA
+187,chenMultiscaleForecastingMethod2005,680,14,A Multiscale Forecasting Method for Power Plant Fleet Management,NA,NA,NA,NA,NA,NA
+188,choiDigitalizationTelevisionJapan2005,681,14,"Digitalization of Television in Japan: State, Economy, and Discourse",NA,NA,NA,NA,NA,NA
+189,corpsCommandControlMarine2005,682,14,Command and Control (Marine Corps Doctrinal Publication 6),NA,NA,NA,NA,NA,NA
+192,fleetwoodRefiningTheoreticalModels2005,683,14,"Refining Theoretical Models of Visual Sampling in Supervisory Control Tasks: Examining the Influence of Alarm Frequency,* Effort, Value, and Salience",NA,NA,NA,NA,NA,NA
+194,fox-rushbyEconomicEvaluation2005,684,14,Economic Evaluation,NA,NA,NA,NA,NA,NA
+196,gaoInformationSharingTrust2005,685,14,"Information Sharing, Trust in Automation, and Cooperation for Multi-Operator Multi-Automation Systems",NA,NA,NA,NA,NA,NA
+197,ghoshManagementControlSystems2005,686,14,Management Control Systems,NA,NA,NA,NA,NA,NA
+198,graffyNextGenerationChallenges2005,687,14,Beyond the next Generation: Challenges for the Future of United States Environmental Policy,NA,NA,NA,NA,NA,NA
+202,helgesenWebInclusionArchitecture2005,688,14,The Web of Inclusion: Architecture for Building Great Organizations,NA,NA,NA,NA,NA,NA
+203,hoComprehensiveModelAssessing2005,689,14,A Comprehensive Model for Assessing Information Value: Toward a Theory for Valuing Information Technology Investment,NA,NA,NA,NA,NA,NA
+205,ibroschevaHostileImaginationWork2005,690,14,Hostile Imagination at Work: American Opinion Makers' Perceptions of the Media Role in Stereotypes of Russians and Eastern Europeans,NA,NA,NA,NA,NA,NA
+206,johnstonAnalyticCultureUnited2005,691,14,Analytic Culture in the United States Intelligence Community: An Ethnographic Study,NA,NA,NA,NA,NA,NA
+211,leeThreeEssaysCapital2005,692,14,Three Essays in Capital Markets Research,NA,NA,NA,NA,NA,NA
+218,mcmahonPolicyAssessmentMedical2005,693,14,Policy Assessment of Medical Imaging Utilization: Methods and Applications,NA,NA,NA,NA,NA,NA
+221,proctorEssentialsMarketingResearch2005,694,14,Essentials of Marketing Research,NA,NA,NA,NA,NA,NA
+222,ramanKnowledgeManagementEmergency2005,695,14,Knowledge Management for Emergency Preparedness: An Action Research Study,NA,NA,NA,NA,NA,NA
+225,rosalesRelationshipEmotionalIntelligence2005,696,14,The Relationship between Emotional Intelligence and Communication Styles in Middle School Teachers,NA,NA,NA,NA,NA,NA
+228,schermerOptimizingHealthCare2005,697,14,Optimizing Health Care for Patients with COPD or Asthma in Dutch General Practice,NA,NA,NA,NA,NA,NA
+230,schwallDynamicIntegrationProbabilistic2005,698,14,Dynamic Integration of Probabilistic Information for Diagnostics and Decisions,NA,NA,NA,NA,NA,NA
+232,shajahanMarketingResearchConcepts2005,699,14,Marketing Research: Concepts \& Practices in India,NA,NA,NA,NA,NA,NA
+233,shimadaPotentialBenefitsEmerging2005,700,14,Potential Benefits and Emerging Challenges of B2B E-Procurement Systems in a Supply Chain,NA,NA,NA,NA,NA,NA
+234,slomanCausalModelsHow2005,701,15,Causal Models: How People Think about the World and Its Alternatives,NA,NA,NA,NA,NA,NA
+245,yanInvestigatingEuropeanAttitudes2005,702,15,Investigating European Attitudes towards Biotech Foods,NA,NA,NA,NA,NA,NA
+213,linkovComparativeRiskAssessment2004,703,15,Comparative Risk Assessment and Environmental Decision Making,NA,NA,NA,NA,NA,NA
+240,trouttVerticalDensityRepresentation2004,704,15,Vertical Density Representation and Its Applications,NA,NA,NA,NA,NA,NA
+185,carrollHCIModelsTheories2003,705,15,"HCI Models, Theories, and Frameworks: Toward a Multidisciplinary Science",NA,NA,NA,NA,NA,NA
+102,mathewsPrincipalsDatadrivenDecisionmaking2002,706,15,Principals and Data-Driven Decision-Making,NA,NA,NA,NA,NA,NA
+105,mirelReshapingTechnicalCommunication2002,707,15,Reshaping Technical Communication: New Directions and Challenges for the 21st Century,NA,NA,NA,NA,NA,NA
+107,morehouseSpatialDecisionSupport2002,708,15,A Spatial Decision Support System for Environmentally Sustainable Communities,NA,NA,NA,NA,NA,NA
+108,morganMeasuringWelfareEffects2002,709,15,Measuring the Welfare Effects of Information Conveyance: A Contingent Behavior Application of Seafood Consumption and Pfiesteria Piscicida,NA,NA,NA,NA,NA,NA
+111,murphyAchievingBusinessValue2002,710,15,Achieving Business Value from Technology: A Practical Guide for Today's Executive,NA,NA,NA,NA,NA,NA
+116,ottoUnderstandingMisbehaviorBrand2002,711,15,Understanding the Misbehavior of Brand Strategies: A Dynamic Modeling Approach,NA,NA,NA,NA,NA,NA
+12,andersonEffectsIndividualsSocial2002,712,15,"The Effects of Individuals' Social Network Characteristics and Information Processing Characteristics on Their Sensemaking of Complex, Ambiguous Issues",NA,NA,NA,NA,NA,NA
+121,pinterMakingGlobalIntegrated2002,713,15,Making Global Integrated Environmental Assessment and Reporting Matter,NA,NA,NA,NA,NA,NA
+124,powellDefinitionHighlevelDecisions2002,714,15,A Definition of High-Level Decisions in the Engineering of Systems,NA,NA,NA,NA,NA,NA
+130,rappoldiiiExtensibleSoftwareAgents2002,715,15,Extensible Software Agents: Improving the Development of Extensible Software,NA,NA,NA,NA,NA,NA
+133,riahi-belkaouiBehavioralManagementAccounting2002,716,15,Behavioral Management Accounting,NA,NA,NA,NA,NA,NA
+135,rubinPrivacyCommercialUse2002,717,15,Privacy and the Commercial Use of Personal Information,NA,NA,NA,NA,NA,NA
+145,shoreWhatHitlerKnew2002,718,15,What Hitler Knew: The Battle for Information in Nazi Foreign Policy,NA,NA,NA,NA,NA,NA
+146,shuiConsumerLifestylesApproach2002,719,15,Consumer Lifestyles Approach: A Paradigm for Understanding the Role of Consumers in Energy Use and Environmental Impacts,NA,NA,NA,NA,NA,NA
+15,bakerIncreasingInformativenessIncreasing2002,720,15,Increasing Informativeness and Increasing Risk: Equivalence Theorems,NA,NA,NA,NA,NA,NA
+151,terheggenEmergenceImplementationIntellectual2002,721,15,The Emergence and Implementation of an Intellectual Property Policy: A Case of Organizational Change,NA,NA,NA,NA,NA,NA
+154,trosowInformationSocietyCritical2002,722,15,Information for Society: Towards a Critical Theory of Intellectual Property Policy,NA,NA,NA,NA,NA,NA
+163,wattsInnovativeEnergyStrategies2002,723,15,Innovative Energy Strategies for CO2 Stabilization,NA,NA,NA,NA,NA,NA
+167,xiangInformationRevisionDecision2002,724,15,Information Revision and Decision Making in a Two-Stage Supply Chain,NA,NA,NA,NA,NA,NA
+1806,kaplowEconomicAnalysisLaw2002,725,15,Economic Analysis of Law,NA,NA,NA,NA,NA,NA
+1838,molinaConclusionsKeyFindings2002,726,15,Conclusions: Key Findings and Recommendations,NA,NA,NA,NA,NA,NA
+1893,taylorProgrammingMethodsRiskefficient2002,727,15,Programming Methods for Risk-Efficient Choice,NA,NA,NA,NA,NA,NA
+1911,weberRulemakingApproachesOnline2002,728,15,Rulemaking Approaches in the Online World,NA,NA,NA,NA,NA,NA
+1925,zhongAutomaticKnowledgeDiscovery2002,729,15,Automatic Knowledge Discovery in Larger Scale Knowledge---Data Bases,NA,NA,NA,NA,NA,NA
+20,blythGreatTransformationsEconomic2002,730,15,Great Transformations: Economic Ideas and Institutional Change in the Twentieth Century,NA,NA,NA,NA,NA,NA
+21,boardNewPartnershipsRemote2002,731,15,"Toward New Partnerships In Remote Sensing: Government, the Private Sector, and Earth Science Research",NA,NA,NA,NA,NA,NA
+23,boehmSoftwareEngineeringEconomics2002,732,15,Software Engineering Economics,NA,NA,NA,NA,NA,NA
+32,campbellBusinessStrategyIntroduction2002,733,15,Business Strategy: An Introduction,NA,NA,NA,NA,NA,NA
+35,chandanManagementTheoryPractice2002,734,15,Management Theory \& Practice,NA,NA,NA,NA,NA,NA
+36,chooInformationManagementIntelligent2002,735,15,Information Management for the Intelligent Organization: The Art of Scanning the Environment,NA,NA,NA,NA,NA,NA
+37,chungCurrentITPractices2002,736,15,Current IT Practices: A Comprehensive Investigation of IT Departments,NA,NA,NA,NA,NA,NA
+38,colombInformationSpacesArchitecture2002,737,15,Information Spaces: The Architecture of Cyberspace,NA,NA,NA,NA,NA,NA
+39,councilEstimatingWaterUse2002,738,15,Estimating Water Use in the United States: A New Paradigm for the National Water-Use Information Program,NA,NA,NA,NA,NA,NA
+40,councilMeasuringSustainingNew2002,739,15,Measuring and Sustaining the New Economy: Report of a Workshop,NA,NA,NA,NA,NA,NA
+41,cowenMarketFailureSuccess2002,740,15,Market Failure or Success,NA,NA,NA,NA,NA,NA
+43,davisMarketResponseAuditors2002,741,15,Market Response to Auditor's Reports: A Reexamination of Auditor Materiality Thresholds,NA,NA,NA,NA,NA,NA
+46,divannaThinkingTechnologyCreating2002,742,15,Thinking beyond Technology: Creating New Value in Business,NA,NA,NA,NA,NA,NA
+5,akaluProjectsShareholderValue2002,743,15,Projects for Shareholder Value. A Capital Budgetting Perspective,NA,NA,NA,NA,NA,NA
+54,goldsmithManyFacetsLeadership2002,744,15,The Many Facets of Leadership,NA,NA,NA,NA,NA,NA
+58,guInvisibleHandInternet2002,745,15,The Invisible Hand of the Internet: Product Information and Economics of Ecommerce,NA,NA,NA,NA,NA,NA
+6,al-musehelWebbasedProcessModel2002,746,15,A Web-Based Process Model to Reduce Defects on Requests for Proposals in Kingdom of Saudi Arabia,NA,NA,NA,NA,NA,NA
+67,heidConceptKnowledgeManagement2002,747,15,A Concept for Knowledge Management: A Comparison of Knowledge Management and Information Management,NA,NA,NA,NA,NA,NA
+68,hendersonAuditorParticipationDeveloping2002,748,15,Is Auditor Participation in Developing Electronic Commerce Systems: The Impact on System Success,NA,NA,NA,NA,NA,NA
+73,jeongMotivationalDevelopmentalAspects2002,749,15,The Motivational and Developmental Aspects of Government Administrative Employees' Computer Utilization: A Synthesis of Factor and Process Approaches,NA,NA,NA,NA,NA,NA
+77,kamataInfluencePsychologicalFactors2002,750,15,Influence of Psychological Factors on Product Development: Lessons from Aerospace and Other Industries,NA,NA,NA,NA,NA,NA
+81,kleinjrEffectsSymmetricInformation2002,751,16,The Effects of Symmetric Information Sharing Practices in E-Business Client/Vendor Relationships,NA,NA,NA,NA,NA,NA
+86,korzyksrConceptualDesignModel2002,752,16,A Conceptual Design Model for Integrative Information System Security,NA,NA,NA,NA,NA,NA
+87,kraenzelOnlineEducationInvestment2002,753,16,Online Education Investment Strategy: Key Educational and Financial Success Factors,NA,NA,NA,NA,NA,NA
+90,kvasnyProblematizingDigitalDivide2002,754,16,Problematizing the Digital Divide: Cultural and Social Reproduction in a Community Technology Initiative,NA,NA,NA,NA,NA,NA
+91,lauIntegratedTradingEnvironment2002,755,16,An Integrated Trading Environment: To Improve Transparency and Efficiency of Financial Information Transmission,NA,NA,NA,NA,NA,NA
+96,lillardInformationSeekingContext2002,756,16,Information Seeking in Context: An Exploratory Study of Information Use Online by eBAY Entrepreneurs,NA,NA,NA,NA,NA,NA
+100,maoOrganizationalUseDiffusion2001,757,16,Organizational Use and Diffusion of Information Technology in China and an International Comparative Assessment,NA,NA,NA,NA,NA,NA
+101,martinBosniaHerzegovinaWar2001,758,16,Bosnia and Herzegovina after the War (1995--2000): Interorganizational Relationships in Development Assistance,NA,NA,NA,NA,NA,NA
+115,nwohaEmpiricalAnalysisStratSoy2001,759,16,Empirical Analysis of StratSoy Use: Changes in Uses and Users over Time Using Statistics from the Web Site,NA,NA,NA,NA,NA,NA
+117,paopunStudyRelationshipInvestment2001,760,16,A Study of the Relationship between Investment in Information Technology and Organizational Performance in the Thai Retail Industry,NA,NA,NA,NA,NA,NA
+118,pellissierSearchingQuantumOrganisation2001,761,16,Searching for the Quantum Organisation,NA,NA,NA,NA,NA,NA
+120,piattOpportunityWhomOptions2001,762,16,Opportunity for Whom?: Options for the Funding and Structure of Post-16 Education,NA,NA,NA,NA,NA,NA
+125,pricewaterhousecoopersEbusinessWorkplaceDiscovering2001,763,16,The E-Business Workplace: Discovering the Power of Enterprise Portals,NA,NA,NA,NA,NA,NA
+128,randolphCorrelatesPsychologicalWellbeing2001,764,16,Correlates of Psychological Well-Being and Return to Work Decisions after the Onset of End-Stage Renal Disease,NA,NA,NA,NA,NA,NA
+139,santestebanArtScienceScience2001,765,16,The Art of Science and Science of Art: Scientific Productivity and Art Market Institutions,NA,NA,NA,NA,NA,NA
+14,bacsichCostsNetworkedLearning2001,766,16,The Costs of Networked Learning: Phase Two,NA,NA,NA,NA,NA,NA
+141,sencindiverOrganizationalChangeInformation2001,767,16,"Organizational Change, Information Technology, and the New Economy: Evidence from Unemployment Insurance Records",NA,NA,NA,NA,NA,NA
+147,stefl-mabrySocialJudgmentAnalysis2001,768,16,A Social Judgment Analysis of Information Satisfaction and Information Source Preferences among Professionals: A Hypothesis-Generating Exploratory Study,NA,NA,NA,NA,NA,NA
+149,stickmanAssessingUnitedStates2001,769,16,Assessing United States Information Assurance Policy Response to Computer-Based Threats to National Security,NA,NA,NA,NA,NA,NA
+150,taylerDeregulationChangeUK2001,770,16,Deregulation and Change in UK Building Societies: Accounting for the Outcome,NA,NA,NA,NA,NA,NA
+152,tongActiveLearningTheory2001,771,16,Active Learning: Theory and Applications,NA,NA,NA,NA,NA,NA
+155,tsengRealtimeDecisionSupport2001,772,16,Real-Time Decision Support Information Gathering System for Financial Domain,NA,NA,NA,NA,NA,NA
+156,udelRevisingStrategiesLiterature2001,773,16,Revising Strategies: The Literature and Politics of Native Women's Activism,NA,NA,NA,NA,NA,NA
+16,bannaEmpiricalStudyOrganizational2001,774,16,An Empirical Study of the Organizational Benefits from Implementing End User Computing Applications: Its Relevance to User Participation,NA,NA,NA,NA,NA,NA
+161,vittalIdeasAction2001,775,16,Ideas for Action,NA,NA,NA,NA,NA,NA
+162,wangStrategicChallengeStrategic2001,776,16,"Strategic Challenge, Strategic Responses, and Strategies: Study of Chinese State-Owned Enterprises",NA,NA,NA,NA,NA,NA
+166,wuBringingCorporateAmerica2001,777,16,Bringing ``e'' to Corporate America: The Drivers of e-Business Adoption and Its Impact on Firm Performance,NA,NA,NA,NA,NA,NA
+168,yangImpactKnowledgeManagement2001,778,16,The Impact of Knowledge Management on the Performance of New Product Development,NA,NA,NA,NA,NA,NA
+169,yuanUnderstandingNetworkTechnology2001,779,16,Understanding Network Technology Implementation and Change in American Convention and Visitors Bureaus,NA,NA,NA,NA,NA,NA
+170,zhangTechnologyInfusionenabledValue2001,780,16,Technology Infusion-Enabled Value Chain Flexibility: A Learning and Capability-Based Perspective,NA,NA,NA,NA,NA,NA
+1730,bergkampCurrentIssuesNational2001,781,16,Current Issues in National and International Environmental Law,NA,NA,NA,NA,NA,NA
+1757,cockburnIntellectualPropertyRights2001,782,16,Intellectual Property Rights and the Transition to the Knowledge-Based Economy,NA,NA,NA,NA,NA,NA
+1764,councilVariabilityUncertainty2001,783,16,Variability and Uncertainty,NA,NA,NA,NA,NA,NA
+1811,kimerlingUncommonGroundOccidentals2001,784,16,Uncommon Ground: Occidental's Land Access and Community Relations Standards and Practices in Quichua Communities in the Ecuadorian Amazon,NA,NA,NA,NA,NA,NA
+1863,rodgerTelemedicineBusinessProcess2001,785,16,Telemedicine and Business Process Redesign at the Department of Defense,NA,NA,NA,NA,NA,NA
+3,abu-musaEvaluatingSecurityComputerised2001,786,16,"Evaluating the Security of Computerised Accounting Information Systems, an Empirical Study on the Egyptian Banking Industry",NA,NA,NA,NA,NA,NA
+31,caidiInformationInfrastructureDiscursive2001,787,16,The Information Infrastructure as a Discursive Space: A Case Study of the Library Community in Central and Eastern Europe,NA,NA,NA,NA,NA,NA
+4,acarAccountabilityPublicprivatePartnerships2001,788,16,Accountability in Public-Private Partnerships,NA,NA,NA,NA,NA,NA
+42,credleStudentInteractionPatterns2001,789,16,Student Interaction Patterns in Electronic Conference Systems,NA,NA,NA,NA,NA,NA
+44,delucaAntecedentsOutcomesBass19852001,790,16,Antecedents and Outcomes of Bass'(1985) Transformational Leadership Theory and Hermann's (1982) Brain Dominance Theory: Implications for Healthcare CIO Effectiveness and Satisfaction,NA,NA,NA,NA,NA,NA
+51,fischbeckImprovingRegulationCases2001,791,16,"Improving Regulation: Cases in Environment, Health, and Safety",NA,NA,NA,NA,NA,NA
+57,gradySchoolMadeMe2001,792,16,``School Made Me Stupid'': The Literacies and Learning of Immigrant Adolescents in a Rural Midwestern High School,NA,NA,NA,NA,NA,NA
+60,hallTalkingTeachingTeacher2001,793,16,Talking about Teaching Teacher Efficacy,NA,NA,NA,NA,NA,NA
+62,harderInvestigationBusinessImpact2001,794,16,An Investigation of the Business Impact of Automated Underwriting Systems on Mortgage Lenders,NA,NA,NA,NA,NA,NA
+65,harrisonInstitutionalChoiceHow2001,795,16,Institutional Choice: How the United States Research Pharmaceutical Industry Snatched International Victory from the Jaws of Domestic Defeat,NA,NA,NA,NA,NA,NA
+7,al-salhiEpistemologicalBeliefsSaudi2001,796,16,Epistemological Beliefs among Saudi College Students,NA,NA,NA,NA,NA,NA
+70,heuerFirmstakeholderConnectednessDeregulating2001,797,16,Firm-Stakeholder Connectedness in the Deregulating Electric Utility Business: Exchange Relationships in a Network Context,NA,NA,NA,NA,NA,NA
+78,kaoEffectsContextualPressures2001,798,16,Effects of Contextual Pressures on Teachers' Acquisition and Use of Information: Decision-Making in a School with Site-Based Structures,NA,NA,NA,NA,NA,NA
+84,kolencikPrincipalsTeacherlibrariansBuilding2001,799,16,Principals and Teacher-Librarians: Building Collaborative Partnerships in the Learning Community,NA,NA,NA,NA,NA,NA
+89,kurniawanUsingGOMSPredict2001,800,16,Using GOMS to Predict Older Adults' Search Time of Health Information in a Hierarchical Structure,NA,NA,NA,NA,NA,NA
+94,liangMappingExperienceUnderstanding2001,801,17,Mapping Experience: Understanding Socio-Technical Inter-Team Knowledge Sharing in Product Development Communities,NA,NA,NA,NA,NA,NA
+95,lickteigApplyingDigitalTechnologies2001,802,17,Applying Digital Technologies to Evaluation: A Focus on Command and Control,NA,NA,NA,NA,NA,NA
+1689,hallakEducationalPlanningInternat1995,803,17,Educational Planning: The Internat. Dimension,NA,NA,NA,NA,NA,NA
+1675,cookeExpertsUncertaintyOpinion1991,804,17,Experts in Uncertainty: Opinion and Subjective Probability in Science,NA,NA,NA,NA,NA,NA
+1700,liptonUncertaintyRiskAssessment1991,805,17,"Uncertainty and Risk Assessment: Quantitative Techniques, Policy Implications, and Models for Decision-Making Applied to a Case-Study Involving Ocean Dumping",NA,NA,NA,NA,NA,NA
+1668,calfeeHowShouldHealth1989,806,17,How Should Health Claims for Foods Be Regulated?: An Economic Perspective,NA,NA,NA,NA,NA,NA
+1697,laffontEconomieLincertainLinformation1989,807,17,Economie de l'incertain et de l'information,NA,NA,NA,NA,NA,NA
+1711,schneiderInformationNeedsAgriculture1989,808,17,"Information Needs in Agriculture, January 1979-February 1989: 244 Citations",NA,NA,NA,NA,NA,NA
+1682,erlichmanRadiographicAbsorptiometryMeasuring1988,809,17,Radiographic Absorptiometry for Measuring Bone Mineral Density,NA,NA,NA,NA,NA,NA
+1712,sciencesu.s.FiveyearPlanFood1988,810,17,Five-Year Plan for the Food and Agricultural Sciences,NA,NA,NA,NA,NA,NA
+1714,somogyiStrategicInformationSystems1987,811,17,Towards Strategic Information Systems,NA,NA,NA,NA,NA,NA
+1658,aleksanderDecisionIntelligence1986,812,17,Decision and Intelligence,NA,NA,NA,NA,NA,NA
+1661,assessmentIntellectualPropertyRights1986,813,17,Intellectual Property Rights in an Age of Electronics and Information,NA,NA,NA,NA,NA,NA
+1694,justiceElectronicCommunicationsPrivacy1986,814,17,"Electronic Communications Privacy Act: Hearings before the Subcommittee on Courts, Civil Liberties, and the Administration of Justice of the Committee on the Judiciary, House of Representatives, Ninety-Ninth Congress, First and Second Sessions, on H.R. 3378 ... September 26, October 24, 1985, January 30, and March 5, 1986",NA,NA,NA,NA,NA,NA
+1662,barragerEconomicValueImproved1982,815,17,The Economic Value of Improved Fuels and Fire Behavior Information,NA,NA,NA,NA,NA,NA
+1702,morganTechnologicalUncertaintyPolicy1982,816,17,Technological Uncertainty in Policy Analysis: Final Report on a Case Study Directed at Exploring Long-Range Transport and Possible Health Impacts of Sulfur Air Pollution from Coal-Fired Power Plants,NA,NA,NA,NA,NA,NA
+1704,northwestAnalysisMethodsModels1982,817,17,An Analysis of Methods and Models for Assessing the Direct and Indirect Economic Impacts of CO2 Induced Environmental Changes in the Agricultural Sector of the U.S. Economy,NA,NA,NA,NA,NA,NA
+1717,sutcliffeUncertaintiesSensitivitiesPerformance1982,818,17,Uncertainties and Sensitivities in the Performance of Geologic Nuclear Waste Isolation Systems,NA,NA,NA,NA,NA,NA
+1665,bentleyMakingInformationSystems1981,819,17,Making Information Systems Work,NA,NA,NA,NA,NA,NA
+1674,congressComputerbasedNationalInformation1981,820,17,Computer-Based National Information Systems: Technology and Public Policy Issues,NA,NA,NA,NA,NA,NA
+1678,cundiffIssuesCanadianUS1979,821,17,"Issues in Canadian/U.S. Transborder Computer Data Flows: Proceedings of a Conference Held in Montreal at the Four Seasons Hotel and Sponsored by the Institute for Research on Public Policy, September 6, 1978",NA,NA,NA,NA,NA,NA
+1718,thompsonPersonnelPolicyCity1977,822,17,Personnel Policy in the City: The Politics of Jobs in Oakland,NA,NA,NA,NA,NA,NA
+1670,calvinFoundationsSpaceBiology1975,823,17,Foundations of Space Biology and Medicine: Joint USA/USSR Publication,NA,NA,NA,NA,NA,NA
+1708,roweAnatomyRisk1975,824,17,An Anatomy of Risk,NA,NA,NA,NA,NA,NA
+1691,iselinObjectivesAccountingAccounting1971,825,17,The Objectives of Accounting in an Accounting Theory Based on Deductive Methodology,NA,NA,NA,NA,NA,NA
+1707,researchStrategicApproachUrban1969,826,17,A Strategic Approach to Urban Research and Development: Social and Behavioral Science Considerations: Report to the Dept. of Housing and Urban Development,NA,NA,NA,NA,NA,NA
+1663,beardObjectivesinhighereducation1968,827,17,Objectivesinhighereducation,NA,NA,NA,NA,NA,NA
+1699,lewisCreditManHis1904,828,17,The Credit Man and His Work,NA,NA,NA,NA,NA,NA
