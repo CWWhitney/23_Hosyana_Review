@@ -47,6 +47,8 @@ Retired: a process test only, replaced by the real human coders.
 | `R/make_prisma_flow.R`, `inst/scripts/make_prisma_flow.R` | `make_prisma_flow()` box/chevron PRISMA process figure (`figures/prisma_flow.png/.pdf`) | `build_prisma_sankey()` (same output files) |
 
 
+In the Sankey the 5,000+ reported hits that did not reach the Zotero export are named **Import cleaning** (erroneous hits, preprints, duplicates; no breakdown recorded).
+
 The box-style code is kept in git history: `git show archive/prisma-flow-boxes:R/make_prisma_flow.R` (tag `archive/prisma-flow-boxes`).
 
 `03_Data_Import_Pre_Processing.Rmd` now includes `figures/prisma_flow.png`. The legacy Sankey appendix in `index.Rmd` is off by default (`run_legacy_sankey <- FALSE`); to run it, restore `plot_sankey.R` into `archive/` first (see above; not into `R/`).

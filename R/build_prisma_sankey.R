@@ -5,7 +5,9 @@
 #' packages) and writes `prisma_flow.png` and `prisma_flow.pdf`. Stages: identification,
 #' Zotero export, cleaning and screening, Zotero re-sync, text availability, and the
 #' gold sample as a side branch. Every in and out flow is labelled with its count and
-#' reason. All numbers are read from the data files; a number that cannot be read is
+#' reason. The first cleaning round (reported hits minus records kept in Zotero) is called
+#' "Import cleaning"; its breakdown is not recorded, so only the combined number is shown.
+#' All numbers are read from the data files; a number that cannot be read is
 #' drawn as a thin dashed stub labelled "pending". Dashed outlines mark items that are
 #' pending or not human (keyword labels, AI pre-codes); they are never counted as
 #' human coding. Flows smaller than about 1.5% of the widest node are drawn with a
@@ -88,7 +90,7 @@ build_prisma_sankey <- function(version = Sys.getenv("PRISMA_VERSION", "v2"),
   F <- function(from, to, n) data.frame(from = from, to = to, n = n, stringsAsFactors = FALSE)
   nodes <- rbind(
     N("ident", 1, 1, "Records reported", "main", paste0("Google Scholar ", fm(D$gs), "\nWeb of Science ", fm(D$wos), " | CABI ", fm(D$cabi))),
-    N("notexp", 2, 2, "Not in Zotero export", "removed", "reported hits minus exported records"),
+    N("notexp", 2, 2, "Import cleaning", "removed", "erroneous hits (syllabi, reference lists, websites, theses), preprints, duplicates; combined, breakdown not recorded"),
     N("zot", 2, 1, "Zotero export", "main", "all .bib exports"),
     N("dup", 3, 2, "Duplicates removed", "removed", paste0(
       "citekey ", fm(D$d_key), " | DOI ", fm(D$d_doi), "\ntitle+year ", fm(D$d_title), " | by hand ", fm(D$d_hand)

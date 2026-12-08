@@ -46,7 +46,9 @@ Draws the review's record flow as a left-to-right Sankey (ggplot2 ribbons, no ex
 packages) and writes \code{prisma_flow.png} and \code{prisma_flow.pdf}. Stages: identification,
 Zotero export, cleaning and screening, Zotero re-sync, text availability, and the
 gold sample as a side branch. Every in and out flow is labelled with its count and
-reason. All numbers are read from the data files; a number that cannot be read is
+reason. The first cleaning round (reported hits minus records kept in Zotero) is called
+"Import cleaning"; its breakdown is not recorded, so only the combined number is shown.
+All numbers are read from the data files; a number that cannot be read is
 drawn as a thin dashed stub labelled "pending". Dashed outlines mark items that are
 pending or not human (keyword labels, AI pre-codes); they are never counted as
 human coding. Flows smaller than about 1.5\% of the widest node are drawn with a
