@@ -35,3 +35,6 @@ po/*~
 rsconnect/
 .DS_Store
 index.md
+
+# knit leftovers (never track)
+index_files/

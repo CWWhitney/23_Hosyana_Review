@@ -43,7 +43,7 @@ Retired: a process test only, replaced by the real human coders.
 | Script | What it did | Replaced by |
 |---|---|---|
 | `R/plot_sankey.R` | `plot_sankey()` used for the decade Sankeys | matrices from `inst/scripts/make_matrix_outputs.R` |
-| `R/plot_prisma.R` | `plot_prisma()` ggplot PRISMA figure (`figures/02_PRISMA_Flow.png`) | `inst/scripts/build_prisma_sankey.R` (`figures/prisma_flow.png`) |
+| `R/plot_prisma.R` | `plot_prisma()` ggplot PRISMA figure (`archive/prisma_figures_old/02_PRISMA_Flow.png`) | `inst/scripts/build_prisma_sankey.R` (`figures/prisma_flow.png`) |
 | `R/make_prisma_flow.R`, `inst/scripts/make_prisma_flow.R` | `make_prisma_flow()` box/chevron PRISMA process figure (`figures/prisma_flow.png/.pdf`) | `build_prisma_sankey()` (same output files) |
 
 
