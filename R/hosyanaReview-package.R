@@ -12,7 +12,8 @@
 "_PACKAGE"
 
 # Column names used through tidy evaluation (dplyr, ggplot2 aes), not real globals.
-utils::globalVariables(c(".", "flow", "ytop", "nh", "kind", "dashed",
+utils::globalVariables(c(".", "code_method", "code_stage", "level", "n_missing", "n_obs", "n_observed",
+  "n_reweighted", "n_text", "n_title", "pct_missing", "pct_text", "share_of_level_missing", "subgroup", "flow", "ytop", "nh", "kind", "dashed",
   ".", "A", "B", "N", "N_c", "a", "abstract", "abstract_confidence",
   "abstract_confidence_new", "abstract_final", "abstract_final_v2",
   "abstract_recovered", "abstract_source", "abstract_source_new", "abstract_source_v2",

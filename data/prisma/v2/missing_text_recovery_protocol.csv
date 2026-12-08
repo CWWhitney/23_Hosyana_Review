@@ -1,0 +1,13 @@
+step,route,records_attempted,source_record_found,status,note
+0,Crossref DOI check and abstract,916,854,attempted,DOI verified in Crossref but no abstract field returned (publisher did not deposit one)
+0,OpenAlex by DOI and by title,2193,NA,attempted,"run in enrich_records() for every record without an abstract; per-record outcome not stored, none returned an abstract for these"
+1,europepmc_doi,26,20,attempted,"match found, source holds no abstract text for these records"
+1,europepmc_title,48,13,attempted,"match found, source holds no abstract text for these records"
+1,semanticscholar_doi,796,732,attempted,"match found, source holds no abstract text for these records"
+1,semanticscholar_title,502,406,attempted,"match found, source holds no abstract text for these records"
+1,any API route (union),951,812,attempted,records with at least one candidate; recovered records have already left the missing set
+2,Zotero full text (PDF) extraction,1241,62,attempted,attachment present for 1241; text too short (scan or empty) 1112; wrong attachment 67; lead-text extract only 62 (awaiting human check); no attachment for 952
+3,CORE / Unpaywall open-access full text,916,NA,not_attempted,eligible: records with a DOI
+4,Library / interlibrary loan for books and chapters,828,NA,not_attempted,books and chapters have no abstracts in the databases
+5,Human title-and-metadata screening of a sample,NA,NA,not_attempted,fallback; needs a decision
+end,Remaining without text after all attempted steps,2193,NA,result,reports not retrieved

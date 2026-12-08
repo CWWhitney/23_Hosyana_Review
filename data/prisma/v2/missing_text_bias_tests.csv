@@ -1,0 +1,19 @@
+variable,test,statistic,df,p,effect,effect_name,p_holm,biased_at_0.05
+type,chi-square,857.4927244022119,4,2.697944236480645e-184,0.27802939549291344,Cramer V,4.046916354720967e-183,TRUE
+decade,chi-square,491.3667434133334,6,6.085892336100246e-103,0.21046426798009474,Cramer V,8.520249270540344e-102,TRUE
+doi_present,chi-square,1094.0542472495586,1,6.473860483621639e-240,0.31404719716787816,Cramer V,1.0358176773794623e-238,TRUE
+crossref_status,chi-square,1216.0744819304102,4,5.217053693875273e-262,0.3310972557481293,Cramer V,8.868991279587966e-261,TRUE
+year,Wilcoxon rank sum,11842796.5,NA,0,-4,median year difference (missing minus text),0,TRUE
+title keyword M01_DA,Fisher exact,NA,NA,0.0026109598013340555,-0.013863057634864763,"share with title hit, missing minus text",0.031331517616008664,TRUE
+title keyword M02_PROBABILISTIC,Fisher exact,NA,NA,0.45395506732433033,-0.0016132536108250462,"share with title hit, missing minus text",1,FALSE
+title keyword M03_BAYESIAN,Fisher exact,NA,NA,0.0011244349232670818,-0.0116936934167448,"share with title hit, missing minus text",0.014617654002472063,TRUE
+title keyword M04_MCDA,Fisher exact,NA,NA,0.37977161042475,-0.002254620165285869,"share with title hit, missing minus text",1,FALSE
+title keyword M05_TREES,Fisher exact,NA,NA,0.1502205947143685,-0.001566475558083176,"share with title hit, missing minus text",1,FALSE
+title keyword M06_OPTIMIZATION,Fisher exact,NA,NA,0.030694144275189288,0.005503875968992248,"share with title hit, missing minus text",0.3376355870270822,FALSE
+title keyword M07_GAME,Fisher exact,NA,NA,0.24885395163675084,-0.0015533592585191902,"share with title hit, missing minus text",1,FALSE
+title keyword M08_FUZZY,Fisher exact,NA,NA,0.20597145208879553,-0.0016722769588629807,"share with title hit, missing minus text",1,FALSE
+title keyword M09_RDM,Fisher exact,NA,NA,0.04339807923050249,-0.0035627148690675643,"share with title hit, missing minus text",0.4339807923050249,FALSE
+title keyword M10_AI,Fisher exact,NA,NA,0.7510497218316049,-0.0012901622629715587,"share with title hit, missing minus text",1,FALSE
+title keyword M11_REAL_OPTIONS,Fisher exact,NA,NA,0.4919515429207846,7.200643518447359e-4,"share with title hit, missing minus text",1,FALSE
+title keyword M12_EXPERT,Fisher exact,NA,NA,0.44237043376090207,-0.0013089657080496168,"share with title hit, missing minus text",1,FALSE
+title keyword M13_BEHAVIORAL,Fisher exact,NA,NA,0.3305266485679541,-0.0011170373558359848,"share with title hit, missing minus text",1,FALSE

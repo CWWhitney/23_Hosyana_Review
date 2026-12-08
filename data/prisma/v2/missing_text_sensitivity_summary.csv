@@ -1,0 +1,5 @@
+scenario,spearman_vs_observed,max_abs_share_diff_pp,top20_cells_shared_with_observed,n_records_in_denominator,n_cells
+observed,1,0,20,8900,104
+proportional,1,0,20,11093,104
+title_only,0.9999199692681989,1.9157814878701718,20,11093,104
+reweighted,0.9996372286262718,0.31892265945241693,20,11093,104

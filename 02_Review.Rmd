@@ -56,7 +56,8 @@ knitr::include_graphics("figures/prisma_flow.png")
 ```
 
 We followed the Preferred Reporting Items for Systematic Reviews and
-Meta-Analyses (PRISMA) \@ref(fig:02_prisma)
+Meta-Analyses (PRISMA) \@ref(fig:02_prisma).
+Of the 11,093 retained records, 2,193 have no abstract or full-text features. We do not exclude them: they are reported as reports not retrieved (PRISMA 2020, items 16b and 17) and are not assessable for the text-based method classification. Their sub-groups, the recovery steps attempted, the selection bias against the 8,900 records with text, and a sensitivity analysis are in `docs/missing_text_justification.md`.
 SystematicReviewOverviewFigure
 
 <!-- temporary note to the co-author team, this figure is editable at this address https://docs.google.com/presentation/d/1TLnVV3VIgcoUeXoBwmzvjdg-08AEW0mhrmnCHfVXQwY/edit#slide=id.p -->

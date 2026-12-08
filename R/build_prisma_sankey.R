@@ -3,7 +3,7 @@
 #' @description
 #' Draws the review's record flow as a left-to-right Sankey (ggplot2 ribbons, no extra
 #' packages) and writes `prisma_flow.png` and `prisma_flow.pdf`. Stages: identification,
-#' Zotero export, cleaning and screening, Zotero re-sync, text availability, and the
+#' Zotero export, cleaning and screening, Zotero re-sync, text retrieval (reports not retrieved), and the
 #' gold sample as a side branch. Every in and out flow is labelled with its count and
 #' reason. The first cleaning round (reported hits minus records kept in Zotero) is called
 #' "Import cleaning"; its breakdown is not recorded, so only the combined number is shown.
@@ -52,6 +52,7 @@ build_prisma_sankey <- function(version = Sys.getenv("PRISMA_VERSION", "v2"),
   pc <- rd(file.path(prisma_dir, "prisma_counts_full.csv"))
   at <- rd(file.path(analysis_dir, "analysis_table.csv"))
   gap <- rd(file.path(analysis_dir, "matrix_gaps.csv"))
+  sgp <- rd(file.path(prisma_dir, "missing_text_subgroups.csv"))
   gold_ids <- rd(file.path(gold_dir, gold_file))$id
   ai <- rd(file.path(gold_dir, "ai_precoded", "AI_PRECODED_long_NOT_HUMAN.csv"))
   gl <- file.path(gold_dir, "gold_labels.csv")
@@ -77,6 +78,12 @@ build_prisma_sankey <- function(version = Sys.getenv("PRISMA_VERSION", "v2"),
     ai_gold = if (is.null(ai) || is.null(gold_ids)) NA_real_ else length(intersect(ai$id, gold_ids)),
     gold_h = if (file.exists(gl)) length(unique(rd(gl)$id)) else NA_real_
   )
+  sg_n <- function(code) if (is.null(sgp)) NA_real_ else num(sgp$n[startsWith(sgp$subgroup, code)])
+  D$nr_book <- add(sg_n("S2"), sg_n("S3"))
+  D$nr_grey <- sg_n("S4")
+  D$nr_nodoi <- sg_n("S5")
+  D$nr_doi <- sg_n("S6")
+  D$nr_lead <- sg_n("S1")
   D$dedup <- add(D$d_key, D$d_doi, D$d_title, D$d_hand)
   D$ident <- add(D$gs, D$wos, D$cabi)
 
@@ -103,8 +110,12 @@ build_prisma_sankey <- function(version = Sys.getenv("PRISMA_VERSION", "v2"),
     N("rs_rt", 4, 3, "Retracted", "retracted", "Crossref / Zotero"),
     N("unscr", 4, 6, "Citation-chasing records, not yet screened", "new", "to be screened and coded like the others; not counted as included"),
     N("inc", 4, 1, "Included after re-sync", "main", paste0("incl. ", fm(D$rs_moved), " moved to other\ncollections (kept, flagged)")),
-    N("notext", 5, 2, "No usable text", "removed", "no abstract or full-text features"),
-    N("text", 5, 1, "With usable text", "main", "abstract or full-text features"),
+    N("notext", 5, 2, "Reports not retrieved", "notretrieved", paste0(
+      "kept; not assessable for method\nclassification (not an exclusion)\nbooks, chapters ", fm(D$nr_book), "\nreports, theses ", fm(D$nr_grey),
+      "\narticles, no DOI ", fm(D$nr_nodoi), "\narticles with DOI, no abstract found ", fm(D$nr_doi),
+      "\nlead text only, to be checked ", fm(D$nr_lead)
+    )),
+    N("text", 5, 1, "Text retrieved", "main", "abstract or full-text features"),
     N("rest", 6, 2, "Keyword labels only", "notnhuman", paste0(fm(D$n_class), " classified (all records);\nPROVISIONAL, NOT HUMAN")),
     N("gold", 6, 1, "Gold sample (side branch)", "pending", paste0(
       "AI pre-codes ", fm(D$ai_gold), " (NOT HUMAN)\nhuman coding: ", if (is.na(D$gold_h)) "pending" else paste(fm(D$gold_h), "done")
@@ -184,13 +195,13 @@ build_prisma_sankey <- function(version = Sys.getenv("PRISMA_VERSION", "v2"),
   })
   rib <- do.call(rbind, rib)
 
-  rib_pal <- c(main = "#4C78A8", removed = "#9AA0A6", retracted = "#C0392B", new = "#E8963C", notnhuman = "#9B7FC8", pending = "#6F6F6F")
+  rib_pal <- c(main = "#4C78A8", removed = "#9AA0A6", notretrieved = "#C9B37E", retracted = "#C0392B", new = "#E8963C", notnhuman = "#9B7FC8", pending = "#6F6F6F")
   pal <- c(
-    main = "#4C78A8", removed = "#9AA0A6", retracted = "#C0392B", new = "#E8963C",
+    main = "#4C78A8", removed = "#9AA0A6", notretrieved = "#C9B37E", retracted = "#C0392B", new = "#E8963C",
     notnhuman = "#9B7FC8", pending = "#FFFFFF"
   )
   names_kind <- c(
-    main = "Retained", removed = "Removed / no text", retracted = "Retracted",
+    main = "Retained", removed = "Removed", notretrieved = "Report not retrieved (kept)", retracted = "Retracted",
     new = "Citation chasing, unscreened", notnhuman = "Keyword labels: provisional, NOT HUMAN",
     pending = "Gold sample: human coding pending"
   )
@@ -203,7 +214,7 @@ build_prisma_sankey <- function(version = Sys.getenv("PRISMA_VERSION", "v2"),
   main <- nodes$kind == "main"
   stage_names <- c(
     "1  Identification and\n    other methods", "2  Zotero export", "3  Cleaning and\n    screening",
-    "4  Zotero re-sync", "5  Text availability", "6  Gold sample and\n    coding"
+    "4  Zotero re-sync", "5  Text retrieval", "6  Gold sample and\n    coding"
   )
   ytop_all <- max(nodes$ytop)
 
@@ -221,6 +232,7 @@ build_prisma_sankey <- function(version = Sys.getenv("PRISMA_VERSION", "v2"),
     if (!is.na(rs_date) && nzchar(rs_date)) paste0("; re-synced ", rs_date, " against the live Zotero library (read-only copy).") else ".",
     "\n'pending' = number does not exist yet (not invented). Dashed outlines: pending or NOT HUMAN (keyword rules, AI pre-codes); ",
     "never counted as human coding.\nFlows under about 1.5% of the widest node are drawn at a minimum thickness; labels give exact counts. ",
+    "Reports not retrieved stay in the corpus and are covered by a title-only sensitivity analysis (docs/missing_text_justification.md).\n",
     "All numbers are read from the repository data."
   )
 

@@ -11,4 +11,6 @@
 | `prisma_counts_final()`, `prisma_counts_screening()` | `prisma_counts_full.csv`, `prisma_counts_screening.csv` |
 | `resync_zotero()`, `check_retractions()`, `build_records_v2()` | `zotero_*.csv`, `zotero_resync_report.md`, `retractions_flagged.csv`, `crossref_retraction_cache.rds`, `records_master_v2.csv`, `resync_abstract_cache.rds` |
 
+`characterise_missing_text()` writes `v2/missing_text_*.csv` (sub-groups, profile, recovery protocol, bias tests, method x stage sensitivity) for the records without text; see `docs/missing_text_justification.md`.
+
 `logs/` holds the run logs (`enrich_run*.log`, `review_run.log`, `pipeline_run.log`); nothing reads them.

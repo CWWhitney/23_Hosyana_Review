@@ -1,0 +1,7 @@
+subgroup,n,share,total_missing,total_records
+"S1 Lead text only, awaiting human check of the extract",62,0.028271773825809393,2193,11093
+S2 Book: no abstract in any source,663,0.3023255813953488,2193,11093
+S3 Book chapter: no abstract in any source,110,0.050159598723210214,2193,11093
+"S4 Report, thesis or other grey item",46,0.020975832193342453,2193,11093
+"S5 Journal article or other, no DOI",572,0.2608299133606931,2193,11093
+S6 Journal article or other with DOI: sources hold no abstract,740,0.337437300501596,2193,11093

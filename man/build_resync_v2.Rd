@@ -37,6 +37,7 @@ input files are unchanged); the v1 table is filtered to the retained records.
 \seealso{
 Other prisma:
 \code{\link[=build_prisma_sankey]{build_prisma_sankey()}},
+\code{\link[=characterise_missing_text]{characterise_missing_text()}},
 \code{\link[=drop_gold_affected]{drop_gold_affected()}},
 \code{\link[=identification_route]{identification_route()}},
 \code{\link[=prisma_counts_final]{prisma_counts_final()}},

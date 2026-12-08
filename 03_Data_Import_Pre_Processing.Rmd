@@ -75,6 +75,8 @@ We checked every DOI against Crossref (title and year must match). `r fm(pn("Ver
 
 Abstracts: `r fm(pn("Abstract: total"))` of the included records have one (`r fm(pn("Abstract: already"))` came from Zotero, `r fm(pn("Abstract: added"))` were added from OpenAlex and Crossref).
 
+Records still without an abstract or full-text features after recovery (v2: 2,193 of 11,093) are not excluded. They are reports not retrieved, not assessable for method classification, and kept in the corpus: books and chapters 773, reports and theses 46, articles without DOI 572, articles with DOI but no abstract in any source 740, lead text only awaiting a human check 62. Recovery (Crossref, OpenAlex, Europe PMC, Semantic Scholar, Zotero PDFs) is complete for these routes; CORE/Unpaywall, interlibrary loan and human title screening are not yet attempted. These records differ from those with text (more books, chapters, records without DOI, and 2000s), so we run a sensitivity analysis (`characterise_missing_text()`, `data/prisma/v2/missing_text_*.csv`, `docs/missing_text_justification.md`).
+
 ```{r prisma_table, echo=FALSE}
 # the full count table
 prisma %>%

@@ -44,7 +44,7 @@ Invisibly, a list with the ggplot \code{plot}, the \code{nodes} and the \code{fl
 \description{
 Draws the review's record flow as a left-to-right Sankey (ggplot2 ribbons, no extra
 packages) and writes \code{prisma_flow.png} and \code{prisma_flow.pdf}. Stages: identification,
-Zotero export, cleaning and screening, Zotero re-sync, text availability, and the
+Zotero export, cleaning and screening, Zotero re-sync, text retrieval (reports not retrieved), and the
 gold sample as a side branch. Every in and out flow is labelled with its count and
 reason. The first cleaning round (reported hits minus records kept in Zotero) is called
 "Import cleaning"; its breakdown is not recorded, so only the combined number is shown.
@@ -57,6 +57,7 @@ minimum thickness so they stay visible; the labels carry the exact counts.
 \seealso{
 Other prisma:
 \code{\link[=build_resync_v2]{build_resync_v2()}},
+\code{\link[=characterise_missing_text]{characterise_missing_text()}},
 \code{\link[=drop_gold_affected]{drop_gold_affected()}},
 \code{\link[=identification_route]{identification_route()}},
 \code{\link[=prisma_counts_final]{prisma_counts_final()}},
