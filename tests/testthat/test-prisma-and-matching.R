@@ -58,3 +58,10 @@ test_that("drop_gold_affected drops removed/retracted records only and does not 
   expect_equal(g$dropped$id, c(2, 3))
   expect_match(g$dropped$drop_reason[2], "retracted")
 })
+
+test_that("identification_route tags only new Zotero items as citation chasing", {
+  expect_equal(
+    identification_route(resync_master()),
+    c(rep("zotero_import", 6), "citation_chasing")
+  )
+})

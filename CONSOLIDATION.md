@@ -46,8 +46,8 @@ For review. Nothing is merged to `main`; no PR opened; no paid API calls.
 5. Method family merge.
 6. Keeney reference gaps in the bibliography.
 7. Humans are done with the calibration sheets: decide whether criteria_v2 (survey/SEM scope rule) is final.
-8. ~~Zotero re-sync handling~~ Resolved: the 14 records moved to other Zotero collections are kept (included, flagged); 50 removed-from-Zotero and 8 retracted records are excluded in the flow (11,151 -> 11,093); 73 new items stay "not yet screened" and out of the analysis table. Moving the 14 back is manual (no safe Zotero write route; see `docs/zotero_move_back.md`, `data/prisma/v2/zotero_move_back_14.csv`); once done, re-running `build_resync_v2.R` clears the moved-out flag.
-9. Open: screen the 73 new items and the 11,093 retained records with the v2 LLM screen (same cost gate as #3); the final INCLUDED count stays pending until then.
+8. ~~Zotero re-sync handling~~ Resolved: the 14 records moved to other Zotero collections are kept (included, flagged); 50 removed-from-Zotero and 8 retracted records are excluded in the flow (11,151 -> 11,093); the 73 new items were added deliberately from the reference lists of already-included sources (citation chasing, PRISMA 2020 "other methods"; `identification_route = citation_chasing`). They are a separate inflow in the flow, still to be screened and coded like the others, and stay out of TOTAL included and the analysis table until then. Moving the 14 back is manual (no safe Zotero write route; see `docs/zotero_move_back.md`, `data/prisma/v2/zotero_move_back_14.csv`); once done, re-running `build_resync_v2.R` clears the moved-out flag.
+9. Open: screen the 73 citation-chasing records and the 11,093 retained records with the v2 LLM screen (same cost gate as #3); the final INCLUDED count stays pending until then.
 
 ## Retired scripts
 

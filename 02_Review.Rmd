@@ -96,7 +96,7 @@ sometimes not. When they were not in our collection, we added them.
 
 The Zotero export holds `r .n("Records in Zotero")` records. After duplicate
 removal and screening, `r .n("TOTAL included")` records are included
-(details in the next section).
+(details in the next section). Records found in the reference lists of included sources (citation chasing) are added as a separate inflow and are listed in `data/prisma/v2/citation_chasing_records.csv`.
 
 [^02_review-1]: 17,600 results but without an asterisk for decision\*
     and model\* it yielded just 17,400 results. This is a bit counter

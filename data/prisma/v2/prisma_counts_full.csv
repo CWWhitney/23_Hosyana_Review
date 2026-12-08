@@ -18,9 +18,9 @@ included,"Included, snapshot total (before Zotero re-sync)",11151,this script
 resync,Zotero re-sync: removed from Zotero (were included),50,records_master_v2.csv
 resync,Zotero re-sync: retracted per Crossref/Zotero (were included),8,records_master_v2.csv
 resync,"Zotero re-sync: moved to other collection, kept and flagged (were included)",14,records_master_v2.csv
-resync,"Zotero re-sync: new items, not yet screened",73,records_master_v2.csv
-resync,Zotero re-sync: new items with abstract,13,records_master_v2.csv
-resync,Zotero re-sync: new items without abstract,60,records_master_v2.csv
+other_methods,"Other methods: added from reference lists of included sources (citation chasing), not yet screened",73,records_master_v2.csv
+other_methods,"Other methods: citation chasing, with abstract",13,records_master_v2.csv
+other_methods,"Other methods: citation chasing, without abstract",60,records_master_v2.csv
 included,TOTAL included,11093,this script
 verification,Included records checked against Crossref,11093,records_enriched.csv
 verification,"Verified (DOI in Crossref, title matches)",7475,records_enriched.csv

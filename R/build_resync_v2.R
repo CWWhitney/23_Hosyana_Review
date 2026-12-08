@@ -26,6 +26,22 @@ resync_class <- function(master) {
   )
 }
 
+#' Identification route of each record
+#'
+#' @description
+#' Pure helper behind [build_resync_v2()]. Records added to Zotero after the snapshot
+#' were found in the reference lists of already-included sources (citation chasing,
+#' PRISMA 2020 "other methods"); every other record came from the database/Zotero
+#' import.
+#'
+#' @param master Data frame with a `status` column (as for [resync_class()]).
+#' @return A character vector: `"citation_chasing"` or `"zotero_import"`.
+#' @family prisma
+#' @export
+identification_route <- function(master) {
+  ifelse(resync_class(master) == "new_unscreened", "citation_chasing", "zotero_import")
+}
+
 #' Drop gold-sample records that were removed from Zotero or retracted
 #'
 #' @description
@@ -67,8 +83,9 @@ drop_gold_affected <- function(gold, master) {
 #' [recover_abstracts_api()], [recover_abstracts_merge()]), full PRISMA counts
 #' ([prisma_counts_final()]), analysis table ([build_analysis_table()]) and matrix
 #' outputs ([make_matrix_outputs()]). It never calls the paid LLM screening
-#' ([screen_llm_v2()]). The 73 new Zotero items are counted as not yet screened and
-#' are not part of the analysis table. Full-text features are not recomputed (the
+#' ([screen_llm_v2()]). The 73 new Zotero items are tagged `identification_route = "citation_chasing"`
+#' (found in reference lists of included sources, PRISMA 2020 "other methods"). They are a
+#' separate inflow, not yet screened, not counted in TOTAL included and not in the analysis table. Full-text features are not recomputed (the
 #' input files are unchanged); the v1 table is filtered to the retained records.
 #'
 #' @param root Project root.
@@ -90,10 +107,16 @@ build_resync_v2 <- function(root = here::here(), run_recovery = FALSE, run_matri
 
   master <- utils::read.csv(file.path(p1, "records_master_v2.csv"), stringsAsFactors = FALSE, check.names = FALSE)
   cls <- resync_class(master)
+  master$identification_route <- identification_route(master)
   keep_ids <- master$id[cls %in% c("retained", "moved_out_flagged")]
   excl <- master[cls %in% c("removed_from_zotero", "retracted"), ]
   excl$resync_reason <- ifelse(cls[cls %in% c("removed_from_zotero", "retracted")] == "removed_from_zotero",
     "removed from Zotero (no longer in library)", paste0("retracted (", excl$retraction_source, ")")
+  )
+  readr::write_csv(master, file.path(pv, "records_master_v2.csv"), na = "")
+  readr::write_csv(
+    master[master$identification_route == "citation_chasing", c("id", "key", "title", "year", "doi", "identification_route", "abstract_new")],
+    file.path(pv, "citation_chasing_records.csv")
   )
   readr::write_csv(excl[, c("id", "key", "title", "doi", "zotero_status", "retraction_source", "resync_reason")], file.path(pv, "resync_exclusions.csv"))
   readr::write_csv(
@@ -132,9 +155,9 @@ build_resync_v2 <- function(root = here::here(), run_recovery = FALSE, run_matri
     rows("resync", "Zotero re-sync: removed from Zotero (were included)", nrs, "records_master_v2.csv"),
     rows("resync", "Zotero re-sync: retracted per Crossref/Zotero (were included)", nrt, "records_master_v2.csv"),
     rows("resync", "Zotero re-sync: moved to other collection, kept and flagged (were included)", nmv, "records_master_v2.csv"),
-    rows("resync", "Zotero re-sync: new items, not yet screened", nnew, "records_master_v2.csv"),
-    rows("resync", "Zotero re-sync: new items with abstract", n_new_abs, "records_master_v2.csv"),
-    rows("resync", "Zotero re-sync: new items without abstract", nnew - n_new_abs, "records_master_v2.csv"),
+    rows("other_methods", "Other methods: added from reference lists of included sources (citation chasing), not yet screened", nnew, "records_master_v2.csv"),
+    rows("other_methods", "Other methods: citation chasing, with abstract", n_new_abs, "records_master_v2.csv"),
+    rows("other_methods", "Other methods: citation chasing, without abstract", nnew - n_new_abs, "records_master_v2.csv"),
     rows("included", "TOTAL included", snap_total - nrs - nrt, "this script")
   )
   stopifnot(v2c$n[v2c$item == "TOTAL included"] == length(keep_ids))

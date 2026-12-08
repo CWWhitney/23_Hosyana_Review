@@ -68,8 +68,8 @@ build_prisma_sankey <- function(version = Sys.getenv("PRISMA_VERSION", "v2"),
     ),
     snap = cnt(pc, "Included, snapshot total"), inc = cnt(pc, "TOTAL included"),
     rs_removed = cnt(pc, "Zotero re-sync: removed"), rs_retr = cnt(pc, "Zotero re-sync: retracted"),
-    rs_moved = cnt(pc, "Zotero re-sync: moved"), rs_new = cnt(pc, "Zotero re-sync: new items, not"),
-    rs_new_abs = cnt(pc, "Zotero re-sync: new items with"), rs_new_miss = cnt(pc, "Zotero re-sync: new items without"),
+    rs_moved = cnt(pc, "Zotero re-sync: moved"), rs_new = cnt(pc, "Other methods: added from reference"),
+    rs_new_abs = cnt(pc, "Other methods: citation chasing, with abstract"), rs_new_miss = cnt(pc, "Other methods: citation chasing, without"),
     text_ok = if (is.null(at)) NA_real_ else sum(as.logical(at$text_available_for_coding)),
     no_text = if (is.null(at)) NA_real_ else sum(!as.logical(at$text_available_for_coding)),
     n_class = if (is.null(gap)) NA_real_ else num(gap$n_classified),
@@ -97,11 +97,11 @@ build_prisma_sankey <- function(version = Sys.getenv("PRISMA_VERSION", "v2"),
     )),
     N("bin", 3, 3, "Screened out: 'bin' tag", "removed", "manual (human) tag"),
     N("rule", 3, 4, "Screened out: auto rules", "removed", "invalid type, non-scientific"),
-    N("new", 3, 6, "New in Zotero since snapshot", "new", paste0("abstract ", fm(D$rs_new_abs), " | none ", fm(D$rs_new_miss))),
+    N("new", 1, 2, "Added from reference lists of included sources", "new", paste0("citation chasing (other methods)\nabstract ", fm(D$rs_new_abs), " | none ", fm(D$rs_new_miss))),
     N("snap", 3, 1, "Cleaned and screened", "main", "snapshot, before re-sync"),
     N("rs_rm", 4, 2, "Removed from Zotero", "removed", "no longer in the library"),
     N("rs_rt", 4, 3, "Retracted", "retracted", "Crossref / Zotero"),
-    N("unscr", 4, 6, "New, not yet screened", "new", "not counted as included"),
+    N("unscr", 4, 6, "Citation-chasing records, not yet screened", "new", "to be screened and coded like the others; not counted as included"),
     N("inc", 4, 1, "Included after re-sync", "main", paste0("incl. ", fm(D$rs_moved), " moved to other\ncollections (kept, flagged)")),
     N("notext", 5, 2, "No usable text", "removed", "no abstract or full-text features"),
     N("text", 5, 1, "With usable text", "main", "abstract or full-text features"),
@@ -149,9 +149,9 @@ build_prisma_sankey <- function(version = Sys.getenv("PRISMA_VERSION", "v2"),
       cursor <- cursor - nodes$nh[j] - 1.7
     }
   }
-  # the "new" source sits low in column 3, the unscreened node low in column 4, both aligned
-  nodes$ytop[nodes$id == "new"] <- min(nodes$ytop[nodes$id %in% c("rule", "rs_rt")]) - 3
-  nodes$ytop[nodes$id == "unscr"] <- nodes$ytop[nodes$id == "new"]
+  # the citation-chasing source sits low in column 1, its unscreened node low in column 4, both aligned
+  nodes$ytop[nodes$id == "unscr"] <- min(nodes$ytop[nodes$id %in% c("rule", "rs_rt")]) - 3
+  nodes$ytop[nodes$id == "new"] <- nodes$ytop[nodes$id == "unscr"]
   nodes$ytop[nodes$id == "gold"] <- nodes$ytop[nodes$id == "text"]
   nodes$ytop[nodes$id == "rest"] <- nodes$ytop[nodes$id == "text"] - nodes$nh[nodes$id == "text"] - 1.7 - 5
 
@@ -191,7 +191,7 @@ build_prisma_sankey <- function(version = Sys.getenv("PRISMA_VERSION", "v2"),
   )
   names_kind <- c(
     main = "Retained", removed = "Removed / no text", retracted = "Retracted",
-    new = "New, unscreened", notnhuman = "Keyword labels: provisional, NOT HUMAN",
+    new = "Citation chasing, unscreened", notnhuman = "Keyword labels: provisional, NOT HUMAN",
     pending = "Gold sample: human coding pending"
   )
   nodes$dashed <- nodes$kind %in% c("pending", "notnhuman", "new")
@@ -202,7 +202,7 @@ build_prisma_sankey <- function(version = Sys.getenv("PRISMA_VERSION", "v2"),
   )
   main <- nodes$kind == "main"
   stage_names <- c(
-    "1  Identification", "2  Zotero export", "3  Cleaning and\n    screening",
+    "1  Identification and\n    other methods", "2  Zotero export", "3  Cleaning and\n    screening",
     "4  Zotero re-sync", "5  Text availability", "6  Gold sample and\n    coding"
   )
   ytop_all <- max(nodes$ytop)

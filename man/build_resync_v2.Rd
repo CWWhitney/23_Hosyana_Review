@@ -29,14 +29,16 @@ local text and cached or free APIs (\code{\link[=recover_abstracts_local]{recove
 \code{\link[=recover_abstracts_api]{recover_abstracts_api()}}, \code{\link[=recover_abstracts_merge]{recover_abstracts_merge()}}), full PRISMA counts
 (\code{\link[=prisma_counts_final]{prisma_counts_final()}}), analysis table (\code{\link[=build_analysis_table]{build_analysis_table()}}) and matrix
 outputs (\code{\link[=make_matrix_outputs]{make_matrix_outputs()}}). It never calls the paid LLM screening
-(\code{\link[=screen_llm_v2]{screen_llm_v2()}}). The 73 new Zotero items are counted as not yet screened and
-are not part of the analysis table. Full-text features are not recomputed (the
+(\code{\link[=screen_llm_v2]{screen_llm_v2()}}). The 73 new Zotero items are tagged \code{identification_route = "citation_chasing"}
+(found in reference lists of included sources, PRISMA 2020 "other methods"). They are a
+separate inflow, not yet screened, not counted in TOTAL included and not in the analysis table. Full-text features are not recomputed (the
 input files are unchanged); the v1 table is filtered to the retained records.
 }
 \seealso{
 Other prisma:
 \code{\link[=build_prisma_sankey]{build_prisma_sankey()}},
 \code{\link[=drop_gold_affected]{drop_gold_affected()}},
+\code{\link[=identification_route]{identification_route()}},
 \code{\link[=prisma_counts_final]{prisma_counts_final()}},
 \code{\link[=prisma_counts_full]{prisma_counts_full()}},
 \code{\link[=prisma_counts_screening]{prisma_counts_screening()}},
