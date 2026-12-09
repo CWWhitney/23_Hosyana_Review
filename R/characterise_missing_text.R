@@ -31,6 +31,9 @@
 #' @param oa_csv,ill_csv Results of [recover_oa()] and [ingest_ill_scans()] (protocol steps 3
 #'   and 4); when present, the protocol counts what was attempted and recovered, and the
 #'   final row shows the records still without text.
+#' @param find_csv Results of the Zotero "Find Available PDFs" step (`zotero_find_fulltext_results.csv`,
+#'   written by [build_resync_v3()]); adds a protocol step with the records attempted and found by type.
+#'   Skipped when `NULL` or missing.
 #' @param rules,rmd Keyword rules and `index.Rmd`, see [label_keyword()].
 #' @param out_dir Directory for the output files; `NULL` skips writing.
 #' @param min_level Levels with fewer records than this are pooled as "other" in tests.
@@ -47,7 +50,8 @@ characterise_missing_text <- function(analysis_csv = here::here("data", "analysi
                                       out_dir = here::here("data", "prisma", "v2"),
                                       min_level = 30,
                                       oa_csv = file.path(out_dir, "oa_recovery_results.csv"),
-                                      ill_csv = file.path(out_dir, "ill_recovery_results.csv")) {
+                                      ill_csv = file.path(out_dir, "ill_recovery_results.csv"),
+                                      find_csv = NULL) {
   at <- read_csv(analysis_csv, show_col_types = FALSE) |>
     mutate(
       id = as.character(id),
@@ -145,6 +149,20 @@ characterise_missing_text <- function(analysis_csv = here::here("data", "analysi
         "attachment present for %d; text too short (scan or empty) %d; wrong attachment %d; lead-text extract only %d (awaiting human check); no attachment for %d",
         n_distinct(l$id), sum(l$note %in% "text_too_short"), sum(l$note %in% "title_not_in_text_wrong_attachment"),
         sum(l$note %in% NA), n_miss - n_distinct(l$id)
+      )
+    )
+  }
+  if (!is.null(find_csv) && file.exists(find_csv)) {
+    fz <- read_csv(find_csv, show_col_types = FALSE) |> mutate(id = as.character(id))
+    rec_out <- c("recovered_abstract", "recovered_fulltext_features")
+    got_z <- fz[fz$outcome %in% c(rec_out, "lead_text_only"), ]
+    by_type <- paste(names(table(got_z$type)), as.integer(table(got_z$type)), collapse = ", ")
+    prot[[length(prot) + 1]] <- step(
+      "2b", "Zotero Find Full Text (Find Available PDFs)", nrow(fz), nrow(got_z), "attempted",
+      sprintf(
+        "attempted on the records without text that were in the Find Full Text collection; new PDF found for %d (by type: %s); usable abstract %d, usable full-text features %d, lead text only %d; PDF unusable (too short or wrong attachment) %d; no PDF found %d",
+        nrow(got_z), by_type, sum(fz$outcome == "recovered_abstract"), sum(fz$outcome == "recovered_fulltext_features"),
+        sum(fz$outcome == "lead_text_only"), sum(grepl("^pdf_unusable", fz$outcome)), sum(fz$outcome == "no_new_pdf")
       )
     )
   }

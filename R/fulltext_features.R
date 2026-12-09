@@ -33,24 +33,10 @@ fulltext_features <- function(records_rds = here::here("data", "prisma", "record
   # ------------------------------------------------------------
   # 2. WHAT TO COUNT: method term groups (lowercase regex)
   # ------------------------------------------------------------
-  groups <- c(
-    m_monte_carlo   = "monte carlo",
-    m_bayesian      = "bayesian|bayes' |bayes theorem|posterior|prior distribution",
-    m_voi           = "value of (perfect |sample |partial perfect )?information|\\bevpi\\b|\\bevppi\\b|\\bevsi\\b",
-    m_sensitivity   = "sensitivity analys|tornado|one-way sensitivity|probabilistic sensitivity",
-    m_decision_tree = "decision tree|influence diagram|markov model|markov decision",
-    m_mcda          = "multi-?criteria|\\bmcda\\b|\\bmcdm\\b|analytic hierarchy|\\bahp\\b|topsis|electre|promethee",
-    m_elicitation   = "elicit|delphi|expert judg|expert opinion|calibrat",
-    m_scenario      = "scenario (analysis|planning|discovery)|robust decision|info-?gap|deep uncertainty",
-    m_real_options  = "real options?",
-    m_game_theory   = "game theor|nash equilibri",
-    m_optimization  = "linear programming|stochastic programming|dynamic programming|optimi[sz]ation",
-    m_fuzzy         = "fuzzy",
-    m_simulation    = "agent-based|system dynamics|discrete[- ]event|microsimulation|simulation model",
-    m_cost_effect   = "cost-effectiveness|cost-utility|cost-benefit|net benefit|\\bicer\\b|\\bqaly"
-  )
-  uncertain_pat <- "uncertain|probabilis|stochastic|variabilit|risk"
-  decision_pat <- "decision|policy|policies|intervention|strateg|choice|option"
+  g <- ft_method_groups()
+  groups <- g$groups
+  uncertain_pat <- g$uncertain
+  decision_pat <- g$decision
 
   # ------------------------------------------------------------
   # 3. ONE PASS: read text, count, keep a methods excerpt, forget the text
@@ -114,3 +100,28 @@ ft_record_features <- function(file_field, title, groups, uncertain_pat, decisio
 
   c(as.list(out), methods_excerpt = excerpt)
 }
+
+#' Method term groups and word patterns for the full-text features
+#' @noRd
+ft_method_groups <- function() {
+  groups <- c(
+    m_monte_carlo   = "monte carlo",
+    m_bayesian      = "bayesian|bayes' |bayes theorem|posterior|prior distribution",
+    m_voi           = "value of (perfect |sample |partial perfect )?information|\\bevpi\\b|\\bevppi\\b|\\bevsi\\b",
+    m_sensitivity   = "sensitivity analys|tornado|one-way sensitivity|probabilistic sensitivity",
+    m_decision_tree = "decision tree|influence diagram|markov model|markov decision",
+    m_mcda          = "multi-?criteria|\\bmcda\\b|\\bmcdm\\b|analytic hierarchy|\\bahp\\b|topsis|electre|promethee",
+    m_elicitation   = "elicit|delphi|expert judg|expert opinion|calibrat",
+    m_scenario      = "scenario (analysis|planning|discovery)|robust decision|info-?gap|deep uncertainty",
+    m_real_options  = "real options?",
+    m_game_theory   = "game theor|nash equilibri",
+    m_optimization  = "linear programming|stochastic programming|dynamic programming|optimi[sz]ation",
+    m_fuzzy         = "fuzzy",
+    m_simulation    = "agent-based|system dynamics|discrete[- ]event|microsimulation|simulation model",
+    m_cost_effect   = "cost-effectiveness|cost-utility|cost-benefit|net benefit|\\bicer\\b|\\bqaly"
+  )
+  uncertain <- "uncertain|probabilis|stochastic|variabilit|risk"
+  decision <- "decision|policy|policies|intervention|strateg|choice|option"
+  list(groups = groups, uncertain = uncertain, decision = decision)
+}
+

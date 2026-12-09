@@ -13,7 +13,8 @@ characterise_missing_text(
   out_dir = here::here("data", "prisma", "v2"),
   min_level = 30,
   oa_csv = file.path(out_dir, "oa_recovery_results.csv"),
-  ill_csv = file.path(out_dir, "ill_recovery_results.csv")
+  ill_csv = file.path(out_dir, "ill_recovery_results.csv"),
+  find_csv = NULL
 )
 }
 \arguments{
@@ -30,6 +31,10 @@ characterise_missing_text(
 \item{oa_csv, ill_csv}{Results of \code{\link[=recover_oa]{recover_oa()}} and \code{\link[=ingest_ill_scans]{ingest_ill_scans()}} (protocol steps 3
 and 4); when present, the protocol counts what was attempted and recovered, and the
 final row shows the records still without text.}
+
+\item{find_csv}{Results of the Zotero "Find Available PDFs" step (\code{zotero_find_fulltext_results.csv},
+written by \code{\link[=build_resync_v3]{build_resync_v3()}}); adds a protocol step with the records attempted and found by type.
+Skipped when \code{NULL} or missing.}
 }
 \value{
 Invisibly, a list with \code{subgroups}, \code{profile}, \code{protocol}, \code{tests},
@@ -68,12 +73,18 @@ equals that of all records (post-stratification)
 Other prisma:
 \code{\link[=build_prisma_sankey]{build_prisma_sankey()}},
 \code{\link[=build_resync_v2]{build_resync_v2()}},
+\code{\link[=build_resync_v3]{build_resync_v3()}},
+\code{\link[=diff_live_items]{diff_live_items()}},
 \code{\link[=drop_gold_affected]{drop_gold_affected()}},
+\code{\link[=find_fulltext_outcome]{find_fulltext_outcome()}},
 \code{\link[=identification_route]{identification_route()}},
+\code{\link[=known_attachment_keys]{known_attachment_keys()}},
+\code{\link[=new_attachments]{new_attachments()}},
 \code{\link[=prisma_counts_final]{prisma_counts_final()}},
 \code{\link[=prisma_counts_full]{prisma_counts_full()}},
 \code{\link[=prisma_counts_screening]{prisma_counts_screening()}},
 \code{\link[=prisma_screening_counts]{prisma_screening_counts()}},
-\code{\link[=resync_class]{resync_class()}}
+\code{\link[=resync_class]{resync_class()}},
+\code{\link[=zotero_attachments]{zotero_attachments()}}
 }
 \concept{prisma}

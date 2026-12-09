@@ -13,9 +13,9 @@
 #' human coding. Flows smaller than about 1.5% of the widest node are drawn with a
 #' minimum thickness so they stay visible; the labels carry the exact counts.
 #'
-#' @param version `"v2"` (default, env `PRISMA_VERSION`) reads the re-synced data in
-#'   `data/prisma/v2`, `data/analysis/v2` and `gold_sample_v2.csv`; `"v1"` the original
-#'   snapshot files.
+#' @param version `"v3"` (default, env `PRISMA_VERSION`, the final Zotero collection) or `"v2"`
+#'   read `data/prisma/<version>`, `data/analysis/<version>` and `gold_sample_v2.csv` (the gold
+#'   sample is unchanged since v2); `"v1"` the original snapshot files.
 #' @param prisma_dir Directory with `prisma_counts_full.csv`,
 #'   `zotero_resync_report.md`.
 #' @param analysis_dir Directory with `analysis_table.csv` and `matrix_gaps.csv`.
@@ -31,11 +31,11 @@
 #'   (with `n_in` and `n_out` per node, which are equal for every node that has both).
 #' @family prisma
 #' @export
-build_prisma_sankey <- function(version = Sys.getenv("PRISMA_VERSION", "v2"),
-                                prisma_dir = here::here("data", "prisma", if (version == "v2") "v2"),
-                                analysis_dir = here::here("data", "analysis", if (version == "v2") "v2"),
+build_prisma_sankey <- function(version = Sys.getenv("PRISMA_VERSION", "v3"),
+                                prisma_dir = here::here("data", "prisma", if (version != "v1") version),
+                                analysis_dir = here::here("data", "analysis", if (version != "v1") version),
                                 gold_dir = here::here("data", "gold"),
-                                gold_file = if (version == "v2") "gold_sample_v2.csv" else "gold_sample.csv",
+                                gold_file = if (version != "v1") "gold_sample_v2.csv" else "gold_sample.csv",
                                 bib_dir = here::here("bib", "bib_raw"),
                                 out_dir = here::here("figures"),
                                 snapshot_date = Sys.getenv("ZOTERO_SNAPSHOT_DATE", "")) {
@@ -79,6 +79,8 @@ build_prisma_sankey <- function(version = Sys.getenv("PRISMA_VERSION", "v2"),
     gold_h = if (file.exists(gl)) length(unique(rd(gl)$id)) else NA_real_
   )
   sg_n <- function(code) if (is.null(sgp)) NA_real_ else num(sgp$n[startsWith(sgp$subgroup, code)])
+  zf <- rd(file.path(prisma_dir, "zotero_find_fulltext_results.csv"))
+  D$zot_found <- if (is.null(zf)) NA_real_ else sum(grepl("^recovered|^lead", zf$outcome))
   D$nr_book <- add(sg_n("S2"), sg_n("S3"))
   D$nr_grey <- sg_n("S4")
   D$nr_nodoi <- sg_n("S5")
@@ -115,7 +117,10 @@ build_prisma_sankey <- function(version = Sys.getenv("PRISMA_VERSION", "v2"),
       "\narticles, no DOI ", fm(D$nr_nodoi), "\narticles with DOI, no abstract found ", fm(D$nr_doi),
       "\nlead text only, to be checked ", fm(D$nr_lead)
     )),
-    N("text", 5, 1, "Text retrieved", "main", "abstract or full-text features"),
+    N("text", 5, 1, "Text retrieved", "main", paste0(
+      "abstract or full-text features",
+      if (is.na(D$zot_found)) "" else paste0("\nincl. ", fm(D$zot_found), " via Zotero Find Full Text")
+    )),
     N("rest", 6, 2, "Keyword labels only", "notnhuman", paste0(fm(D$n_class), " classified (all records);\nPROVISIONAL, NOT HUMAN")),
     N("gold", 6, 1, "Gold sample (side branch)", "pending", paste0(
       "AI pre-codes ", fm(D$ai_gold), " (NOT HUMAN)\nhuman coding: ", if (is.na(D$gold_h)) "pending" else paste(fm(D$gold_h), "done")

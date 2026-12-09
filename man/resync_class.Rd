@@ -25,12 +25,18 @@ is both retracted and removed is counted once, as removed.
 Other prisma:
 \code{\link[=build_prisma_sankey]{build_prisma_sankey()}},
 \code{\link[=build_resync_v2]{build_resync_v2()}},
+\code{\link[=build_resync_v3]{build_resync_v3()}},
 \code{\link[=characterise_missing_text]{characterise_missing_text()}},
+\code{\link[=diff_live_items]{diff_live_items()}},
 \code{\link[=drop_gold_affected]{drop_gold_affected()}},
+\code{\link[=find_fulltext_outcome]{find_fulltext_outcome()}},
 \code{\link[=identification_route]{identification_route()}},
+\code{\link[=known_attachment_keys]{known_attachment_keys()}},
+\code{\link[=new_attachments]{new_attachments()}},
 \code{\link[=prisma_counts_final]{prisma_counts_final()}},
 \code{\link[=prisma_counts_full]{prisma_counts_full()}},
 \code{\link[=prisma_counts_screening]{prisma_counts_screening()}},
-\code{\link[=prisma_screening_counts]{prisma_screening_counts()}}
+\code{\link[=prisma_screening_counts]{prisma_screening_counts()}},
+\code{\link[=zotero_attachments]{zotero_attachments()}}
 }
 \concept{prisma}

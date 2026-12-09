@@ -5,20 +5,20 @@
 \title{PRISMA flow as a Sankey diagram}
 \usage{
 build_prisma_sankey(
-  version = Sys.getenv("PRISMA_VERSION", "v2"),
-  prisma_dir = here::here("data", "prisma", if (version == "v2") "v2"),
-  analysis_dir = here::here("data", "analysis", if (version == "v2") "v2"),
+  version = Sys.getenv("PRISMA_VERSION", "v3"),
+  prisma_dir = here::here("data", "prisma", if (version != "v1") version),
+  analysis_dir = here::here("data", "analysis", if (version != "v1") version),
   gold_dir = here::here("data", "gold"),
-  gold_file = if (version == "v2") "gold_sample_v2.csv" else "gold_sample.csv",
+  gold_file = if (version != "v1") "gold_sample_v2.csv" else "gold_sample.csv",
   bib_dir = here::here("bib", "bib_raw"),
   out_dir = here::here("figures"),
   snapshot_date = Sys.getenv("ZOTERO_SNAPSHOT_DATE", "")
 )
 }
 \arguments{
-\item{version}{\code{"v2"} (default, env \code{PRISMA_VERSION}) reads the re-synced data in
-\code{data/prisma/v2}, \code{data/analysis/v2} and \code{gold_sample_v2.csv}; \code{"v1"} the original
-snapshot files.}
+\item{version}{\code{"v3"} (default, env \code{PRISMA_VERSION}, the final Zotero collection) or \code{"v2"}
+read \verb{data/prisma/<version>}, \verb{data/analysis/<version>} and \code{gold_sample_v2.csv} (the gold
+sample is unchanged since v2); \code{"v1"} the original snapshot files.}
 
 \item{prisma_dir}{Directory with \code{prisma_counts_full.csv},
 \code{zotero_resync_report.md}.}
@@ -57,13 +57,19 @@ minimum thickness so they stay visible; the labels carry the exact counts.
 \seealso{
 Other prisma:
 \code{\link[=build_resync_v2]{build_resync_v2()}},
+\code{\link[=build_resync_v3]{build_resync_v3()}},
 \code{\link[=characterise_missing_text]{characterise_missing_text()}},
+\code{\link[=diff_live_items]{diff_live_items()}},
 \code{\link[=drop_gold_affected]{drop_gold_affected()}},
+\code{\link[=find_fulltext_outcome]{find_fulltext_outcome()}},
 \code{\link[=identification_route]{identification_route()}},
+\code{\link[=known_attachment_keys]{known_attachment_keys()}},
+\code{\link[=new_attachments]{new_attachments()}},
 \code{\link[=prisma_counts_final]{prisma_counts_final()}},
 \code{\link[=prisma_counts_full]{prisma_counts_full()}},
 \code{\link[=prisma_counts_screening]{prisma_counts_screening()}},
 \code{\link[=prisma_screening_counts]{prisma_screening_counts()}},
-\code{\link[=resync_class]{resync_class()}}
+\code{\link[=resync_class]{resync_class()}},
+\code{\link[=zotero_attachments]{zotero_attachments()}}
 }
 \concept{prisma}

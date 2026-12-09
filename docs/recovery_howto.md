@@ -1,6 +1,6 @@
 # Recovering text for the records without an abstract
 
-2,193 records have no usable text (`docs/missing_text_justification.md`). Two free routes remain:
+2,135 records have no usable text (final Zotero collection, v3) (`docs/missing_text_justification.md`). Two free routes remain:
 **A. open-access recovery** (Unpaywall + CORE, records with a DOI or a title) and **B. interlibrary loan** (books and chapters).
 No paid API and no LLM is used. Nothing is overwritten: caches and result tables are only appended to.
 

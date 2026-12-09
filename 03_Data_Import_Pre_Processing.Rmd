@@ -26,7 +26,7 @@ enriched <- readr::read_csv("data/prisma/records_enriched.csv",   show_col_types
 full     <- readRDS("data/prisma/records_full.rds")
 
 # helpers: n of the row whose item starts with a text; number with thousand marks
-n_cc <- { v2 <- readr::read_csv("data/prisma/v2/prisma_counts_full.csv", show_col_types = FALSE); v2$n[startsWith(v2$item, "Other methods: added from reference")][1] }
+n_cc <- { v2 <- readr::read_csv("data/prisma/v3/prisma_counts_full.csv", show_col_types = FALSE); v2$n[startsWith(v2$item, "Other methods: added from reference")][1] }
 pn <- function(start) prisma$n[startsWith(prisma$item, start)][1]
 fm <- function(x) format(x, big.mark = ",")
 
@@ -50,7 +50,7 @@ bib_data <- enriched %>%
   )
 ```
 
-Our Zotero export holds `r fm(pn("Records in Zotero"))` records. After duplicate removal and screening, `r fm(pn("TOTAL included"))` records are included. A further `r fm(n_cc)` records were added by hand from the reference lists of already-included sources (citation chasing, PRISMA 2020 "other methods"; `identification_route = citation_chasing` in `data/prisma/v2/records_master_v2.csv`). They are screened and coded like the others and are not yet counted as included.
+Our Zotero export holds `r fm(pn("Records in Zotero"))` records. After duplicate removal and screening, `r fm(pn("TOTAL included"))` records are included. A further `r fm(n_cc)` records were added by hand from the reference lists of already-included sources (citation chasing, PRISMA 2020 "other methods"; `identification_route = citation_chasing` in `data/prisma/v3/records_master_v2.csv`). They are screened and coded like the others and are not yet counted as included.
 
 ```{r prisma_flow, echo=FALSE, out.width="100%", fig.cap="PRISMA flow as a Sankey diagram, drawn by build_prisma_sankey() from the counts of prisma_pipeline()"}
 knitr::include_graphics("figures/prisma_flow.png")
@@ -75,7 +75,7 @@ We checked every DOI against Crossref (title and year must match). `r fm(pn("Ver
 
 Abstracts: `r fm(pn("Abstract: total"))` of the included records have one (`r fm(pn("Abstract: already"))` came from Zotero, `r fm(pn("Abstract: added"))` were added from OpenAlex and Crossref).
 
-Records still without an abstract or full-text features after recovery (v2: 2,193 of 11,093) are not excluded. They are reports not retrieved, not assessable for method classification, and kept in the corpus: books and chapters 773, reports and theses 46, articles without DOI 572, articles with DOI but no abstract in any source 740, lead text only awaiting a human check 62. Recovery (Crossref, OpenAlex, Europe PMC, Semantic Scholar, Zotero PDFs) is complete for these routes; CORE/Unpaywall, interlibrary loan and human title screening are not yet attempted. These records differ from those with text (more books, chapters, records without DOI, and 2000s), so we run a sensitivity analysis (`characterise_missing_text()`, `data/prisma/v2/missing_text_*.csv`, `docs/missing_text_justification.md`).
+Records still without an abstract or full-text features after recovery (final Zotero collection, v3: 2,135 of 11,093) are not excluded. They are reports not retrieved, not assessable for method classification, and kept in the corpus: books and chapters 753, reports and theses 46, articles without DOI 571, articles with DOI but no abstract in any source 703, lead text only awaiting a human check 62. Recovery (Crossref, OpenAlex, Europe PMC, Semantic Scholar, Zotero PDFs) is complete for these routes; CORE/Unpaywall, interlibrary loan and human title screening are not yet attempted. These records differ from those with text (more books, chapters, records without DOI, and 2000s), so we run a sensitivity analysis (`characterise_missing_text()`, `data/prisma/v3/missing_text_*.csv`, `docs/missing_text_justification.md`).
 
 ```{r prisma_table, echo=FALSE}
 # the full count table
